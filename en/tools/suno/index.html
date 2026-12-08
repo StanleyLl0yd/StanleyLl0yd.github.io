@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" data-fixed-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#080b12">
+  <meta name="suno-saver-api" content="https://stanleyll0yd-suno-saver-api-2026092.vercel.app">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-elem 'self'; style-src-attr 'none'; img-src 'self' https://suno.ai https://*.suno.ai https://suno.com https://*.suno.com; font-src 'self'; connect-src 'self' https://stanleyll0yd-suno-saver-api-2026092.vercel.app; child-src 'none'; frame-src 'none'; media-src 'none'; manifest-src 'none'; worker-src 'none'; upgrade-insecure-requests; trusted-types 'none'; require-trusted-types-for 'script'">
+  <title>Suno Downloader — Download Suno Songs as MP3 or WAV</title>
+  <meta name="description" content="Download public Suno songs from a link as original audio, MP3 or WAV. No Suno login required; MP3/WAV conversion runs locally in your browser.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Suno Downloader — Download Suno Songs as MP3 or WAV">
+  <meta property="og:description" content="Download public Suno songs from a link as original audio, MP3 or WAV. No Suno login required; MP3/WAV conversion runs locally in your browser.">
+  <meta property="og:url" content="https://stanleyll0yd.github.io/en/tools/suno/">
+  <link rel="canonical" href="https://stanleyll0yd.github.io/en/tools/suno/">
+  <link rel="alternate" hreflang="en" href="https://stanleyll0yd.github.io/en/tools/suno/">
+  <link rel="alternate" hreflang="ru" href="https://stanleyll0yd.github.io/ru/tools/suno/">
+  <link rel="alternate" hreflang="x-default" href="https://stanleyll0yd.github.io/en/tools/suno/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/tools/suno/styles.css?v=20260923-1">
+  <script src="/tools/suno/i18n.js?v=20260923-2" defer></script>
+  <script src="/tools/suno/vendor/lame.min.js" defer></script>
+  <script src="/tools/suno/app.js?v=20260923-3" defer></script>
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <main class="shell" id="main">
+    <header class="hero">
+      <div class="tool-nav">
+        <a class="back" href="/en/" data-i18n="back">← All products</a>
+        <a class="language-toggle" href="/ru/tools/suno/" lang="ru" hreflang="ru" aria-label="Switch to Russian">RU</a>
+      </div>
+      <p class="eyebrow" data-i18n="toolEyebrow">SUNO SAVER</p>
+      <h1 data-i18n="heroTitle">Suno Downloader</h1>
+      <p class="lead" data-i18n="lead">Paste a public Suno link to download or save the track as original audio, MP3 or WAV. No Suno login is required, and MP3/WAV conversion runs locally in your browser.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="download-heading">
+      <h2 id="download-heading" data-i18n="linkHeading">Paste a Suno link</h2>
+      <form id="lookup-form" novalidate>
+        <label class="sr-only" for="suno-url" data-i18n="urlLabel">Suno URL</label>
+        <div class="input-row">
+          <input id="suno-url" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://suno.com/s/... or https://suno.com/song/..." data-i18n-placeholder="urlPlaceholder" required>
+          <button class="primary" type="submit" id="lookup-button" data-i18n="open">Open</button>
+        </div>
+      </form>
+      <p class="hint">
+        <span data-i18n="hintIntro">Supported public links:</span>
+        <code>suno.com/s/…</code>, <code>/song/…</code> and <code>/hook/…</code>.
+        <span data-i18n="hintPrivacy">Private tracks are not requested.</span>
+      </p>
+      <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <section id="track-card" class="panel track" hidden aria-labelledby="track-title">
+      <div class="track-main">
+        <img id="cover" class="cover" alt="" width="180" height="180" hidden>
+        <div class="track-copy">
+          <p class="eyebrow" data-i18n="publicTrack">PUBLIC TRACK</p>
+          <h2 id="track-title" data-i18n="defaultTrack">Track</h2>
+          <p id="track-meta" class="muted"></p>
+          <p id="track-tags" class="tags"></p>
+        </div>
+      </div>
+
+      <div class="format-grid" role="radiogroup" aria-label="Audio format" data-i18n-aria-label="formatAria">
+        <label class="format-option">
+          <input type="radio" name="format" value="original" checked>
+          <span><strong>Original</strong><small data-i18n="originalDescription">No re-encoding, fastest option</small></span>
+        </label>
+        <label class="format-option">
+          <input type="radio" name="format" value="mp3">
+          <span><strong>MP3</strong><small data-i18n="mp3Description">192 kbps, created locally in your browser</small></span>
+        </label>
+        <label class="format-option">
+          <input type="radio" name="format" value="wav">
+          <span><strong>WAV</strong><small data-i18n="wavDescription">16-bit PCM, created locally</small></span>
+        </label>
+      </div>
+
+      <button class="primary download" type="button" id="download-button" data-i18n="download">Download</button>
+      <div id="progress-wrap" class="progress-wrap" hidden>
+        <div class="progress-line"><span id="progress-label" data-i18n="preparing">Preparing…</span><span id="progress-value"></span></div>
+        <progress id="progress" max="100" value="0"></progress>
+      </div>
+      <p id="media-note" class="hint"></p>
+    </section>
+
+    <section class="guide" aria-labelledby="guide-heading">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="guideEyebrow">QUICK GUIDE</p>
+        <h2 id="guide-heading" data-i18n="guideTitle">How to download a Suno song</h2>
+        <p data-i18n="guideIntro">Use a public Suno share link. Suno Saver checks the track first, then lets you keep the available audio in the format that fits your workflow.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-number" aria-hidden="true">1</span>
+          <div>
+            <h3 data-i18n="stepPasteTitle">Paste the public link</h3>
+            <p data-i18n="stepPasteText">Copy a public Suno share, song or hook URL and paste it above.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-number" aria-hidden="true">2</span>
+          <div>
+            <h3 data-i18n="stepChooseTitle">Check the track and format</h3>
+            <p data-i18n="stepChooseText">Confirm the title and choose Original, MP3 or WAV.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-number" aria-hidden="true">3</span>
+          <div>
+            <h3 data-i18n="stepSaveTitle">Download the audio</h3>
+            <p data-i18n="stepSaveText">Save the available Suno audio to your device. MP3 and WAV conversion stays in your browser.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="notes">
+      <article>
+        <h2 data-i18n="noteWhatTitle">Private by design</h2>
+        <p data-i18n="noteWhatText">Only the public Suno link is sent to the serverless backend. Passwords, cookies and account tokens are never requested, and the backend does not store the audio file.</p>
+      </article>
+      <article>
+        <h2 data-i18n="noteLimitsTitle">Public links and real formats</h2>
+        <p data-i18n="noteLimitsText">Suno Saver supports public share, song and hook links. Save the available source audio as-is or convert playable audio to MP3 or WAV locally.</p>
+      </article>
+      <article>
+        <h2 data-i18n="noteRightsTitle">Rights and availability</h2>
+        <p data-i18n="noteRightsText">Download your own compositions or material you are allowed to use. Private, deleted or unavailable tracks cannot be retrieved, and this tool does not change any license or commercial-use rights.</p>
+      </article>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-heading" data-i18n="faqTitle">Suno download FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary data-i18n="faqMp3Question">Can I download a Suno song as MP3?</summary>
+          <p data-i18n="faqMp3Answer">Yes. For a supported public Suno track, choose MP3 and Suno Saver will save an MP3 version. When conversion is needed, it runs locally in your browser.</p>
+        </details>
+        <details>
+          <summary data-i18n="faqLoginQuestion">Do I need a Suno account or login?</summary>
+          <p data-i18n="faqLoginAnswer">No. Suno Saver works with public links and never asks for your Suno password, cookies, session token or API token.</p>
+        </details>
+        <details>
+          <summary data-i18n="faqLinksQuestion">Which Suno links can I save?</summary>
+          <p data-i18n="faqLinksAnswer">Public suno.com share links, /song/ links and /hook/ links are supported. Private, deleted or otherwise unavailable tracks may not be downloadable.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
