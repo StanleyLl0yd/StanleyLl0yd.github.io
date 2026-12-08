@@ -24,6 +24,10 @@ A localization PR must generate both language trees together and, for every inde
 7. preserve every legacy public URL until its redirect/canonical behavior is explicit;
 8. pass security and site audits before merging.
 
+## Catalog foundation
+
+All published portfolio entries now have canonical individual pages. Development and research pages are generated from `data/products.json` (`projects`) with `node scripts/generate-project-pages.mjs`; regenerate the sitemap with `python3 scripts/site_audit.py --write-sitemap`. CI verifies generated output and homepage discovery links. Keep existing product pages, release links and privacy routes intact during the later atomic language migration.
+
 ## Why this is staged
 
 Adding localized directories by hand while the existing bilingual pages remain canonical would create duplicate-content ambiguity and a maintenance burden. A small local generator using `data/products.json` is preferred over introducing a framework or runtime dependency.

@@ -100,6 +100,8 @@ def public_routes(data: dict) -> list[tuple[str, str, str]]:
             indexed.get("priority", "0.7"),
             indexed.get("lastmod", default_lastmod),
         ))
+    for project in data["projects"]:
+        routes.append((project["productPath"], "0.8", project["lastmod"]))
     return routes
 
 
@@ -195,7 +197,7 @@ def validate_metadata(data: dict, errors: list[str]) -> None:
         if not parser.meta.get(("name", "description"), "").strip():
             fail(errors, f"{path.relative_to(ROOT)}: missing meta description")
 
-    for route in ["/"] + [item["productPath"] for item in data["released"]]:
+    for route in ["/"] + [item["productPath"] for item in data["released"] + data["projects"]]:
         path = route_to_file(route)
         parser, _ = parse_page(path)
         for key in ("og:title", "og:description", "og:url"):
@@ -286,6 +288,28 @@ def validate_products(data: dict, errors: list[str]) -> None:
                 fail(errors, f"{page.relative_to(ROOT)}: og:image is {actual_social!r}, expected {expected_social!r}")
 
 
+def validate_project_catalog(data: dict, errors: list[str]) -> None:
+    home_parser, _ = parse_page(ROOT / "index.html")
+    home_links = {anchor["href"] for anchor in home_parser.anchors}
+    ids = {product["id"] for product in data["released"]}
+    paths = {product["productPath"] for product in data["released"]}
+    for project in data["projects"]:
+        project_id = project["id"]
+        route = project["productPath"]
+        if project_id in ids or route in paths:
+            fail(errors, f"duplicate project identity or route: {project_id}")
+        ids.add(project_id)
+        paths.add(route)
+        if route not in home_links:
+            fail(errors, f"project page is not linked from the homepage: {route}")
+        if project["icon"] and not route_to_file(project["icon"]).is_file():
+            fail(errors, f"missing project icon: {project_id}")
+        if route_to_file(route).is_file():
+            parser, _ = parse_page(route_to_file(route))
+            if project["repoUrl"] not in {anchor["href"] for anchor in parser.anchors}:
+                fail(errors, f"missing official project link: {route}")
+
+
 def validate_internal_links(errors: list[str]) -> None:
     for path in sorted(ROOT.rglob("*.html")):
         parser, _ = parse_page(path)
@@ -315,6 +339,7 @@ def main() -> int:
     validate_robots(data, errors)
     validate_metadata(data, errors)
     validate_products(data, errors)
+    validate_project_catalog(data, errors)
     validate_internal_links(errors)
     if errors:
         print("Site audit failed:", file=sys.stderr)

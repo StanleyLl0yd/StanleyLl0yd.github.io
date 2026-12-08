@@ -27,3 +27,6 @@ jobs:
 
       - name: Run site metadata and link audit
         run: python3 scripts/site_audit.py
+
+      - name: Verify generated project pages
+        run: node scripts/generate-project-pages.mjs --check
