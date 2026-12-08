@@ -107,7 +107,7 @@ function filePath(r){return r==="/"?"index.html":r.slice(1)+"index.html"}
 
 function escapeHtml(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}
 
-function decodeHtml(s){return s.replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">")}
+function decodeHtml(s){return s.replace(/&(?:amp|quot|#39|apos|lt|gt);/g,entity=>({"&amp;":"&","&quot;":'"',"&#39;":"'","&apos;":"'","&lt;":"<","&gt;":">"})[entity])}
 
 function parseTranslations(source){
  const output={en:{},ru:{}};let lang=null;
