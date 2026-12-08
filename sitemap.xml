@@ -6,167 +6,342 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/impulse/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <loc>https://stanleyll0yd.github.io/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/impulse/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/infinite-five/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <loc>https://stanleyll0yd.github.io/ru/apps/impulse/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/dots/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <loc>https://stanleyll0yd.github.io/en/apps/infinite-five/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/sea-battle/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://stanleyll0yd.github.io/ru/apps/infinite-five/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/password-generator/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <loc>https://stanleyll0yd.github.io/en/apps/dots/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/password-generator/privacy/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <loc>https://stanleyll0yd.github.io/ru/apps/dots/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/sea-battle/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/sea-battle/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/password-generator/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/password-generator/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/password-generator/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/my-cycle/</loc>
-    <lastmod>2026-09-18</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://stanleyll0yd.github.io/apps/my-cycle/privacy/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <loc>https://stanleyll0yd.github.io/ru/apps/password-generator/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/biorhythms/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <loc>https://stanleyll0yd.github.io/en/apps/my-cycle/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/biorhythms/privacy/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <loc>https://stanleyll0yd.github.io/ru/apps/my-cycle/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/my-cycle/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/everon/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <loc>https://stanleyll0yd.github.io/ru/apps/my-cycle/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/biorhythms/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/refresh-all-tabs/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <loc>https://stanleyll0yd.github.io/ru/apps/biorhythms/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/copyfix/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <loc>https://stanleyll0yd.github.io/en/apps/biorhythms/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/biorhythms/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/everon/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/tools/suno/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <loc>https://stanleyll0yd.github.io/ru/apps/everon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/refresh-all-tabs/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/refresh-all-tabs/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/copyfix/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/copyfix/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/tools/suno/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/reruna/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/tools/suno/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/reruna/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/meteoone/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/reruna/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/kenato/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/meteoone/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/autobook/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/meteoone/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/disk-usage/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/kenato/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/tremana/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/kenato/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/copiva/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/autobook/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/what-fits/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/autobook/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/bestshot/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/disk-usage/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/fairprice/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/disk-usage/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/parknote/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/tremana/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/it-adds-up/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/tremana/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/lockpeek/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/copiva/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/trivzor/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/copiva/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/rarog/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/what-fits/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/apps/zorya/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/what-fits/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/research/tredecadia/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/bestshot/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/research/morph-kem/</loc>
+    <loc>https://stanleyll0yd.github.io/ru/apps/bestshot/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stanleyll0yd.github.io/research/ps-toolbox/</loc>
+    <loc>https://stanleyll0yd.github.io/en/apps/fairprice/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/fairprice/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/parknote/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/parknote/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/it-adds-up/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/it-adds-up/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/lockpeek/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/lockpeek/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/trivzor/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/trivzor/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/rarog/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/rarog/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/zorya/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/zorya/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/research/tredecadia/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/research/tredecadia/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/research/morph-kem/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/research/morph-kem/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/research/ps-toolbox/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/research/ps-toolbox/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>

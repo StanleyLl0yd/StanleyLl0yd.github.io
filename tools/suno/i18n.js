@@ -210,7 +210,8 @@
     return preferred.startsWith('ru') ? 'ru' : 'en';
   }
 
-  let language = detectLanguage();
+  const fixedLanguage = document.documentElement.dataset?.fixedLang;
+  let language = fixedLanguage || detectLanguage();
 
   function t(key, params = {}) {
     let value = translations[language]?.[key] ?? translations.en[key] ?? key;
@@ -257,7 +258,7 @@
   }
 
   function setLanguage(next, persist = true) {
-    if (next !== 'ru' && next !== 'en') return;
+    if ((next !== 'ru' && next !== 'en') || (fixedLanguage && next !== fixedLanguage)) return;
     language = next;
     if (persist) {
       try {

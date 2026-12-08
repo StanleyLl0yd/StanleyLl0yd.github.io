@@ -30,3 +30,6 @@ jobs:
 
       - name: Verify generated project pages
         run: node scripts/generate-project-pages.mjs --check
+
+      - name: Verify static language pages
+        run: node scripts/localize-site.mjs --check

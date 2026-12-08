@@ -179,7 +179,8 @@
   };
 
   const storedLang = localStorage.getItem("site-language");
-  let lang = storedLang || (navigator.language && navigator.language.toLowerCase().startsWith("ru") ? "ru" : "en");
+  const fixedLang = root.dataset.fixedLang;
+  let lang = fixedLang || storedLang || (navigator.language && navigator.language.toLowerCase().startsWith("ru") ? "ru" : "en");
 
   const themeNames = {
     en: { auto: "automatic", light: "light", dark: "dark" },

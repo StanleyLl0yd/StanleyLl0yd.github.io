@@ -87,7 +87,7 @@ def route_to_file(route: str) -> Path:
     return ROOT / clean.lstrip("/")
 
 
-def public_routes(data: dict) -> list[tuple[str, str, str]]:
+def base_routes(data: dict) -> list[tuple[str, str, str]]:
     default_lastmod = data["lastReviewed"]
     routes: list[tuple[str, str, str]] = [("/", "1.0", data.get("homepageLastmod", default_lastmod))]
     for product in data["released"]:
@@ -102,6 +102,14 @@ def public_routes(data: dict) -> list[tuple[str, str, str]]:
         ))
     for project in data["projects"]:
         routes.append((project["productPath"], "0.8", project["lastmod"]))
+    return routes
+
+
+def public_routes(data: dict) -> list[tuple[str, str, str]]:
+    routes = [("/", "1.0", data.get("homepageLastmod", data["lastReviewed"]))]
+    for route, priority, lastmod in base_routes(data):
+        for language in ("en", "ru"):
+            routes.append((f"/{language}{route}", priority, max(lastmod, data["localizedSince"])))
     return routes
 
 
@@ -196,15 +204,29 @@ def validate_metadata(data: dict, errors: list[str]) -> None:
             fail(errors, f"{path.relative_to(ROOT)}: missing <title>")
         if not parser.meta.get(("name", "description"), "").strip():
             fail(errors, f"{path.relative_to(ROOT)}: missing meta description")
+        if route != "/":
+            language = route.split("/", 2)[1]
+            if f'<html lang="{language}" data-fixed-lang="{language}"' not in path.read_text(encoding="utf-8"):
+                fail(errors, f"{path.relative_to(ROOT)}: incorrect fixed language")
+            for key in ("og:title", "og:description", "og:url"):
+                if not parser.meta.get(("property", key), "").strip():
+                    fail(errors, f"{path.relative_to(ROOT)}: missing {key}")
+            if parser.meta.get(("property", "og:url")) != parser.canonical:
+                fail(errors, f"{path.relative_to(ROOT)}: og:url must match canonical URL")
 
-    for route in ["/"] + [item["productPath"] for item in data["released"] + data["projects"]]:
+    for route, _, _ in base_routes(data):
         path = route_to_file(route)
         parser, _ = parse_page(path)
-        for key in ("og:title", "og:description", "og:url"):
-            if not parser.meta.get(("property", key), "").strip():
-                fail(errors, f"{path.relative_to(ROOT)}: missing {key}")
-        if parser.meta.get(("property", "og:url")) != parser.canonical:
-            fail(errors, f"{path.relative_to(ROOT)}: og:url must match canonical URL")
+        if route == "/" or route in {item["productPath"] for item in data["released"] + data["projects"]}:
+            for key in ("og:title", "og:description", "og:url"):
+                if not parser.meta.get(("property", key), "").strip():
+                    fail(errors, f"{path.relative_to(ROOT)}: missing {key}")
+        expected_canonical = origin + ("/" if route == "/" else f"/en{route}")
+        if parser.canonical != expected_canonical:
+            fail(errors, f"{path.relative_to(ROOT)}: legacy canonical mismatch")
+        if route == "/" or route in {item["productPath"] for item in data["released"] + data["projects"]}:
+            if parser.meta.get(("property", "og:url")) != parser.canonical:
+                fail(errors, f"{path.relative_to(ROOT)}: og:url must match canonical URL")
 
 
 def validate_products(data: dict, errors: list[str]) -> None:
