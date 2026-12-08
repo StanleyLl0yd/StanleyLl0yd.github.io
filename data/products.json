@@ -14,7 +14,10 @@
     {
       "id": "impulse",
       "name": "IMPULSE",
-      "localizedName": {"en": "IMPULSE", "ru": "IMPULSE"},
+      "localizedName": {
+        "en": "IMPULSE",
+        "ru": "IMPULSE"
+      },
       "type": "game",
       "currentVersion": "1.1.0",
       "platform": "Android",
@@ -24,25 +27,51 @@
       "rustoreUrl": "https://www.rustore.ru/catalog/app/com.sl.impulse",
       "repoUrl": "https://github.com/StanleyLl0yd/impulse",
       "releaseUrl": "https://github.com/StanleyLl0yd/impulse/releases/tag/v1.1.0",
-      "downloads": ["https://github.com/StanleyLl0yd/impulse/releases/download/v1.1.0/Impulse-1.1.0.apk"],
+      "downloads": [
+        "https://github.com/StanleyLl0yd/impulse/releases/download/v1.1.0/Impulse-1.1.0.apk"
+      ],
       "icon": "/assets/icons/impulse.png",
       "socialImage": null,
       "privacyPath": null,
       "status": "released",
       "screenshots": [
-        {"src": "/assets/screenshots/impulse/00_menu.png", "label": "Main menu"},
-        {"src": "/assets/screenshots/impulse/01_gameplay.png", "label": "Gameplay"},
-        {"src": "/assets/screenshots/impulse/02_campaign.png", "label": "Campaign"},
-        {"src": "/assets/screenshots/impulse/03_endless.png", "label": "Endless"},
-        {"src": "/assets/screenshots/impulse/04_daily.png", "label": "Daily Impulse"},
-        {"src": "/assets/screenshots/impulse/05_achievements.png", "label": "Achievements"},
-        {"src": "/assets/screenshots/impulse/06_settings.png", "label": "Settings"}
+        {
+          "src": "/assets/screenshots/impulse/00_menu.png",
+          "label": "Main menu"
+        },
+        {
+          "src": "/assets/screenshots/impulse/01_gameplay.png",
+          "label": "Gameplay"
+        },
+        {
+          "src": "/assets/screenshots/impulse/02_campaign.png",
+          "label": "Campaign"
+        },
+        {
+          "src": "/assets/screenshots/impulse/03_endless.png",
+          "label": "Endless"
+        },
+        {
+          "src": "/assets/screenshots/impulse/04_daily.png",
+          "label": "Daily Impulse"
+        },
+        {
+          "src": "/assets/screenshots/impulse/05_achievements.png",
+          "label": "Achievements"
+        },
+        {
+          "src": "/assets/screenshots/impulse/06_settings.png",
+          "label": "Settings"
+        }
       ]
     },
     {
       "id": "infinite-five",
       "name": "Infinite Five",
-      "localizedName": {"en": "Infinite Five", "ru": "Infinite Five"},
+      "localizedName": {
+        "en": "Infinite Five",
+        "ru": "Infinite Five"
+      },
       "type": "game",
       "currentVersion": "0.6.3",
       "platform": "Web / Android / macOS",
@@ -61,16 +90,31 @@
       "privacyPath": null,
       "status": "released",
       "screenshots": [
-        {"src": "/assets/screenshots/infinite-five/01-ai-gameplay.png", "label": "AI gameplay"},
-        {"src": "/assets/screenshots/infinite-five/02-settings.png", "label": "Settings"},
-        {"src": "/assets/screenshots/infinite-five/03-local-play.png", "label": "Local play"},
-        {"src": "/assets/screenshots/infinite-five/04-about.png", "label": "About"}
+        {
+          "src": "/assets/screenshots/infinite-five/01-ai-gameplay.png",
+          "label": "AI gameplay"
+        },
+        {
+          "src": "/assets/screenshots/infinite-five/02-settings.png",
+          "label": "Settings"
+        },
+        {
+          "src": "/assets/screenshots/infinite-five/03-local-play.png",
+          "label": "Local play"
+        },
+        {
+          "src": "/assets/screenshots/infinite-five/04-about.png",
+          "label": "About"
+        }
       ]
     },
     {
       "id": "dots",
       "name": "Dots",
-      "localizedName": {"en": "Dots", "ru": "Точки"},
+      "localizedName": {
+        "en": "Dots",
+        "ru": "Точки"
+      },
       "type": "game",
       "currentVersion": "1.0.1",
       "platform": "Web / Android / macOS",
@@ -80,22 +124,36 @@
       "rustoreUrl": "https://www.rustore.ru/catalog/app/com.sl.dots",
       "repoUrl": "https://github.com/StanleyLl0yd/dots",
       "releaseUrl": "https://github.com/StanleyLl0yd/dots/releases/tag/v1.0.1",
-      "downloads": ["https://github.com/StanleyLl0yd/dots/releases/download/v1.0.1/Dots-v1.0.1-macOS-universal.dmg"],
+      "downloads": [
+        "https://github.com/StanleyLl0yd/dots/releases/download/v1.0.1/Dots-v1.0.1-macOS-universal.dmg"
+      ],
       "icon": "/assets/icons/dots.png",
       "socialImage": "/assets/social/dots.webp",
       "privacyPath": null,
       "status": "released",
       "screenshots": [
-        {"src": "/assets/screenshots/dots/game-capture.webp", "label": "Gameplay and capture"},
-        {"src": "/assets/screenshots/dots/vs-computer.webp", "label": "Vs computer"},
-        {"src": "/assets/screenshots/dots/local-play.webp", "label": "Local play"}
+        {
+          "src": "/assets/screenshots/dots/game-capture.webp",
+          "label": "Gameplay and capture"
+        },
+        {
+          "src": "/assets/screenshots/dots/vs-computer.webp",
+          "label": "Vs computer"
+        },
+        {
+          "src": "/assets/screenshots/dots/local-play.webp",
+          "label": "Local play"
+        }
       ]
     },
     {
       "id": "sea-battle",
       "lastmod": "2026-11-03",
       "name": "SeaBattle",
-      "localizedName": {"en": "SeaBattle", "ru": "Морской бой"},
+      "localizedName": {
+        "en": "SeaBattle",
+        "ru": "Морской бой"
+      },
       "type": "game",
       "currentVersion": "1.2.1",
       "platform": "Web / PWA",
@@ -121,7 +179,10 @@
       "id": "password-generator",
       "lastmod": "2026-10-22",
       "name": "Password Generator",
-      "localizedName": {"en": "Password Generator", "ru": "Генератор паролей"},
+      "localizedName": {
+        "en": "Password Generator",
+        "ru": "Генератор паролей"
+      },
       "type": "app",
       "currentVersion": "1.6.2",
       "platform": "Android / Windows / macOS",
@@ -141,15 +202,27 @@
       "privacyPath": "/apps/password-generator/privacy/",
       "status": "released",
       "screenshots": [
-      {"src": "/assets/screenshots/password-generator/generator.png", "label": "Generator"},
-      {"src": "/assets/screenshots/password-generator/about.png", "label": "About"},
-      {"src": "/assets/screenshots/password-generator/custom-password.png", "label": "Custom password"}
-    ]
+        {
+          "src": "/assets/screenshots/password-generator/generator.png",
+          "label": "Generator"
+        },
+        {
+          "src": "/assets/screenshots/password-generator/about.png",
+          "label": "About"
+        },
+        {
+          "src": "/assets/screenshots/password-generator/custom-password.png",
+          "label": "Custom password"
+        }
+      ]
     },
     {
       "id": "my-cycle",
       "name": "My Cycle",
-      "localizedName": {"en": "My Cycle", "ru": "My Cycle"},
+      "localizedName": {
+        "en": "My Cycle",
+        "ru": "My Cycle"
+      },
       "type": "app",
       "currentVersion": "1.4.0",
       "platform": "Android",
@@ -159,23 +232,43 @@
       "rustoreUrl": "https://www.rustore.ru/catalog/app/com.sl.mycycle",
       "repoUrl": "https://github.com/StanleyLl0yd/my-cycle",
       "releaseUrl": "https://github.com/StanleyLl0yd/my-cycle/releases/tag/v1.4.0",
-      "downloads": ["https://github.com/StanleyLl0yd/my-cycle/releases/download/v1.4.0/My-Cycle-v1.4.0.apk"],
+      "downloads": [
+        "https://github.com/StanleyLl0yd/my-cycle/releases/download/v1.4.0/My-Cycle-v1.4.0.apk"
+      ],
       "icon": "/assets/icons/my-cycle.svg",
       "socialImage": null,
       "privacyPath": "/apps/my-cycle/privacy/",
       "status": "released",
       "screenshots": [
-      {"src": "/assets/screenshots/my-cycle/today.png", "label": "Today"},
-      {"src": "/assets/screenshots/my-cycle/calendar.png", "label": "Calendar"},
-      {"src": "/assets/screenshots/my-cycle/statistics.png", "label": "Statistics"},
-      {"src": "/assets/screenshots/my-cycle/insights.png", "label": "Insights"},
-      {"src": "/assets/screenshots/my-cycle/privacy-report.png", "label": "Privacy and local report"}
-    ]
+        {
+          "src": "/assets/screenshots/my-cycle/today.png",
+          "label": "Today"
+        },
+        {
+          "src": "/assets/screenshots/my-cycle/calendar.png",
+          "label": "Calendar"
+        },
+        {
+          "src": "/assets/screenshots/my-cycle/statistics.png",
+          "label": "Statistics"
+        },
+        {
+          "src": "/assets/screenshots/my-cycle/insights.png",
+          "label": "Insights"
+        },
+        {
+          "src": "/assets/screenshots/my-cycle/privacy-report.png",
+          "label": "Privacy and local report"
+        }
+      ]
     },
     {
       "id": "biorhythms",
       "name": "Biorhythms",
-      "localizedName": {"en": "Biorhythms", "ru": "Биоритмы"},
+      "localizedName": {
+        "en": "Biorhythms",
+        "ru": "Биоритмы"
+      },
       "type": "app",
       "currentVersion": "1.7.0",
       "platform": "Android",
@@ -185,23 +278,43 @@
       "rustoreUrl": "https://www.rustore.ru/catalog/app/com.sl.biorhythms",
       "repoUrl": "https://github.com/StanleyLl0yd/biorhythms",
       "releaseUrl": "https://github.com/StanleyLl0yd/biorhythms/releases/tag/v1.7.0",
-      "downloads": ["https://github.com/StanleyLl0yd/biorhythms/releases/download/v1.7.0/biorhythms-v1.7.0.apk"],
+      "downloads": [
+        "https://github.com/StanleyLl0yd/biorhythms/releases/download/v1.7.0/biorhythms-v1.7.0.apk"
+      ],
       "icon": "/assets/icons/biorhythms.png",
       "socialImage": null,
       "privacyPath": "/apps/biorhythms/privacy/",
       "status": "released",
       "screenshots": [
-        {"src": "/assets/screenshots/biorhythms/01_today.png", "label": "Today"},
-        {"src": "/assets/screenshots/biorhythms/02_7_days.png", "label": "7 days"},
-        {"src": "/assets/screenshots/biorhythms/03_notifications.png", "label": "Notifications"},
-        {"src": "/assets/screenshots/biorhythms/04_about.png", "label": "About"},
-        {"src": "/assets/screenshots/biorhythms/05_widget.png", "label": "Widget"}
+        {
+          "src": "/assets/screenshots/biorhythms/01_today.png",
+          "label": "Today"
+        },
+        {
+          "src": "/assets/screenshots/biorhythms/02_7_days.png",
+          "label": "7 days"
+        },
+        {
+          "src": "/assets/screenshots/biorhythms/03_notifications.png",
+          "label": "Notifications"
+        },
+        {
+          "src": "/assets/screenshots/biorhythms/04_about.png",
+          "label": "About"
+        },
+        {
+          "src": "/assets/screenshots/biorhythms/05_widget.png",
+          "label": "Widget"
+        }
       ]
     },
     {
       "id": "everon",
       "name": "Everon",
-      "localizedName": {"en": "Everon", "ru": "Everon"},
+      "localizedName": {
+        "en": "Everon",
+        "ru": "Everon"
+      },
       "type": "app",
       "currentVersion": "2.8.2",
       "platform": "Windows x64",
@@ -211,22 +324,36 @@
       "rustoreUrl": null,
       "repoUrl": "https://github.com/StanleyLl0yd/everon",
       "releaseUrl": "https://github.com/StanleyLl0yd/everon/releases/tag/v2.8.2",
-      "downloads": ["https://github.com/StanleyLl0yd/everon/releases/download/v2.8.2/Everon.exe"],
+      "downloads": [
+        "https://github.com/StanleyLl0yd/everon/releases/download/v2.8.2/Everon.exe"
+      ],
       "icon": "/assets/icons/everon.webp",
       "socialImage": null,
       "privacyPath": null,
       "status": "released",
       "screenshots": [
-        {"src": "/assets/screenshots/everon/01-settings.png", "label": "Settings"},
-        {"src": "/assets/screenshots/everon/02-tray-menu.png", "label": "Tray menu"},
-        {"src": "/assets/screenshots/everon/03-about.png", "label": "About"}
+        {
+          "src": "/assets/screenshots/everon/01-settings.png",
+          "label": "Settings"
+        },
+        {
+          "src": "/assets/screenshots/everon/02-tray-menu.png",
+          "label": "Tray menu"
+        },
+        {
+          "src": "/assets/screenshots/everon/03-about.png",
+          "label": "About"
+        }
       ]
     },
     {
       "id": "refresh-all-tabs",
       "name": "Refresh All Tabs",
       "lastmod": "2026-10-14",
-      "localizedName": {"en": "Refresh All Tabs", "ru": "Refresh All Tabs"},
+      "localizedName": {
+        "en": "Refresh All Tabs",
+        "ru": "Refresh All Tabs"
+      },
       "type": "app",
       "currentVersion": "1.9",
       "platform": "Chromium-based browsers",
@@ -236,7 +363,9 @@
       "rustoreUrl": null,
       "repoUrl": "https://github.com/StanleyLl0yd/RefreshAllTabs",
       "releaseUrl": "https://github.com/StanleyLl0yd/RefreshAllTabs/releases/tag/v1.9",
-      "downloads": ["https://github.com/StanleyLl0yd/RefreshAllTabs/releases/download/v1.9/RefreshAllTabs.1.9.zip"],
+      "downloads": [
+        "https://github.com/StanleyLl0yd/RefreshAllTabs/releases/download/v1.9/RefreshAllTabs.1.9.zip"
+      ],
       "icon": "/assets/icons/refresh-all-tabs-symbol.svg",
       "socialImage": null,
       "privacyPath": null,
@@ -252,7 +381,10 @@
       "id": "copyfix",
       "lastmod": "2026-11-05",
       "name": "CopyFix",
-      "localizedName": {"en": "CopyFix", "ru": "CopyFix"},
+      "localizedName": {
+        "en": "CopyFix",
+        "ru": "CopyFix"
+      },
       "type": "app",
       "currentVersion": "1.2.0",
       "platform": "Windows 10/11 x64",
@@ -262,7 +394,9 @@
       "rustoreUrl": null,
       "repoUrl": "https://github.com/StanleyLl0yd/copyfix",
       "releaseUrl": "https://github.com/StanleyLl0yd/copyfix/releases/tag/v1.2.0",
-      "downloads": ["https://github.com/StanleyLl0yd/copyfix/releases/download/v1.2.0/CopyFix.exe"],
+      "downloads": [
+        "https://github.com/StanleyLl0yd/copyfix/releases/download/v1.2.0/CopyFix.exe"
+      ],
       "icon": "/assets/icons/copyfix.ico",
       "socialImage": null,
       "privacyPath": null,
@@ -273,6 +407,578 @@
         "Real two-column RichEdit preview with an ambiguous PDF text join highlighted",
         "Real CopyFix About and Settings dialogs displaying version 1.2.0, light/dark themes, language controls and configurable shortcuts"
       ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "reruna",
+      "name": "RERUNA",
+      "type": "development",
+      "productPath": "/apps/reruna/",
+      "repoUrl": "https://github.com/StanleyLl0yd/reruna",
+      "icon": "/assets/icons/reruna.png",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Time-loop strategy arcade",
+        "ru": "Стратегическая аркада с временными петлями"
+      },
+      "summary": {
+        "en": "Plan actions around recorded versions of your previous runs.",
+        "ru": "Планируйте действия с учётом записанных предыдущих прохождений."
+      },
+      "status": {
+        "en": "R1 · Pre-alpha",
+        "ru": "R1 · пре-альфа"
+      },
+      "description": {
+        "en": "Minimalist strategy arcade where recorded past selves become a system; R1 now includes measured playtest metrics, a first balance pass and validation samples alongside accessible controls and deterministic feedback.",
+        "ru": "Минималистичная стратегическая аркада, где записанные прошлые версии становятся системой; R1 уже включает измеримые метрики плейтестов, первый проход баланса и проверочные выборки вместе с доступным управлением и детерминированной обратной связью."
+      },
+      "platform": {
+        "en": "Android · Kotlin · Compose · R1",
+        "ru": "Android · Kotlin · Compose · R1"
+      }
+    },
+    {
+      "id": "meteoone",
+      "name": "MeteoOne",
+      "type": "development",
+      "productPath": "/apps/meteoone/",
+      "repoUrl": "https://github.com/StanleyLl0yd/meteoone",
+      "icon": "/assets/icons/meteoone.png",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Multi-model weather forecasts for Android",
+        "ru": "Прогноз погоды по нескольким моделям для Android"
+      },
+      "summary": {
+        "en": "Compare forecasts and their verification against observations on your phone.",
+        "ru": "Сопоставляйте прогнозы и их проверку по наблюдениям прямо на телефоне."
+      },
+      "status": {
+        "en": "M4 · 0.4.4 test build",
+        "ru": "M4 · тестовая версия 0.4.4"
+      },
+      "description": {
+        "en": "Self-contained Android weather app with multi-model forecasts and on-device verification. M1–M4 complete. Signed 0.4.4 prerelease updates DWD ICON GRIB2 endpoints, overlaps forecast and verification preparation, and adds opt-in diagnostic timings. No proprietary backend; physical ARM64 acceptance pending.",
+        "ru": "Автономное Android-приложение с прогнозами нескольких моделей и проверкой по наблюдениям на телефоне. M1–M4 завершены. Подписанная тестовая версия 0.4.4 обновляет источники DWD ICON GRIB2, совмещает получение прогноза с подготовкой проверки и добавляет замеры времени этапов по запросу. Собственного сервера нет; приёмка на реальном ARM64-устройстве впереди."
+      },
+      "platform": {
+        "en": "Android · Kotlin · Compose · M4",
+        "ru": "Android · Kotlin · Compose · M4"
+      }
+    },
+    {
+      "id": "kenato",
+      "name": "Kenato",
+      "type": "development",
+      "productPath": "/apps/kenato/",
+      "repoUrl": "https://github.com/StanleyLl0yd/kenato",
+      "icon": "/assets/icons/kenato.png",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Encrypted messaging for Android",
+        "ru": "Мессенджер с шифрованием для Android"
+      },
+      "summary": {
+        "en": "A messaging project with direct encrypted voice calls as a current development goal.",
+        "ru": "Проект мессенджера, в котором прямые зашифрованные звонки являются текущей целью разработки."
+      },
+      "status": {
+        "en": "M5 · Voice Core",
+        "ru": "M5 · голосовая связь"
+      },
+      "description": {
+        "en": "Encrypted messaging; signed 0.0.4 remains the latest published build and passed messaging acceptance on two Android devices. M5 targets one consented, end-to-end encrypted direct P2P audio call, without a TURN relay. Restrictive networks may prevent connection. Voice integration and physical acceptance are not complete.",
+        "ru": "Мессенджер с шифрованием. Последняя подписанная версия 0.0.4 прошла приёмку обмена сообщениями на двух Android-устройствах. Цель M5 — голосовой звонок с согласием, сквозным шифрованием и прямым P2P-соединением, без ретранслятора TURN. Ограничения сети могут помешать соединению. Интеграция звонков и приёмка на устройствах ещё не завершены."
+      },
+      "platform": {
+        "en": "Android · Kotlin · Go · 0.0.4 · M5",
+        "ru": "Android · Kotlin · Go · 0.0.4 · M5"
+      }
+    },
+    {
+      "id": "autobook",
+      "name": "AutoBook",
+      "type": "development",
+      "productPath": "/apps/autobook/",
+      "repoUrl": "https://github.com/StanleyLl0yd/autobook",
+      "icon": "/assets/icons/autobook.png",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Vehicle maintenance and expense tracker",
+        "ru": "Учёт обслуживания и расходов автомобиля"
+      },
+      "summary": {
+        "en": "Keep mileage, maintenance history and vehicle costs together.",
+        "ru": "Ведите историю пробега, обслуживания и расходов на автомобиль в одном месте."
+      },
+      "status": {
+        "en": "0.1.1 · Android test build",
+        "ru": "0.1.1 · тестовая сборка"
+      },
+      "description": {
+        "en": "Local-first vehicle service history for mileage, maintenance and costs. A signed v0.1.1 Android APK is available for testing on GitHub. Export and user-controlled backup are not yet implemented; uninstalling removes local records.",
+        "ru": "Локальная история автомобиля: пробег, обслуживание и расходы. Подписанный APK версии 0.1.1 доступен на GitHub для тестирования. Экспорт и резервное копирование пока не реализованы, при удалении приложения локальные записи теряются."
+      },
+      "platform": {
+        "en": "Android · Flutter · 0.1.1 · signed GitHub APK",
+        "ru": "Android · Flutter · 0.1.1 · подписанный APK на GitHub"
+      }
+    },
+    {
+      "id": "disk-usage",
+      "name": "DiskUsage",
+      "type": "development",
+      "productPath": "/apps/disk-usage/",
+      "repoUrl": "https://github.com/StanleyLl0yd/disk-usage",
+      "icon": "/assets/icons/disk-usage.png",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "macOS disk space analyzer",
+        "ru": "Анализатор дискового пространства macOS"
+      },
+      "summary": {
+        "en": "Explore disk usage through a tree and a sunburst visualization.",
+        "ru": "Изучайте использование диска с помощью дерева и радиальной диаграммы."
+      },
+      "status": {
+        "en": "0.2.1 · Public test",
+        "ru": "0.2.1 · тест опубликован"
+      },
+      "description": {
+        "en": "Native, privacy-first macOS disk analyzer with Tree and Sunburst views. R1–R7 are complete. Version 0.2.1 is published as an unsigned GitHub test release (universal macOS 14+ ZIP and DMG), with additional UI refinements. Real-Mac acceptance and notarization remain pending.",
+        "ru": "Нативный анализатор диска macOS с деревом и радиальной диаграммой, без отправки данных в облако. Этапы R1–R7 завершены. Тестовая версия 0.2.1 с доработками интерфейса опубликована на GitHub (универсальные ZIP и DMG для macOS 14+). Сборка не подписана и не нотаризована; приёмка на реальном Mac ещё впереди."
+      },
+      "platform": {
+        "en": "macOS · SwiftUI · R7 · 0.2.1 on GitHub",
+        "ru": "macOS · SwiftUI · R7 · 0.2.1 на GitHub"
+      }
+    },
+    {
+      "id": "tremana",
+      "name": "TreMana",
+      "type": "development",
+      "productPath": "/apps/tremana/",
+      "repoUrl": "https://github.com/StanleyLl0yd/tremana",
+      "icon": "/assets/icons/tremana.webp",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Transmission remote client for macOS",
+        "ru": "Клиент удалённого управления Transmission для macOS"
+      },
+      "summary": {
+        "en": "Manage torrents and files in Transmission from a native Mac interface.",
+        "ru": "Управляйте торрентами и файлами Transmission через нативный интерфейс Mac."
+      },
+      "status": {
+        "en": "0.5.5 · Signed Mac release",
+        "ru": "0.5.5 · подписанный релиз"
+      },
+      "description": {
+        "en": "Native macOS remote manager for Transmission. Signed v0.5.5 adds the approved cloud-and-arrows application icon. Torrent/file controls and separate saved column widths remain available. Double-click fit-to-content is still not fixed; physical-device acceptance remains pending.",
+        "ru": "Нативный клиент удалённого управления Transmission для macOS. Подписанный релиз 0.5.5 получил утверждённую иконку с облаком и стрелками. Управление торрентами и файлами, а также раздельное сохранение ширины столбцов сохранены. Автоподгонка по двойному щелчку пока не исправлена; проверка на реальном устройстве не завершена."
+      },
+      "platform": {
+        "en": "macOS 27+ · Apple Silicon · SwiftUI/AppKit · 0.5.5 · signed GitHub release",
+        "ru": "macOS 27+ · Apple Silicon · SwiftUI/AppKit · 0.5.5 · подписанный релиз GitHub"
+      }
+    },
+    {
+      "id": "copiva",
+      "name": "Copiva",
+      "type": "development",
+      "productPath": "/apps/copiva/",
+      "repoUrl": "https://github.com/StanleyLl0yd/Copiva",
+      "icon": null,
+      "mark": "CO",
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "macOS clipboard history manager",
+        "ru": "Менеджер истории буфера обмена macOS"
+      },
+      "summary": {
+        "en": "A local clipboard history project with searchable captured text in the current source implementation.",
+        "ru": "Проект локальной истории буфера обмена с поиском по сохранённому тексту в текущей реализации исходного кода."
+      },
+      "status": {
+        "en": "M1 · Device checks pending",
+        "ru": "M1 · проверка на Mac"
+      },
+      "description": {
+        "en": "Native macOS clipboard-history app. The published 0.0.1 build is an ad-hoc-signed menu-bar scaffold, without history or paste features. M1 source now implements opt-in text capture, SQLite search, a configurable shortcut and guarded picker/paste; real-Mac acceptance is pending. Pinning and rich-text support are planned.",
+        "ru": "Нативный менеджер буфера обмена для macOS. Опубликованная версия 0.0.1 пока умеет только запускаться и работать в строке меню. В исходном коде M1 уже есть включаемая история текста, SQLite-поиск, настраиваемая горячая клавиша и вставка из панели, но приёмка на реальном Mac ещё впереди. Закрепление и форматированный текст запланированы."
+      },
+      "platform": {
+        "en": "macOS 26+ · SwiftUI/AppKit · 0.0.1 scaffold release · M1",
+        "ru": "macOS 26+ · SwiftUI/AppKit · 0.0.1, релиз каркаса · M1"
+      }
+    },
+    {
+      "id": "what-fits",
+      "name": "What Fits?",
+      "type": "development",
+      "productPath": "/apps/what-fits/",
+      "repoUrl": "https://github.com/StanleyLl0yd/what-fits",
+      "icon": "/assets/icons/what-fits.svg",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Printer and toner compatibility finder",
+        "ru": "Поиск совместимых расходников для принтеров"
+      },
+      "summary": {
+        "en": "Identify a printer or multifunction device and find matching consumables backed by a source.",
+        "ru": "Определяйте модель принтера или МФУ и ищите совместимые расходники с подтверждающим источником."
+      },
+      "status": {
+        "en": "Prototype",
+        "ru": "Прототип"
+      },
+      "description": {
+        "en": "Identify a printer or MFP and find compatible consumables with evidence from a verified source.",
+        "ru": "Определение модели принтера или МФУ и поиск совместимых расходников с подтверждающим источником."
+      },
+      "platform": {
+        "en": "Android · Offline OCR · v0.0.10",
+        "ru": "Android · офлайн-OCR · v0.0.10"
+      }
+    },
+    {
+      "id": "bestshot",
+      "name": "BestShot",
+      "type": "development",
+      "productPath": "/apps/bestshot/",
+      "repoUrl": "https://github.com/StanleyLl0yd/bestshot",
+      "icon": null,
+      "mark": "BS",
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Offline best photo selector",
+        "ru": "Офлайн-выбор лучших фотографий"
+      },
+      "summary": {
+        "en": "Find promising frames in a short photo series using experimental local ranking.",
+        "ru": "Находите удачные кадры в короткой серии фотографий с помощью экспериментального локального ранжирования."
+      },
+      "status": {
+        "en": "Prototype",
+        "ru": "Прототип"
+      },
+      "description": {
+        "en": "Native offline selection of the strongest frames from short photo series. AI-assisted ranking is experimental; real-device acceptance remains pending.",
+        "ru": "Нативный офлайн-выбор лучших кадров из серии фотографий. Оценка с помощью ИИ пока экспериментальная, приёмка на реальных устройствах ещё впереди."
+      },
+      "platform": {
+        "en": "macOS · Android",
+        "ru": "macOS · Android"
+      }
+    },
+    {
+      "id": "fairprice",
+      "name": "FairPrice",
+      "type": "development",
+      "productPath": "/apps/fairprice/",
+      "repoUrl": "https://github.com/StanleyLl0yd/fairprice",
+      "icon": null,
+      "mark": "FP",
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Unit price comparison from shelf labels",
+        "ru": "Сравнение удельных цен по ценникам"
+      },
+      "summary": {
+        "en": "Compare prices per unit from photographed Russian shelf labels.",
+        "ru": "Сравнивайте цены за единицу товара по фотографиям российских ценников."
+      },
+      "status": {
+        "en": "Beta test",
+        "ru": "Тестовая бета"
+      },
+      "description": {
+        "en": "Compare unit prices from Russian shelf-label photos using offline Cyrillic OCR. A signed beta is available for testing; real-photo recognition quality is not yet accepted.",
+        "ru": "Сравнение цены за единицу товара по фотографиям российских ценников с офлайн-распознаванием кириллицы. Есть подписанная тестовая бета; качество распознавания реальных ценников пока не подтверждено."
+      },
+      "platform": {
+        "en": "Android · Kotlin · OCR",
+        "ru": "Android · Kotlin · OCR"
+      }
+    },
+    {
+      "id": "parknote",
+      "name": "ParkNote",
+      "type": "development",
+      "productPath": "/apps/parknote/",
+      "repoUrl": "https://github.com/StanleyLl0yd/parknote",
+      "icon": null,
+      "mark": "PN",
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Parking location notes for Android",
+        "ru": "Заметки о месте парковки для Android"
+      },
+      "summary": {
+        "en": "Record a parking location using notes, photos, garage markers and optional GPS.",
+        "ru": "Запоминайте место парковки с помощью заметок, фотографий, отметок паркинга и необязательной геопозиции."
+      },
+      "status": {
+        "en": "Pre-release",
+        "ru": "До релиза"
+      },
+      "description": {
+        "en": "Offline parking-location notes with optional photos, garage markers and GPS. Emulator tests pass; physical-device acceptance is still needed.",
+        "ru": "Офлайн-заметки о месте парковки: фотографии, этаж и сектор паркинга, необязательная геопозиция. Тесты эмулятора пройдены, приёмка на устройствах ещё нужна."
+      },
+      "platform": {
+        "en": "Android · Kotlin · Compose",
+        "ru": "Android · Kotlin · Compose"
+      }
+    },
+    {
+      "id": "it-adds-up",
+      "name": "Сошлось?",
+      "type": "development",
+      "productPath": "/apps/it-adds-up/",
+      "repoUrl": "https://github.com/StanleyLl0yd/it-adds-up",
+      "icon": "/assets/icons/it-adds-up.png",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Shift and pay tracker for Android",
+        "ru": "Учёт рабочих смен и зарплаты для Android"
+      },
+      "summary": {
+        "en": "Track work schedules and estimated earnings and reconcile them with payslips.",
+        "ru": "Ведите график работы, рассчитывайте ожидаемый заработок и сверяйте его с расчётными листками."
+      },
+      "status": {
+        "en": "0.3.0 · Alpha test",
+        "ru": "0.3.0 · альфа"
+      },
+      "description": {
+        "en": "Local-first Android shift and pay tracker: schedules, earnings forecasts, payslip reconciliation, CSV export and encrypted backups. The 0.3.0 alpha APK is signed with a CI test key, not a store release; test ads appear only after consent.",
+        "ru": "Локальный учёт смен, заработка и выплат на Android: графики, прогноз, сверка с расчётным листком, CSV и зашифрованные резервные копии. Альфа 0.3.0 подписана тестовым ключом CI и не выпущена в магазинах; тестовая реклама показывается только с согласия."
+      },
+      "platform": {
+        "en": "Android 8+ · Kotlin/Compose · 0.3.0-alpha.1 · test APK on GitHub",
+        "ru": "Android 8+ · Kotlin/Compose · 0.3.0-alpha.1 · тестовый APK на GitHub"
+      }
+    },
+    {
+      "id": "lockpeek",
+      "name": "LockPeek",
+      "type": "development",
+      "productPath": "/apps/lockpeek/",
+      "repoUrl": "https://github.com/StanleyLl0yd/LockPeek",
+      "icon": "/assets/icons/lockpeek.ico",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Windows file handle inspector",
+        "ru": "Поиск открытых дескрипторов файлов Windows"
+      },
+      "summary": {
+        "en": "Investigate processes that hold file handles and use read-only diagnostic guidance.",
+        "ru": "Исследуйте процессы с открытыми дескрипторами файлов и используйте безопасные диагностические рекомендации."
+      },
+      "status": {
+        "en": "0.3.5 · Client testing",
+        "ru": "0.3.5 · проверка на ПК"
+      },
+      "description": {
+        "en": "Portable Windows file-handle inspector with tray operation, File ID matching, a non-mutating DELETE-access diagnostic and read-only process guidance. Published unsigned v0.3.5 adds localized safe manual advice. Open handles do not prove a deletion lock; incomplete scans can miss matches. Final M5 and independent client acceptance remain open. No forced process termination or foreign handle closure.",
+        "ru": "Портативная утилита Windows для поиска открытых дескрипторов файла: область уведомлений, сопоставление по File ID, проверка доступа DELETE без изменения файла и справочная информация о процессах. Неподписанная версия 0.3.5 добавляет локализованные рекомендации по безопасным ручным действиям. Открытый дескриптор не доказывает блокировку удаления, неполная проверка может пропустить процессы. Итоговая приёмка M5 и независимые проверки ещё не завершены. Принудительного завершения процессов и закрытия чужих дескрипторов нет."
+      },
+      "platform": {
+        "en": "Windows 10/11 x64 · C++23/Win32 · 0.3.5 · M5",
+        "ru": "Windows 10/11 x64 · C++23/Win32 · 0.3.5 · M5"
+      }
+    },
+    {
+      "id": "trivzor",
+      "name": "Trivzor",
+      "type": "development",
+      "productPath": "/apps/trivzor/",
+      "repoUrl": "https://github.com/StanleyLl0yd/trivzor",
+      "icon": "/assets/icons/trivzor.svg",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Windows personal security and privacy monitor",
+        "ru": "Монитор безопасности и приватности Windows"
+      },
+      "summary": {
+        "en": "A native Windows security project that currently exposes selected audit observations and policy status.",
+        "ru": "Нативный проект мониторинга Windows, который сейчас показывает отдельные события аудита и состояние политики."
+      },
+      "status": {
+        "en": "M0 · Early development",
+        "ru": "M0 · ранняя разработка"
+      },
+      "description": {
+        "en": "Native personal security and privacy monitor for Windows. Early diagnostic UI displays selected Windows Security observations and audit-policy status. Controlled server tests do not establish remote-origin attribution, screen-recording detection or Windows 10/11 client coverage. No downloadable release or installer yet.",
+        "ru": "Нативный монитор безопасности и приватности для Windows. Ранний диагностический интерфейс показывает отдельные события безопасности Windows и состояние политики аудита. Контролируемые серверные испытания пока не доказывают удалённый источник событий, обнаружение записи экрана или покрытие Windows 10/11. Опубликованной сборки и установщика пока нет."
+      },
+      "platform": {
+        "en": "Windows 10/11 x64 · Rust · M0",
+        "ru": "Windows 10/11 x64 · Rust · M0"
+      }
+    },
+    {
+      "id": "rarog",
+      "name": "Rarog",
+      "type": "development",
+      "productPath": "/apps/rarog/",
+      "repoUrl": "https://github.com/StanleyLl0yd/rarog",
+      "icon": "/assets/icons/rarog.png",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Independent Rust web engine",
+        "ru": "Независимый веб-движок на Rust"
+      },
+      "summary": {
+        "en": "An independent browser-engine project focused on implementation and web compatibility research.",
+        "ru": "Независимый проект браузерного движка, ориентированный на реализацию и исследование веб-совместимости."
+      },
+      "status": {
+        "en": "R6 · Compatibility research",
+        "ru": "R6 · проверка совместимости"
+      },
+      "description": {
+        "en": "Independent Rust-first Web engine: R0–R5 complete, R6 compatibility evidence in progress. Not yet compatible with the general Web or ready for production browsing.",
+        "ru": "Независимый веб-движок на Rust: R0–R5 завершены, R6 собирает доказательства совместимости. Пока не готов к повседневной работе в интернете."
+      },
+      "platform": {
+        "en": "Rust · Windows-first",
+        "ru": "Rust · Windows-first"
+      }
+    },
+    {
+      "id": "zorya",
+      "name": "Zorya",
+      "type": "development",
+      "productPath": "/apps/zorya/",
+      "repoUrl": "https://github.com/StanleyLl0yd/zorya",
+      "icon": "/assets/icons/zorya.png",
+      "mark": null,
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Experimental Rust web browser for Windows",
+        "ru": "Экспериментальный браузер на Rust для Windows"
+      },
+      "summary": {
+        "en": "A native browser project built on the independent Rarog web engine.",
+        "ru": "Проект нативного браузера на базе независимого веб-движка Rarog."
+      },
+      "status": {
+        "en": "0.1.0 · Technical preview",
+        "ru": "0.1.0 · тестовая версия"
+      },
+      "description": {
+        "en": "Experimental Windows browser built on Rarog. Published unsigned 0.1.0 demonstrates the native shell and engine presentation. Newer source builds include HTTP(S) navigation, browser controls, local history and bookmarks, and profile management. These changes are not in the published 0.1.0 ZIP. Not ready for everyday browsing.",
+        "ru": "Экспериментальный Windows-браузер на базе Rarog. Опубликованная неподписанная версия 0.1.0 демонстрирует нативное окно и вывод веб-движка. В новых исходных сборках есть HTTP(S)-навигация, элементы управления браузером, локальная история и закладки, управление профилями. Эти изменения не входят в опубликованный ZIP 0.1.0. Для повседневной работы пока не готов."
+      },
+      "platform": {
+        "en": "Rust · Windows 10/11",
+        "ru": "Rust · Windows 10/11"
+      }
+    },
+    {
+      "id": "tredecadia",
+      "name": "Tredecadia",
+      "type": "research",
+      "productPath": "/research/tredecadia/",
+      "repoUrl": "https://github.com/StanleyLl0yd/tredecadia",
+      "icon": null,
+      "mark": "13",
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "13-month perpetual calendar standard",
+        "ru": "Стандарт вечного календаря из 13 месяцев"
+      },
+      "summary": {
+        "en": "Explore a calendar specification with thirteen months of twenty-eight days each.",
+        "ru": "Изучите спецификацию календаря из тринадцати месяцев по двадцать восемь дней."
+      },
+      "status": {
+        "en": "Stable standard 1.1",
+        "ru": "Стандарт 1.1"
+      },
+      "description": {
+        "en": "Open 13-month, 28-day perpetual calendar standard. Stable v1.1.0 adds six reviewed month-name display profiles (nine stable in total) without changing the v1 calendar rules. This is a standard, not a calendar app.",
+        "ru": "Открытый стандарт календаря: 13 месяцев по 28 дней. Стабильная v1.1.0 добавляет шесть проверенных профилей отображения названий месяцев (всего девять), не меняя правил календаря v1. Это не приложение-календарь."
+      },
+      "platform": {
+        "en": "Open calendar standard",
+        "ru": "Open calendar standard"
+      }
+    },
+    {
+      "id": "morph-kem",
+      "name": "MORPH-KEM",
+      "type": "research",
+      "productPath": "/research/morph-kem/",
+      "repoUrl": "https://github.com/StanleyLl0yd/morph-kem",
+      "icon": null,
+      "mark": "MK",
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "Post-quantum cryptographic research",
+        "ru": "Исследование постквантовой криптографии"
+      },
+      "summary": {
+        "en": "Investigate mathematical foundations through attack-first research; this is not a usable cryptographic product.",
+        "ru": "Исследование математических основ с приоритетом анализа атак; это не готовый криптографический продукт."
+      },
+      "status": {
+        "en": "Research only",
+        "ru": "Только исследование"
+      },
+      "description": {
+        "en": "Attack-first mathematical research into potential cryptographic constructions. No accepted secure KEM exists; never use it to protect data.",
+        "ru": "Математическое исследование криптографических конструкций с приоритетом анализа атак. Подтверждённого безопасного KEM нет; для защиты данных использовать нельзя."
+      },
+      "platform": {
+        "en": "Post-quantum cryptography · Python",
+        "ru": "Post-quantum cryptography · Python"
+      }
+    },
+    {
+      "id": "ps-toolbox",
+      "name": "PS Toolbox",
+      "type": "research",
+      "productPath": "/research/ps-toolbox/",
+      "repoUrl": "https://github.com/StanleyLl0yd/ps-toolbox",
+      "icon": null,
+      "mark": "PS",
+      "lastmod": "2026-12-08",
+      "title": {
+        "en": "PowerShell system administration scripts",
+        "ru": "Скрипты PowerShell для системного администрирования"
+      },
+      "summary": {
+        "en": "Explore practical PowerShell scripts for routine administration and automation.",
+        "ru": "Изучите практические скрипты PowerShell для повседневного администрирования и автоматизации."
+      },
+      "status": {
+        "en": "Script collection",
+        "ru": "Коллекция скриптов"
+      },
+      "description": {
+        "en": "Public collection of practical PowerShell scripts for everyday administration and automation.",
+        "ru": "Открытая коллекция практических скриптов PowerShell для повседневного администрирования и автоматизации."
+      },
+      "platform": {
+        "en": "PowerShell",
+        "ru": "PowerShell"
+      }
     }
   ]
 }
