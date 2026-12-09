@@ -180,7 +180,7 @@
     },
     {
       "id": "password-generator",
-      "lastmod": "2026-10-22",
+      "lastmod": "2026-12-09",
       "name": "Password Generator",
       "localizedName": {
         "en": "Password Generator",
@@ -263,7 +263,8 @@
           "src": "/assets/screenshots/my-cycle/privacy-report.png",
           "label": "Privacy and local report"
         }
-      ]
+      ],
+      "lastmod": "2026-12-09"
     },
     {
       "id": "biorhythms",
@@ -309,7 +310,8 @@
           "src": "/assets/screenshots/biorhythms/05_widget.png",
           "label": "Widget"
         }
-      ]
+      ],
+      "lastmod": "2026-12-09"
     },
     {
       "id": "everon",
@@ -354,7 +356,7 @@
     {
       "id": "refresh-all-tabs",
       "name": "Refresh All Tabs",
-      "lastmod": "2026-10-14",
+      "lastmod": "2026-12-09",
       "localizedName": {
         "en": "Refresh All Tabs",
         "ru": "Refresh All Tabs"
@@ -384,7 +386,7 @@
     },
     {
       "id": "copyfix",
-      "lastmod": "2026-11-05",
+      "lastmod": "2026-12-09",
       "name": "CopyFix",
       "localizedName": {
         "en": "CopyFix",
