@@ -422,20 +422,20 @@
       "mark": null,
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Time-loop strategy arcade",
-        "ru": "Стратегическая аркада с временными петлями"
+        "en": "Time-loop strategy game",
+        "ru": "Стратегическая игра с петлями времени"
       },
       "summary": {
-        "en": "Plan actions around recorded versions of your previous runs.",
-        "ru": "Планируйте действия с учётом записанных предыдущих прохождений."
+        "en": "Your past moves keep playing. Work with them to survive and build a better run.",
+        "ru": "Каждый ваш ход становится частью прошлого, которое продолжает жить. Научитесь действовать вместе со своими прошлыми версиями."
       },
       "status": {
         "en": "R1 · Pre-alpha",
         "ru": "R1 · пре-альфа"
       },
       "description": {
-        "en": "Minimalist strategy arcade where recorded past selves become a system; R1 now includes measured playtest metrics, a first balance pass and validation samples alongside accessible controls and deterministic feedback.",
-        "ru": "Минималистичная стратегическая аркада, где записанные прошлые версии становятся системой; R1 уже включает измеримые метрики плейтестов, первый проход баланса и проверочные выборки вместе с доступным управлением и детерминированной обратной связью."
+        "en": "A minimalist strategy game in which earlier moves become part of the current run. R1 adds accessible controls, deterministic feedback, initial balancing and playtest measurements.",
+        "ru": "Минималистичная аркада, где прошлые ходы помогают или мешают в настоящем. На этапе R1 улучшены управление и предсказуемость обратной связи, начата настройка баланса и собраны результаты игровых проверок."
       },
       "platform": {
         "en": "Android · Kotlin · Compose · R1",
@@ -444,18 +444,18 @@
       "iconAlt": "RERUNA app icon",
       "capabilities": [
         {
-          "en": "Plan a run around previously recorded actions.",
-          "ru": "Планируйте прохождение с учётом ранее записанных действий."
+          "en": "Plan moves around your earlier recordings.",
+          "ru": "Стройте тактику с учётом уже записанных ходов."
         },
         {
-          "en": "Explore a minimalist strategy arcade with deterministic feedback.",
-          "ru": "Исследуйте минималистичную стратегическую аркаду с детерминированной обратной связью."
+          "en": "Experiment with a game whose rules give consistent results for the same moves.",
+          "ru": "Ищите удачные комбинации: одинаковая последовательность ходов даёт одинаковый результат."
         }
       ],
       "socialImage": "/assets/icons/reruna.png",
       "overview": {
-        "en": "Every eight moves become a repeating Rerun, and up to six earlier recordings can remain active. The board wraps at the edges, and each movement advances the world. Players coordinate their present and recorded movements to collect Sparks, create Syncs and charge Resonance while managing Entropy. The deterministic Kotlin engine and directional controls are part of the current playable pre-alpha; balancing and playtesting remain development work.",
-        "ru": "Каждые восемь ходов превращаются в повторяющуюся запись Rerun; одновременно могут действовать до шести таких записей. Поле замкнуто по краям, а мир движется вперёд при каждом ходе. Игрок координирует текущие и записанные движения, собирает Sparks, создаёт Syncs и заряжает Resonance, контролируя Entropy. Детерминированный движок Kotlin и кнопки направления уже входят в играбельную пре-альфу; балансировка и плейтесты продолжаются."
+        "en": "Every eight moves become a repeating Rerun, with up to six recordings active at once. The board wraps at the edges; each move advances the game. Collect Sparks, coordinate your recordings to create Syncs, charge Resonance and keep Entropy under control. The playable Kotlin pre-alpha already includes deterministic game rules and direction buttons. Balancing and playtesting continue.",
+        "ru": "Игра запоминает каждые восемь ходов, а затем повторяет их по кругу. Одновременно могут действовать до шести таких записей — Reruns. Поле замкнуто по краям, и время движется только вместе с игроком. Собирайте Sparks, создавайте Syncs, заряжайте Resonance и следите за Entropy. В ранней игровой версии на Kotlin уже работают детерминированные правила и кнопки направления; баланс и удобство игры ещё проверяются."
       }
     },
     {
@@ -468,20 +468,20 @@
       "mark": null,
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Multi-model weather forecasts for Android",
-        "ru": "Прогноз погоды по нескольким моделям для Android"
+        "en": "Multi-model weather forecasts",
+        "ru": "Прогноз погоды по нескольким моделям"
       },
       "summary": {
-        "en": "Compare forecasts and their verification against observations on your phone.",
-        "ru": "Сопоставляйте прогнозы и их проверку по наблюдениям прямо на телефоне."
+        "en": "See a combined forecast and compare it with weather observations, right on your Android phone.",
+        "ru": "Один прогноз погоды на экране телефона с возможностью сравнить его с наблюдениями и прогнозами разных моделей."
       },
       "status": {
         "en": "M4 · 0.4.4 test build",
         "ru": "M4 · тестовая версия 0.4.4"
       },
       "description": {
-        "en": "Self-contained Android weather app with multi-model forecasts and on-device verification. M1–M4 complete. Signed 0.4.4 prerelease updates DWD ICON GRIB2 endpoints, overlaps forecast and verification preparation, and adds opt-in diagnostic timings. No proprietary backend; physical ARM64 acceptance pending.",
-        "ru": "Автономное Android-приложение с прогнозами нескольких моделей и проверкой по наблюдениям на телефоне. M1–M4 завершены. Подписанная тестовая версия 0.4.4 обновляет источники DWD ICON GRIB2, совмещает получение прогноза с подготовкой проверки и добавляет замеры времени этапов по запросу. Собственного сервера нет; приёмка на реальном ARM64-устройстве впереди."
+        "en": "MeteoOne combines weather models and checks forecasts against observations on your phone, without a proprietary backend. M1–M4 are complete. Signed test build 0.4.4 updates DWD ICON GRIB2 sources, overlaps forecast retrieval and verification preparation, and offers optional diagnostic timings. Physical ARM64 testing remains outstanding.",
+        "ru": "MeteoOne объединяет прогнозы разных погодных моделей и сверяет их с наблюдениями прямо на телефоне. Собственного сервера нет. Этапы M1–M4 завершены: в подписанной тестовой сборке 0.4.4 обновлены источники DWD ICON GRIB2, часть операций выполняется параллельно, а по желанию можно замерить время обработки. Проверка на физическом ARM64-устройстве ещё предстоит."
       },
       "platform": {
         "en": "Android · Kotlin · Compose · M4",
@@ -490,18 +490,18 @@
       "iconAlt": "MeteoOne app icon",
       "capabilities": [
         {
-          "en": "Combine several weather forecast models on Android.",
-          "ru": "Объединяйте прогнозы нескольких погодных моделей на Android."
+          "en": "Combine forecasts from several weather models.",
+          "ru": "Получайте единый прогноз на основе нескольких моделей."
         },
         {
-          "en": "Compare forecasts with observations using on-device verification.",
-          "ru": "Сопоставляйте прогнозы с наблюдениями с помощью проверки на устройстве."
+          "en": "Compare forecasts with observations on the phone.",
+          "ru": "Сверяйте прогнозы с фактическими наблюдениями без отдельного сервера."
         }
       ],
       "socialImage": "/assets/icons/meteoone.png",
       "overview": {
-        "en": "MeteoOne is designed to present one useful local forecast while retaining the ability to compare individual weather models. Weather models and the services that supply their data are treated separately. Decoding, comparison with observations and forecast fusion are performed on the phone. The product design prioritizes usable cached forecasts when a provider fails and avoids presenting unvalidated confidence values as calibrated probabilities.",
-        "ru": "MeteoOne ориентирован на единый понятный локальный прогноз с возможностью сравнения отдельных погодных моделей. Метеорологические модели и сервисы, которые поставляют их данные, рассматриваются отдельно. Декодирование данных, сравнение с наблюдениями и объединение прогнозов выполняются на телефоне. В проекте предусмотрено сохранение доступного кэшированного прогноза при отказе источника; неподтверждённые оценки уверенности не должны выдаваться за калиброванные вероятности."
+        "en": "MeteoOne aims to give you one clear local forecast without hiding the individual models. It distinguishes weather models from their data providers. Data decoding, verification and forecast fusion take place on the device. The design keeps a usable cached forecast visible if a provider fails and avoids presenting unvalidated confidence values as calibrated probabilities.",
+        "ru": "Не нужно открывать несколько погодных приложений, чтобы сравнить прогнозы. MeteoOne рассчитывает общий прогноз, но позволяет посмотреть данные отдельных моделей. Модели и поставщики данных рассматриваются отдельно; обработка, проверка и объединение прогнозов происходят на телефоне. Если источник недоступен, приложение должно сохранять уже полученный полезный прогноз. Оценки уверенности не выдаются за статистически проверенные вероятности."
       }
     },
     {
@@ -514,20 +514,20 @@
       "mark": null,
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Encrypted messaging for Android",
-        "ru": "Мессенджер с шифрованием для Android"
+        "en": "Private encrypted messaging",
+        "ru": "Мессенджер с шифрованием"
       },
       "summary": {
-        "en": "A messaging project with direct encrypted voice calls as a current development goal.",
-        "ru": "Проект мессенджера, в котором прямые зашифрованные звонки являются текущей целью разработки."
+        "en": "Private one-to-one messages on Android, with direct encrypted calls in development.",
+        "ru": "Личное общение один на один на Android. Обмен зашифрованными сообщениями уже реализован, голосовые звонки пока в разработке."
       },
       "status": {
         "en": "M5 · Voice Core",
         "ru": "M5 · голосовая связь"
       },
       "description": {
-        "en": "Encrypted messaging; signed 0.0.4 remains the latest published build and passed messaging acceptance on two Android devices. M5 targets one consented, end-to-end encrypted direct P2P audio call, without a TURN relay. Restrictive networks may prevent connection. Voice integration and physical acceptance are not complete.",
-        "ru": "Мессенджер с шифрованием. Последняя подписанная версия 0.0.4 прошла приёмку обмена сообщениями на двух Android-устройствах. Цель M5 — голосовой звонок с согласием, сквозным шифрованием и прямым P2P-соединением, без ретранслятора TURN. Ограничения сети могут помешать соединению. Интеграция звонков и приёмка на устройствах ещё не завершены."
+        "en": "Signed build 0.0.4 is the latest published version and passed messaging tests on two Android devices. M5 focuses on an agreed, end-to-end encrypted direct audio call without a TURN relay. Some networks may prevent a connection; call integration and device testing are not complete.",
+        "ru": "Последняя опубликованная подписанная сборка 0.0.4 прошла проверку обмена сообщениями на двух Android-устройствах. На этапе M5 разрабатывается голосовой звонок по согласию участников со сквозным шифрованием и прямым P2P-соединением, без TURN-сервера. В некоторых сетях связь может не установиться. Интеграция звонков и проверки на устройствах ещё не закончены."
       },
       "platform": {
         "en": "Android · Kotlin · Go · 0.0.4 · M5",
@@ -536,18 +536,18 @@
       "iconAlt": "Kenato app icon",
       "capabilities": [
         {
-          "en": "Follow the encrypted messaging implementation already tested on two Android devices.",
-          "ru": "Изучайте реализацию обмена зашифрованными сообщениями, прошедшую проверку на двух Android-устройствах."
+          "en": "The published build has encrypted messaging tested on two Android devices.",
+          "ru": "Обмен зашифрованными сообщениями проверен на двух Android-устройствах."
         },
         {
-          "en": "Direct encrypted audio calls remain a development goal, not a feature of the published build.",
-          "ru": "Прямые зашифрованные аудиозвонки пока являются целью разработки, а не функцией опубликованной сборки."
+          "en": "Direct encrypted audio calls are in development, not included in the published build.",
+          "ru": "Прямые звонки с шифрованием пока не входят в опубликованную сборку."
         }
       ],
       "socialImage": "/assets/icons/kenato.png",
       "overview": {
-        "en": "Kenato is aimed at private one-to-one communication without requiring a phone number or email address. Its design uses invitations for contact establishment and separates private identity keys from the server. Encrypted messaging has reached a published test build; direct encrypted voice is still being developed. The current direct-call milestone does not promise connectivity through every restrictive network, and a production calling service is not yet available.",
-        "ru": "Kenato ориентирован на приватное общение один на один без обязательного номера телефона или электронной почты. Контакты устанавливаются по приглашениям, а архитектура предусматривает отделение закрытых ключей идентификации от сервера. Зашифрованные сообщения уже вошли в опубликованную тестовую сборку; прямая зашифрованная голосовая связь ещё разрабатывается. Текущий этап прямых звонков не гарантирует соединение в любой сети с ограничениями, а готовый голосовой сервис пока недоступен."
+        "en": "Kenato is designed for private conversations without a phone number or email address. Contacts are added by invitation, and private identity keys are kept apart from the server by design. Encrypted messaging is available in a test build. Direct voice calls remain a work in progress, and there is no production calling service or promise of connectivity on every restrictive network.",
+        "ru": "Kenato создаётся для личного общения без привязки к номеру телефона или электронной почте. Добавить собеседника можно по приглашению; по замыслу проекта закрытые ключи идентификации не должны попадать на сервер. Зашифрованными сообщениями уже можно обмениваться в тестовой версии. Голосовая связь ещё не готова к полноценному использованию: в сетях с ограничениями прямое соединение может быть невозможно."
       }
     },
     {
@@ -560,20 +560,20 @@
       "mark": null,
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Vehicle maintenance and expense tracker",
-        "ru": "Учёт обслуживания и расходов автомобиля"
+        "en": "Vehicle service and expense tracker",
+        "ru": "Сервисная книжка автомобиля"
       },
       "summary": {
-        "en": "Keep mileage, maintenance history and vehicle costs together.",
-        "ru": "Ведите историю пробега, обслуживания и расходов на автомобиль в одном месте."
+        "en": "Keep a record of your car's mileage, maintenance and running costs in one place.",
+        "ru": "Пробег, выполненные работы, расходы и предстоящее обслуживание автомобиля — в одной сервисной книжке."
       },
       "status": {
         "en": "0.1.1 · Android test build",
         "ru": "0.1.1 · тестовая сборка"
       },
       "description": {
-        "en": "Local-first vehicle service history for mileage, maintenance and costs. A signed v0.1.1 Android APK is available for testing on GitHub. Export and user-controlled backup are not yet implemented; uninstalling removes local records.",
-        "ru": "Локальная история автомобиля: пробег, обслуживание и расходы. Подписанный APK версии 0.1.1 доступен на GitHub для тестирования. Экспорт и резервное копирование пока не реализованы, при удалении приложения локальные записи теряются."
+        "en": "A local vehicle service diary. A signed Android APK (0.1.1) is available on GitHub for testing. Export and user-managed backups are not implemented yet, so uninstalling the app removes its records.",
+        "ru": "Электронная сервисная книжка с локальным хранением данных. Подписанную тестовую сборку 0.1.1 для Android можно скачать на GitHub. Экспорт и резервное копирование пока не предусмотрены, поэтому при удалении приложения записи будут потеряны."
       },
       "platform": {
         "en": "Android · Flutter · 0.1.1 · signed GitHub APK",
@@ -582,18 +582,18 @@
       "iconAlt": "AutoBook project mark",
       "capabilities": [
         {
-          "en": "Keep mileage, maintenance events and expenses in one vehicle history.",
-          "ru": "Храните пробег, обслуживание и расходы в единой истории автомобиля."
+          "en": "Log mileage, service jobs and expenses in one history.",
+          "ru": "Записывайте пробег, работы и расходы, чтобы не терять историю обслуживания."
         },
         {
-          "en": "The test build stores records locally; export and backup are not yet available.",
-          "ru": "Тестовая сборка хранит записи локально; экспорт и резервное копирование пока недоступны."
+          "en": "Records stay on the device; export and backup are not yet available.",
+          "ru": "Данные хранятся на устройстве. Экспорта и резервного копирования пока нет."
         }
       ],
       "socialImage": "/assets/icons/autobook.png",
       "overview": {
-        "en": "Vehicle service records are easier to use when mileage, jobs and costs share a chronological history. AutoBook's Android implementation supports multiple maintenance items per service event, kilometre- and date-based maintenance schedules, and annual expense summaries. The data is stored in a local SQLite database. Before testing, remember that the existing test version has no user-controlled export or backup.",
-        "ru": "Когда пробег, работы и расходы собраны в хронологической истории, проще планировать обслуживание автомобиля. В Android-реализации AutoBook одна запись обслуживания может содержать несколько работ, а график обслуживания учитывает пробег и даты. Есть годовые сводки расходов. Данные хранятся в локальной базе SQLite. При тестировании важно учитывать, что в существующей тестовой версии пока нет пользовательского экспорта и резервного копирования."
+        "en": "Group several maintenance jobs in one service record, schedule future work by mileage or date, and see an annual expense summary. The Android version uses a local SQLite database. Before testing, remember that you cannot yet export or back up your records.",
+        "ru": "В одну запись о посещении сервиса можно добавить несколько работ. Планируйте следующее обслуживание по пробегу или дате и смотрите сводку расходов за год. Android-версия хранит историю в локальной базе SQLite. Пока нельзя самостоятельно экспортировать данные или создать резервную копию — учитывайте это при тестировании."
       }
     },
     {
@@ -606,20 +606,20 @@
       "mark": null,
       "lastmod": "2026-12-09",
       "title": {
-        "en": "macOS disk space analyzer",
-        "ru": "Анализатор дискового пространства macOS"
+        "en": "Disk space analyzer for Mac",
+        "ru": "Анализатор дискового пространства для Mac"
       },
       "summary": {
-        "en": "Explore disk usage through a tree and a sunburst visualization.",
-        "ru": "Изучайте использование диска с помощью дерева и радиальной диаграммы."
+        "en": "Find out what's taking up space on your Mac with a folder tree and sunburst chart.",
+        "ru": "Узнайте, какие файлы и папки занимают место на Mac: в виде дерева или круговой диаграммы."
       },
       "status": {
         "en": "0.2.1 · Public test",
-        "ru": "0.2.1 · тест опубликован"
+        "ru": "0.2.1 · открытое тестирование"
       },
       "description": {
-        "en": "Native, privacy-first macOS disk analyzer with Tree and Sunburst views. R1–R7 are complete. Version 0.2.1 is published as an unsigned GitHub test release (universal macOS 14+ ZIP and DMG), with additional UI refinements. Real-Mac acceptance and notarization remain pending.",
-        "ru": "Нативный анализатор диска macOS с деревом и радиальной диаграммой, без отправки данных в облако. Этапы R1–R7 завершены. Тестовая версия 0.2.1 с доработками интерфейса опубликована на GitHub (универсальные ZIP и DMG для macOS 14+). Сборка не подписана и не нотаризована; приёмка на реальном Mac ещё впереди."
+        "en": "A native Mac disk analyzer with tree and sunburst views that keeps data local. R1–R7 are complete. Unsigned test release 0.2.1 is available on GitHub as universal ZIP and DMG packages for macOS 14+, with further interface refinements. Physical Mac testing and notarization are still pending.",
+        "ru": "Нативный анализатор диска для macOS с деревом папок и круговой диаграммой. Данные не отправляются в облако. Этапы R1–R7 завершены; на GitHub доступна тестовая версия 0.2.1 с доработками интерфейса в универсальных архивах ZIP и DMG для macOS 14 и новее. Сборка не подписана и не прошла нотарификацию Apple, проверка на реальном Mac ещё предстоит."
       },
       "platform": {
         "en": "macOS · SwiftUI · R7 · 0.2.1 on GitHub",
@@ -628,18 +628,18 @@
       "iconAlt": "DiskUsage project mark",
       "capabilities": [
         {
-          "en": "Inspect disk usage in tree and sunburst views.",
-          "ru": "Анализируйте дисковое пространство в виде дерева и радиальной диаграммы."
+          "en": "Inspect folder and file sizes in two complementary views.",
+          "ru": "Найдите объёмные папки и файлы с помощью двух режимов просмотра."
         },
         {
-          "en": "Try the published macOS test release with its signing and notarization limitations in mind.",
-          "ru": "Учитывайте отсутствие подписи и нотаризации при использовании опубликованной тестовой версии macOS."
+          "en": "Try the test release, noting that it is unsigned and not notarized.",
+          "ru": "Попробуйте тестовую сборку, учитывая отсутствие подписи и нотарификации Apple."
         }
       ],
       "socialImage": "/assets/icons/disk-usage.png",
       "overview": {
-        "en": "DiskUsage helps investigate which folders or files occupy storage before deciding what to remove. A sortable tree exposes folder sizes, while the sunburst view makes large branches easier to spot. Completed scan results support local search by name or path and a view of the largest files. Revealing an item in Finder and moving it to Trash are available actions; review the target before deleting anything. No account is needed for local scanning.",
-        "ru": "DiskUsage помогает выяснить, какие папки и файлы занимают место, прежде чем решать, что удалять. Сортируемое дерево показывает размеры папок, а радиальная диаграмма помогает заметить крупные ветви. По результатам завершённого сканирования доступны локальный поиск по имени или пути и список крупнейших файлов. Объект можно открыть в Finder или переместить в Корзину; перед удалением проверьте выбранный объект. Для локального сканирования учётная запись не нужна."
+        "en": "Before deleting anything, see which folders and files occupy the most storage. Sort the folder tree by size or use the sunburst chart to spot large branches. After scanning, search by name or path, view the largest files, reveal an item in Finder or move it to Trash. Check your selection before removing anything. No account is needed for local scanning.",
+        "ru": "Прежде чем освобождать диск, удобно понять, на что ушло место. Сортируйте дерево папок по размеру или ищите самые объёмные ветви на круговой диаграмме. После сканирования можно искать по имени и пути, открыть список крупнейших файлов, показать выбранный объект в Finder или отправить его в Корзину. Перед удалением проверьте, что выбрали именно нужный файл. Для локального сканирования учётная запись не нужна."
       }
     },
     {
@@ -650,22 +650,22 @@
       "repoUrl": "https://github.com/StanleyLl0yd/tremana",
       "icon": "/assets/icons/tremana.webp",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
-        "en": "Transmission remote client for macOS",
-        "ru": "Клиент удалённого управления Transmission для macOS"
+        "en": "Transmission remote client for Mac",
+        "ru": "Удалённый клиент Transmission для Mac"
       },
       "summary": {
-        "en": "Manage torrents and files in Transmission from a native Mac interface.",
-        "ru": "Управляйте торрентами и файлами Transmission через нативный интерфейс Mac."
+        "en": "Manage torrents and files on your Transmission server without leaving a native Mac app.",
+        "ru": "Управляйте торрентами и файлами на сервере Transmission прямо с Mac — без браузерного интерфейса."
       },
       "status": {
         "en": "0.5.5 · Signed Mac release",
         "ru": "0.5.5 · подписанный релиз"
       },
       "description": {
-        "en": "Native macOS remote manager for Transmission. Signed v0.5.5 adds the approved cloud-and-arrows application icon. Torrent/file controls and separate saved column widths remain available. Double-click fit-to-content is still not fixed; physical-device acceptance remains pending.",
-        "ru": "Нативный клиент удалённого управления Transmission для macOS. Подписанный релиз 0.5.5 получил утверждённую иконку с облаком и стрелками. Управление торрентами и файлами, а также раздельное сохранение ширины столбцов сохранены. Автоподгонка по двойному щелчку пока не исправлена; проверка на реальном устройстве не завершена."
+        "en": "A native remote manager for Transmission. Signed release 0.5.5 introduces the approved cloud-and-arrows icon and retains torrent/file controls and separately saved column widths. Double-click column fitting still needs a fix; physical-device testing is not complete.",
+        "ru": "Нативный клиент удалённого управления Transmission. В подписанной версии 0.5.5 появилась утверждённая иконка с облаком и стрелками. Управление торрентами и файлами, а также отдельные настройки ширины столбцов сохранены. Автоподбор ширины двойным щелчком ещё предстоит исправить; проверка на реальном Mac не завершена."
       },
       "platform": {
         "en": "macOS 27+ · Apple Silicon · SwiftUI/AppKit · 0.5.5 · signed GitHub release",
@@ -674,12 +674,12 @@
       "iconAlt": "TreMana official app icon",
       "capabilities": [
         {
-          "en": "Manage torrents and files on a remote Transmission server through a native macOS interface.",
-          "ru": "Управляйте торрентами и файлами на удалённом сервере Transmission через нативный интерфейс macOS."
+          "en": "Control torrents and files on a remote Transmission server from macOS.",
+          "ru": "Управляйте загрузками и файлами на удалённом сервере Transmission из macOS."
         },
         {
-          "en": "Use separate saved column widths for torrent and file views.",
-          "ru": "Используйте раздельное сохранение ширины столбцов в списках торрентов и файлов."
+          "en": "Keep separate column widths for the torrent and file lists.",
+          "ru": "Настраивайте ширину столбцов отдельно для списков торрентов и файлов."
         }
       ],
       "socialImage": "/assets/icons/tremana.webp"
@@ -692,36 +692,36 @@
       "repoUrl": "https://github.com/StanleyLl0yd/Copiva",
       "icon": null,
       "mark": "CO",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
-        "en": "macOS clipboard history manager",
-        "ru": "Менеджер истории буфера обмена macOS"
+        "en": "Clipboard history for Mac",
+        "ru": "История буфера обмена на Mac"
       },
       "summary": {
-        "en": "A local clipboard history project with searchable captured text in the current source implementation.",
-        "ru": "Проект локальной истории буфера обмена с поиском по сохранённому тексту в текущей реализации исходного кода."
+        "en": "A Mac clipboard manager in development; searchable local text history is implemented in the current source.",
+        "ru": "Менеджер буфера обмена для Mac. В текущем исходном коде уже реализованы локальная история текста и поиск по ней."
       },
       "status": {
         "en": "M1 · Device checks pending",
         "ru": "M1 · проверка на Mac"
       },
       "description": {
-        "en": "Native macOS clipboard-history app. The published 0.0.1 build is an ad-hoc-signed menu-bar scaffold, without history or paste features. M1 source now implements opt-in text capture, SQLite search, a configurable shortcut and guarded picker/paste; real-Mac acceptance is pending. Pinning and rich-text support are planned.",
-        "ru": "Нативный менеджер буфера обмена для macOS. Опубликованная версия 0.0.1 пока умеет только запускаться и работать в строке меню. В исходном коде M1 уже есть включаемая история текста, SQLite-поиск, настраиваемая горячая клавиша и вставка из панели, но приёмка на реальном Mac ещё впереди. Закрепление и форматированный текст запланированы."
+        "en": "Copiva is a native Mac clipboard manager. The published ad-hoc-signed 0.0.1 build is only a menu-bar starter, with no history or paste features. M1 source adds opt-in text capture, SQLite search, a customizable shortcut and guarded selection and paste. Real-Mac testing is pending; pinning and rich text are planned.",
+        "ru": "Copiva возвращает скопированный текст, который уже успел исчезнуть из буфера обмена. Опубликованная сборка 0.0.1 с подписью ad-hoc пока содержит только основу приложения в строке меню, без истории и вставки. В исходном коде M1 уже есть добровольно включаемая история, поиск в SQLite, настраиваемая горячая клавиша и панель выбора с проверками при вставке. Испытания на Mac ещё впереди; закрепление записей и форматированный текст запланированы."
       },
       "platform": {
-        "en": "macOS 26+ · SwiftUI/AppKit · 0.0.1 scaffold release · M1",
-        "ru": "macOS 26+ · SwiftUI/AppKit · 0.0.1, релиз каркаса · M1"
+        "en": "macOS 26+ · SwiftUI/AppKit · 0.0.1 starter build · M1",
+        "ru": "macOS 26+ · SwiftUI/AppKit · начальная сборка 0.0.1 · M1"
       },
       "iconAlt": null,
       "capabilities": [
         {
-          "en": "Current M1 source includes opt-in text capture, SQLite search and a configurable shortcut.",
-          "ru": "Текущий исходный код M1 содержит включаемый захват текста, поиск SQLite и настраиваемую горячую клавишу."
+          "en": "M1 source supports opt-in text capture, local search and a configurable shortcut.",
+          "ru": "В исходном коде M1 предусмотрены включаемая история текста, локальный поиск и настраиваемая горячая клавиша."
         },
         {
-          "en": "The published scaffold does not yet include clipboard history or paste functionality.",
-          "ru": "Опубликованный каркас пока не содержит истории буфера обмена и функций вставки."
+          "en": "The published starter build does not yet include clipboard history or paste.",
+          "ru": "В опубликованной начальной версии пока нет истории буфера обмена и вставки."
         }
       ],
       "socialImage": null
@@ -736,40 +736,40 @@
       "mark": null,
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Printer and toner compatibility finder",
-        "ru": "Поиск совместимых расходников для принтеров"
+        "en": "Printer cartridge compatibility finder",
+        "ru": "Подбор расходников для принтера"
       },
       "summary": {
-        "en": "Identify a printer or multifunction device and find matching consumables backed by a source.",
-        "ru": "Определяйте модель принтера или МФУ и ищите совместимые расходники с подтверждающим источником."
+        "en": "Identify your printer or MFP and find compatible consumables with a source to back up the result.",
+        "ru": "Определите модель принтера или МФУ и узнайте, какие расходники к ней подходят, со ссылкой на подтверждающий источник."
       },
       "status": {
         "en": "Prototype",
         "ru": "Прототип"
       },
       "description": {
-        "en": "Identify a printer or MFP and find compatible consumables with evidence from a verified source.",
-        "ru": "Определение модели принтера или МФУ и поиск совместимых расходников с подтверждающим источником."
+        "en": "An Android prototype for identifying printers and MFPs and finding compatible consumables with documented evidence.",
+        "ru": "Прототип для Android: определение модели принтера или МФУ и подбор совместимых расходников с подтверждением по источнику."
       },
       "platform": {
         "en": "Android · Offline OCR · v0.0.10",
-        "ru": "Android · офлайн-OCR · v0.0.10"
+        "ru": "Android · распознавание без интернета · v0.0.10"
       },
       "iconAlt": "What Fits? project mark",
       "capabilities": [
         {
-          "en": "Identify a printer or multifunction device using the Android prototype.",
-          "ru": "Определяйте модель принтера или МФУ с помощью прототипа для Android."
+          "en": "Identify a printer or MFP in the Android prototype.",
+          "ru": "Определяйте модель принтера или МФУ с помощью Android-прототипа."
         },
         {
-          "en": "Look for compatible consumables with a source supporting the match.",
-          "ru": "Ищите совместимые расходники с источником, подтверждающим соответствие."
+          "en": "Find compatible consumables and check the supporting source.",
+          "ru": "Подбирайте расходники и проверяйте источник сведений о совместимости."
         }
       ],
       "socialImage": null,
       "overview": {
-        "en": "The project addresses a common purchasing problem: identifying a printer model and checking which cartridge or imaging drum actually fits it. The Android prototype searches a bundled Russian-market catalog offline and can extract a model code from a photograph of the device label. Compatibility records include a supporting source; ambiguous matches are not silently treated as certain. The initial catalog is limited to 50 Pantum models, not the entire printer market.",
-        "ru": "Проект решает практическую задачу покупки расходников: определить модель принтера и проверить, какой картридж или фотобарабан действительно ей подходит. Android-прототип ищет по встроенному офлайн-каталогу для российского рынка и может извлекать код модели из фотографии шильдика. Записи совместимости содержат подтверждающий источник; неоднозначный результат не выдаётся за достоверный. Начальный каталог ограничен 50 моделями Pantum и не охватывает весь рынок принтеров."
+        "en": "Which cartridge or imaging drum actually fits your printer? The prototype can read a model code from a photograph of the device label and search its bundled Russian-market catalog offline. Each compatibility record includes a source, and uncertain matches are not presented as definite. The starting catalog covers 50 Pantum models, not the entire market.",
+        "ru": "Какой картридж или фотобарабан подойдёт к вашему принтеру? Прототип умеет извлекать код модели из фотографии шильдика и искать его во встроенном каталоге для российского рынка без интернета. У каждой записи о совместимости есть источник, а неоднозначные совпадения не выдаются за точные. Пока в каталоге 50 моделей Pantum, а не все принтеры на рынке."
       }
     },
     {
@@ -782,20 +782,20 @@
       "mark": "BS",
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Offline best photo selector",
-        "ru": "Офлайн-выбор лучших фотографий"
+        "en": "Offline photo selection",
+        "ru": "Выбор лучших кадров без интернета"
       },
       "summary": {
-        "en": "Find promising frames in a short photo series using experimental local ranking.",
-        "ru": "Находите удачные кадры в короткой серии фотографий с помощью экспериментального локального ранжирования."
+        "en": "Compare similar photos and let experimental on-device scoring help you choose a promising frame.",
+        "ru": "Выберите удачный кадр из серии похожих фотографий с помощью экспериментальной оценки прямо на устройстве."
       },
       "status": {
         "en": "Prototype",
         "ru": "Прототип"
       },
       "description": {
-        "en": "Native offline selection of the strongest frames from short photo series. AI-assisted ranking is experimental; real-device acceptance remains pending.",
-        "ru": "Нативный офлайн-выбор лучших кадров из серии фотографий. Оценка с помощью ИИ пока экспериментальная, приёмка на реальных устройствах ещё впереди."
+        "en": "Native offline photo selection for Mac and Android. AI-assisted ranking is experimental and still needs real-device validation.",
+        "ru": "Нативные приложения для Mac и Android, которые помогают отобрать лучшие кадры без интернета. Оценка с помощью ИИ пока экспериментальная; ещё необходимы проверки на реальных устройствах."
       },
       "platform": {
         "en": "macOS · Android",
@@ -804,18 +804,18 @@
       "iconAlt": null,
       "capabilities": [
         {
-          "en": "Compare frames from a short photo series using an offline native approach.",
-          "ru": "Сравнивайте кадры короткой серии фотографий локально в нативном приложении."
+          "en": "Compare a series of photos without uploading them.",
+          "ru": "Сравнивайте фотографии одной серии без загрузки в облако."
         },
         {
-          "en": "AI-assisted frame ranking remains experimental and requires real-device validation.",
-          "ru": "Оценка кадров с помощью ИИ пока экспериментальна и требует проверки на реальных устройствах."
+          "en": "AI-assisted scoring is experimental, not a guarantee of photo quality.",
+          "ru": "Оценка с помощью ИИ экспериментальная и не гарантирует качество выбранного кадра."
         }
       ],
       "socialImage": null,
       "overview": {
-        "en": "BestShot is intended for choosing a frame from a burst of similar photographs, rather than editing the image itself. The prototypes accept 2–30 photos, rank them for comparison and export unmodified copies. The Mac implementation targets Apple Silicon on macOS 14 or newer; the separate Android implementation targets Android 10 or newer. Relative ranking scores are not measured accuracy percentages, and real-device and human-choice validation are still required.",
-        "ru": "BestShot предназначен для выбора удачного кадра из серии похожих фотографий, а не для их редактирования. Прототипы принимают от 2 до 30 снимков, ранжируют их для сравнения и экспортируют неизменённые копии. Версия для Mac ориентирована на Apple Silicon с macOS 14 и новее, отдельная версия для Android — на Android 10 и новее. Относительные оценки не являются процентами точности; проверка на реальных устройствах и сопоставление с выбором людей ещё необходимы."
+        "en": "BestShot helps you choose a photo rather than edit it. Select 2–30 similar shots, compare their rankings and export unmodified copies. Separate prototypes target Apple Silicon Macs running macOS 14+ and Android 10+. Scores are relative, not measured accuracy percentages. Real-device testing and comparison with human choices are still needed.",
+        "ru": "BestShot помогает выбрать фотографию, а не обработать её. Добавьте от 2 до 30 похожих снимков, сравните результаты оценки и сохраните выбранные кадры без изменений. Отдельные прототипы рассчитаны на Mac с Apple Silicon и macOS 14+ и на Android 10+. Баллы показывают относительную оценку кадров, а не процент точности. Ещё предстоит проверить работу на устройствах и сопоставить результаты с выбором людей."
       }
     },
     {
@@ -828,20 +828,20 @@
       "mark": "FP",
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Unit price comparison from shelf labels",
-        "ru": "Сравнение удельных цен по ценникам"
+        "en": "Compare unit prices from shelf labels",
+        "ru": "Сравнение цен за единицу товара"
       },
       "summary": {
-        "en": "Compare prices per unit from photographed Russian shelf labels.",
-        "ru": "Сравнивайте цены за единицу товара по фотографиям российских ценников."
+        "en": "Photograph Russian shelf labels to compare what products really cost per unit.",
+        "ru": "Сфотографируйте российские ценники и сравните, сколько товар стоит в пересчёте на единицу."
       },
       "status": {
         "en": "Beta test",
-        "ru": "Тестовая бета"
+        "ru": "Тестовая версия"
       },
       "description": {
-        "en": "Compare unit prices from Russian shelf-label photos using offline Cyrillic OCR. A signed beta is available for testing; real-photo recognition quality is not yet accepted.",
-        "ru": "Сравнение цены за единицу товара по фотографиям российских ценников с офлайн-распознаванием кириллицы. Есть подписанная тестовая бета; качество распознавания реальных ценников пока не подтверждено."
+        "en": "Compare unit prices from photos using offline Cyrillic OCR. A signed test beta is available; recognition quality on actual shelf labels has not yet been validated.",
+        "ru": "Сравнение цен за единицу товара по фотографиям ценников с распознаванием кириллицы без интернета. Доступна подписанная тестовая сборка; качество распознавания настоящих магазинных ценников ещё не подтверждено."
       },
       "platform": {
         "en": "Android · Kotlin · OCR",
@@ -850,18 +850,18 @@
       "iconAlt": null,
       "capabilities": [
         {
-          "en": "Compare unit prices rather than only package prices.",
-          "ru": "Сравнивайте стоимость за единицу товара, а не только цену упаковки."
+          "en": "Compare like-for-like unit prices instead of package prices alone.",
+          "ru": "Сравнивайте цену за одинаковое количество товара, а не только стоимость упаковки."
         },
         {
-          "en": "Use photographed Russian shelf labels with offline Cyrillic OCR in the test build.",
-          "ru": "Используйте фотографии российских ценников с офлайн-распознаванием кириллицы в тестовой сборке."
+          "en": "Try offline Cyrillic recognition with Russian shelf-label photos.",
+          "ru": "Попробуйте распознавание российских ценников без подключения к интернету."
         }
       ],
       "socialImage": null,
       "overview": {
-        "en": "Comparing the price of two packages can be misleading when they contain different quantities. FairPrice is designed to compare unit prices using Russian price-label photographs rather than requiring users to transcribe every label. The Android OCR prototype uses bundled Cyrillic recognition and does not request Internet access. The project still needs genuine shelf-label evaluation; recognition on a test image or emulator is not proof of reliable recognition in a shop.",
-        "ru": "Сравнение цен упаковок может вводить в заблуждение, если в них разное количество товара. FairPrice предназначен для сравнения стоимости за единицу по фотографиям российских ценников без ручного переписывания каждого ценника. Android-прототип использует встроенное распознавание кириллицы и не запрашивает доступ к интернету. Проекту ещё необходима оценка на настоящих ценниках: успешное распознавание тестового изображения или проверка в эмуляторе не доказывают надёжность работы в магазине."
+        "en": "A cheaper pack is not always the better deal when it contains less. FairPrice is designed to calculate comparable unit prices from photos instead of making you type every label. The Android prototype includes Cyrillic OCR and does not request Internet access. Test-image and emulator results do not prove reliability in a shop; real shelf-label evaluation is still needed.",
+        "ru": "Более дешёвая упаковка не всегда выгоднее: товара в ней может быть меньше. FairPrice создаётся для сравнения цен по фотографиям, чтобы не переписывать данные с каждого ценника вручную. В Android-прототип встроено распознавание кириллицы; доступ к интернету не запрашивается. Успех на тестовом изображении или в эмуляторе ещё не означает, что приложение надёжно справляется с ценниками в магазине."
       }
     },
     {
@@ -874,20 +874,20 @@
       "mark": "PN",
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Parking location notes for Android",
-        "ru": "Заметки о месте парковки для Android"
+        "en": "Parking notes for Android",
+        "ru": "Где припаркована машина"
       },
       "summary": {
-        "en": "Record a parking location using notes, photos, garage markers and optional GPS.",
-        "ru": "Запоминайте место парковки с помощью заметок, фотографий, отметок паркинга и необязательной геопозиции."
+        "en": "Save a floor, space number, landmark, photos or optional GPS location so you can find your car again.",
+        "ru": "Запишите этаж, номер места и ориентир, добавьте фотографии или координаты — и не ищите машину по всему паркингу."
       },
       "status": {
         "en": "Pre-release",
-        "ru": "До релиза"
+        "ru": "В разработке"
       },
       "description": {
-        "en": "Offline parking-location notes with optional photos, garage markers and GPS. Emulator tests pass; physical-device acceptance is still needed.",
-        "ru": "Офлайн-заметки о месте парковки: фотографии, этаж и сектор паркинга, необязательная геопозиция. Тесты эмулятора пройдены, приёмка на устройствах ещё нужна."
+        "en": "Offline parking notes with optional photos, garage details and GPS. Emulator tests have passed; real-device testing is still needed.",
+        "ru": "Заметки о парковке без интернета: этаж, сектор, фотографии и координаты по желанию. Проверки в эмуляторе пройдены, испытания на реальных устройствах ещё предстоят."
       },
       "platform": {
         "en": "Android · Kotlin · Compose",
@@ -896,18 +896,18 @@
       "iconAlt": null,
       "capabilities": [
         {
-          "en": "Record where a car is parked, including garage markers and optional photographs.",
-          "ru": "Запоминайте место парковки, включая отметки паркинга и необязательные фотографии."
+          "en": "Save parking details and optional photos.",
+          "ru": "Запомните место парковки, добавив описание и при желании фотографии."
         },
         {
-          "en": "Use optional GPS while keeping parking notes local.",
-          "ru": "Используйте необязательную геопозицию, сохраняя заметки локально."
+          "en": "Include GPS coordinates while keeping the record local.",
+          "ru": "При необходимости добавьте координаты; запись остаётся на устройстве."
         }
       ],
       "socialImage": null,
       "overview": {
-        "en": "A location on a map is not always enough to find a car inside a multi-storey or underground car park. ParkNote keeps one active parking record with floor, sector, space, landmark and up to two optional photographs. A one-time location can be included and handed to a compatible map app. The core record works offline; the app is not a continuous vehicle tracker or a parking history service. Physical camera and GPS checks remain outstanding.",
-        "ru": "Точки на карте не всегда достаточно, чтобы найти машину в многоуровневом или подземном паркинге. ParkNote хранит одну активную запись о парковке: этаж, сектор, место, ориентир и до двух необязательных фотографий. Можно однократно сохранить координаты и передать их совместимому картографическому приложению. Основная запись доступна офлайн; это не непрерывный трекер автомобиля и не сервис истории парковок. Проверки камеры и GPS на физических устройствах ещё необходимы."
+        "en": "A map pin alone may not help in an underground or multi-storey car park. ParkNote keeps one active record: floor, sector, space, landmark and up to two optional photos. You can save a one-off location and open it in a compatible map app. The core record works offline; ParkNote is not a continuous tracker or parking history service. Camera and GPS still need physical-device testing.",
+        "ru": "В подземном или многоэтажном паркинге одной точки на карте бывает мало. ParkNote хранит одну актуальную запись: этаж, сектор, место, ориентир и до двух фотографий по желанию. Координаты можно сохранить однократно и открыть в совместимом приложении карт. Основные заметки доступны без интернета. ParkNote не следит за автомобилем постоянно и не ведёт историю парковок. Камеру и GPS ещё нужно проверить на физических устройствах."
       }
     },
     {
@@ -920,20 +920,20 @@
       "mark": null,
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Shift and pay tracker for Android",
-        "ru": "Учёт рабочих смен и зарплаты для Android"
+        "en": "Shift and earnings tracker",
+        "ru": "Учёт смен и заработка"
       },
       "summary": {
-        "en": "Track work schedules and estimated earnings and reconcile them with payslips.",
-        "ru": "Ведите график работы, рассчитывайте ожидаемый заработок и сверяйте его с расчётными листками."
+        "en": "Track hours and shifts, estimate your pay and compare it with your payslip.",
+        "ru": "Ведите учёт смен и часов, рассчитывайте ожидаемый заработок и сверяйте его с расчётным листком."
       },
       "status": {
         "en": "0.3.0 · Alpha test",
         "ru": "0.3.0 · альфа"
       },
       "description": {
-        "en": "Local-first Android shift and pay tracker: schedules, earnings forecasts, payslip reconciliation, CSV export and encrypted backups. The 0.3.0 alpha APK is signed with a CI test key, not a store release; test ads appear only after consent.",
-        "ru": "Локальный учёт смен, заработка и выплат на Android: графики, прогноз, сверка с расчётным листком, CSV и зашифрованные резервные копии. Альфа 0.3.0 подписана тестовым ключом CI и не выпущена в магазинах; тестовая реклама показывается только с согласия."
+        "en": "An Android shift and pay tracker with local storage, schedules, earnings estimates, payslip reconciliation, CSV export and encrypted backups. Alpha APK 0.3.0 uses a CI test signing key and is not a store release. Test ads appear only with consent.",
+        "ru": "Учёт смен, заработка и выплат на Android с локальным хранением данных, графиками работы, прогнозом зарплаты, сверкой с расчётным листком, экспортом CSV и зашифрованными резервными копиями. Альфа-сборка 0.3.0 подписана тестовым ключом CI и не опубликована в магазине; тестовая реклама показывается только с согласия."
       },
       "platform": {
         "en": "Android 8+ · Kotlin/Compose · 0.3.0-alpha.1 · test APK on GitHub",
@@ -942,18 +942,18 @@
       "iconAlt": "Сошлось? app icon",
       "capabilities": [
         {
-          "en": "Track shifts, schedules and expected earnings; compare with payslips.",
-          "ru": "Ведите учёт смен, графика и ожидаемого заработка, сверяйте расчётные листки."
+          "en": "Track shifts and hours, estimate pay and compare it with payslips.",
+          "ru": "Записывайте смены и часы, рассчитывайте заработок и сверяйте начисления."
         },
         {
-          "en": "Use CSV export and encrypted backup in the alpha implementation.",
-          "ru": "Используйте экспорт CSV и зашифрованные резервные копии в альфа-реализации."
+          "en": "Export CSV and make encrypted backups in the alpha build.",
+          "ru": "В альфа-версии доступны экспорт CSV и зашифрованные резервные копии."
         }
       ],
       "socialImage": "/assets/icons/it-adds-up.png",
       "overview": {
-        "en": "Designed for people paid by shifts or hours, the app separates confirmed earnings from estimates. A work record can include paid hours, night hours, unpaid breaks, supplements and adjustments. It supports repeating schedules as well as manual changes and compares recorded earnings with actual payments. Calculations depend on the terms entered by the user; a discrepancy is not proof of an employer error. CSV exports are unencrypted, unlike password-protected backups.",
-        "ru": "Приложение предназначено для тех, кому платят за смены или часы, и отделяет подтверждённый заработок от прогноза. Запись о работе может учитывать оплаченные и ночные часы, неоплачиваемые перерывы, доплаты и корректировки. Поддерживаются повторяющиеся графики и изменения вручную, а расчёт заработка сопоставляется с фактическими выплатами. Результат зависит от введённых условий; расхождение само по себе не доказывает ошибку работодателя. Экспорт CSV не шифруется, в отличие от защищённых паролем резервных копий."
+        "en": "Built for people paid by the hour or shift, the app separates confirmed earnings from estimates. A work record can include paid and night hours, unpaid breaks, supplements and adjustments. Set a repeating schedule, make manual changes and compare earnings with actual payments. The result depends on the terms you enter: a difference alone does not prove a payroll error. CSV exports are unencrypted; password-protected backups are encrypted.",
+        "ru": "Если вы работаете по сменам или получаете почасовую оплату, важно знать, сколько уже заработано и сколько ещё ожидается. Приложение разделяет эти суммы, учитывает оплаченные и ночные часы, неоплачиваемые перерывы, доплаты и корректировки. Настройте повторяющийся график, вносите изменения вручную и сверяйте расчёт с фактическими выплатами. Итог зависит от введённых условий, а расхождение само по себе не доказывает ошибку в начислениях. CSV-файлы не шифруются, резервные копии защищаются паролем."
       }
     },
     {
@@ -964,22 +964,22 @@
       "repoUrl": "https://github.com/StanleyLl0yd/LockPeek",
       "icon": "/assets/icons/lockpeek.ico",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Windows file handle inspector",
-        "ru": "Поиск открытых дескрипторов файлов Windows"
+        "ru": "Поиск процессов, открывших файл"
       },
       "summary": {
-        "en": "Investigate processes that hold file handles and use read-only diagnostic guidance.",
-        "ru": "Исследуйте процессы с открытыми дескрипторами файлов и используйте безопасные диагностические рекомендации."
+        "en": "Find processes with open handles to a file and investigate why it may be difficult to delete or rename.",
+        "ru": "Узнайте, какие процессы держат файл открытым, и разберитесь, что может мешать его удалению или переименованию."
       },
       "status": {
         "en": "0.3.5 · Client testing",
         "ru": "0.3.5 · проверка на ПК"
       },
       "description": {
-        "en": "Portable Windows file-handle inspector with tray operation, File ID matching, a non-mutating DELETE-access diagnostic and read-only process guidance. Published unsigned v0.3.5 adds localized safe manual advice. Open handles do not prove a deletion lock; incomplete scans can miss matches. Final M5 and independent client acceptance remain open. No forced process termination or foreign handle closure.",
-        "ru": "Портативная утилита Windows для поиска открытых дескрипторов файла: область уведомлений, сопоставление по File ID, проверка доступа DELETE без изменения файла и справочная информация о процессах. Неподписанная версия 0.3.5 добавляет локализованные рекомендации по безопасным ручным действиям. Открытый дескриптор не доказывает блокировку удаления, неполная проверка может пропустить процессы. Итоговая приёмка M5 и независимые проверки ещё не завершены. Принудительного завершения процессов и закрытия чужих дескрипторов нет."
+        "en": "A portable Windows file-handle inspector with tray operation, File ID matching, a DELETE-access test that leaves the file unchanged, and read-only process guidance. Unsigned release 0.3.5 adds localized advice for safe manual action. Open handles do not prove a deletion lock, and incomplete scans can miss matches. Final M5 and independent client testing are outstanding. No forced process termination or foreign-handle closure.",
+        "ru": "Портативная утилита Windows для поиска процессов с открытыми дескрипторами файла. Работает из области уведомлений, сопоставляет файлы по File ID, проверяет доступ DELETE без изменения файла и показывает справочную информацию о процессах. Неподписанная версия 0.3.5 добавляет рекомендации на двух языках для безопасных ручных действий. Открытый дескриптор ещё не означает блокировку удаления, а неполное сканирование может пропустить процессы. Итоговые проверки M5 и независимые испытания на клиентской Windows не завершены. Принудительного завершения процессов и закрытия чужих дескрипторов нет."
       },
       "platform": {
         "en": "Windows 10/11 x64 · C++23/Win32 · 0.3.5 · M5",
@@ -988,12 +988,12 @@
       "iconAlt": "LockPeek app icon",
       "capabilities": [
         {
-          "en": "Inspect processes with open handles to a selected file using File ID matching.",
-          "ru": "Исследуйте процессы с открытыми дескрипторами выбранного файла с сопоставлением по File ID."
+          "en": "Find processes that have the selected file open, using File ID matching.",
+          "ru": "Найдите процессы, открывшие выбранный файл, с сопоставлением по File ID."
         },
         {
-          "en": "Use non-mutating diagnostics and read-only guidance rather than forced process termination.",
-          "ru": "Используйте диагностику без изменения файла и справочные рекомендации вместо принудительного завершения процессов."
+          "en": "Investigate without modifying the file or forcibly terminating processes.",
+          "ru": "Разберитесь в ситуации, не изменяя файл и не завершая процессы принудительно."
         }
       ],
       "socialImage": null
@@ -1008,20 +1008,20 @@
       "mark": null,
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Windows personal security and privacy monitor",
+        "en": "Windows security and privacy monitor",
         "ru": "Монитор безопасности и приватности Windows"
       },
       "summary": {
-        "en": "A native Windows security project that currently exposes selected audit observations and policy status.",
-        "ru": "Нативный проект мониторинга Windows, который сейчас показывает отдельные события аудита и состояние политики."
+        "en": "Understand selected Windows security events and audit settings in an early native diagnostic app.",
+        "ru": "Узнайте больше о событиях безопасности Windows и настройках аудита в ранней диагностической версии."
       },
       "status": {
         "en": "M0 · Early development",
         "ru": "M0 · ранняя разработка"
       },
       "description": {
-        "en": "Native personal security and privacy monitor for Windows. Early diagnostic UI displays selected Windows Security observations and audit-policy status. Controlled server tests do not establish remote-origin attribution, screen-recording detection or Windows 10/11 client coverage. No downloadable release or installer yet.",
-        "ru": "Нативный монитор безопасности и приватности для Windows. Ранний диагностический интерфейс показывает отдельные события безопасности Windows и состояние политики аудита. Контролируемые серверные испытания пока не доказывают удалённый источник событий, обнаружение записи экрана или покрытие Windows 10/11. Опубликованной сборки и установщика пока нет."
+        "en": "A native Windows security and privacy monitor in early development. Its diagnostic interface displays selected Security log observations and audit-policy status. Controlled server tests do not establish remote-origin attribution, screen-recording detection or Windows 10/11 client coverage. No downloadable release or installer is available yet.",
+        "ru": "Нативный монитор безопасности и приватности Windows на ранней стадии разработки. Диагностический интерфейс уже показывает отдельные события журнала безопасности и состояние политики аудита. Серверные испытания в контролируемой среде пока не подтверждают определение удалённого источника, обнаружение записи экрана или работу этих возможностей на клиентских Windows 10/11. Сборки для загрузки и установщика ещё нет."
       },
       "platform": {
         "en": "Windows 10/11 x64 · Rust · M0",
@@ -1030,18 +1030,18 @@
       "iconAlt": "Trivzor app icon",
       "capabilities": [
         {
-          "en": "Review selected Windows Security observations in the early native diagnostic UI.",
-          "ru": "Просматривайте отдельные события безопасности Windows в раннем нативном диагностическом интерфейсе."
+          "en": "Review selected Windows Security events in the early diagnostic interface.",
+          "ru": "Просматривайте отдельные события журнала безопасности Windows в раннем диагностическом интерфейсе."
         },
         {
-          "en": "Inspect audit-policy status; remote-origin attribution and screen-recording detection are not yet established.",
-          "ru": "Проверяйте состояние политики аудита; определение удалённого источника и обнаружение записи экрана пока не подтверждены."
+          "en": "Check audit-policy status; attribution of remote activity and screen recording is not yet established.",
+          "ru": "Проверяйте состояние политики аудита. Определение удалённого источника активности и обнаружение записи экрана ещё не подтверждены."
         }
       ],
       "socialImage": null,
       "overview": {
-        "en": "Trivzor is intended to help a Windows user understand evidence of remote access, privacy-sensitive application activity and security events without treating every observation as an attack. Its design distinguishes attempts, outcomes, suspicion and missing evidence. The early diagnostic build does not establish coverage of all these categories, and silence must not be interpreted as a security guarantee. It is not an antivirus or a substitute for enterprise endpoint protection. Local metadata processing is a design goal, not permission to collect private user content.",
-        "ru": "Trivzor предназначен для того, чтобы пользователь Windows мог разобраться в признаках удалённого доступа, чувствительной для приватности активности приложений и событиях безопасности, не принимая каждое наблюдение за атаку. Концепция различает попытку, результат, подозрение и отсутствие доказательств. Ранняя диагностическая реализация не подтверждает покрытие всех этих категорий, а отсутствие событий не означает гарантию безопасности. Это не антивирус и не замена корпоративной защите конечных устройств. Локальная обработка метаданных является целью проекта, а не разрешением собирать личное содержимое."
+        "en": "Trivzor is intended to make remote access, privacy-sensitive app activity and security events easier to understand, without treating every observation as an attack. Its design separates attempts, confirmed outcomes, suspicion and missing evidence. The early diagnostic build does not establish coverage of all these categories; silence is not a guarantee of safety. It is not antivirus software or a replacement for enterprise endpoint protection. The goal is to process security metadata locally, not collect private user content.",
+        "ru": "Не каждое удалённое подключение или обращение приложения к системным ресурсам означает атаку. Но полезно понимать, что происходит и на основании каких данных сделан вывод. Trivzor создаётся именно для этого: он должен различать попытки, подтверждённые результаты, подозрения и отсутствие данных. Ранняя диагностическая версия ещё не подтверждает полноту такого мониторинга, а тишина не гарантирует безопасность. Это не антивирус и не замена корпоративной защите. Цель проекта — локально обрабатывать сведения о событиях безопасности, а не собирать личное содержимое."
       }
     },
     {
@@ -1058,36 +1058,36 @@
         "ru": "Независимый веб-движок на Rust"
       },
       "summary": {
-        "en": "An independent browser-engine project focused on implementation and web compatibility research.",
-        "ru": "Независимый проект браузерного движка, ориентированный на реализацию и исследование веб-совместимости."
+        "en": "An independent browser engine in development, with a focus on implementation and real-world web compatibility.",
+        "ru": "Разработка независимого браузерного движка и проверка его совместимости с реальными веб-страницами."
       },
       "status": {
         "en": "R6 · Compatibility research",
         "ru": "R6 · проверка совместимости"
       },
       "description": {
-        "en": "Independent Rust-first Web engine: R0–R5 complete, R6 compatibility evidence in progress. Not yet compatible with the general Web or ready for production browsing.",
-        "ru": "Независимый веб-движок на Rust: R0–R5 завершены, R6 собирает доказательства совместимости. Пока не готов к повседневной работе в интернете."
+        "en": "Rarog is an independent Rust-first web engine. R0–R5 are complete, and R6 is gathering compatibility evidence. It does not yet support the general Web or production browsing.",
+        "ru": "Независимый веб-движок на Rust. Этапы R0–R5 завершены, на этапе R6 проверяется совместимость. Для повседневной работы с произвольными сайтами движок пока не готов."
       },
       "platform": {
-        "en": "Rust · Windows-first",
-        "ru": "Rust · Windows-first"
+        "en": "Rust · Windows first",
+        "ru": "Rust · в первую очередь Windows"
       },
       "iconAlt": "Rarog official icon",
       "capabilities": [
         {
-          "en": "Follow implementation of an independent Rust-first browser engine.",
-          "ru": "Следите за разработкой независимого браузерного движка на Rust."
+          "en": "Follow the implementation of an independent web engine built primarily in Rust.",
+          "ru": "Познакомьтесь с разработкой независимого веб-движка на Rust."
         },
         {
-          "en": "Explore web-compatibility research before general-purpose browsing is supported.",
-          "ru": "Изучайте результаты проверки веб-совместимости до готовности к повседневному браузингу."
+          "en": "Review web-compatibility results before the engine is ready for general browsing.",
+          "ru": "Изучите результаты проверки совместимости с вебом: полноценная поддержка сайтов ещё не достигнута."
         }
       ],
       "socialImage": "/assets/icons/rarog.png",
       "overview": {
-        "en": "Rarog separates browser-engine work from the user-facing Zorya browser. Its implemented foundations span HTML and CSS processing, retained rendering, a script-runtime boundary, compositor work and Windows-first host integration. The project prioritizes compatibility, low resource use, isolation and embeddability. Those are engineering goals, not a claim that arbitrary websites work or that the engine is ready for production use. The repository documents architectural boundaries and compatibility evidence.",
-        "ru": "Rarog отделяет разработку веб-движка от пользовательского браузера Zorya. Реализованные основы включают обработку HTML и CSS, инкрементальное отображение, границу среды исполнения сценариев, работу композитора и интеграцию с Windows. Приоритеты проекта — совместимость, низкое потребление ресурсов, изоляция и возможность встраивания. Это инженерные цели, а не утверждение о поддержке любых сайтов или готовности к промышленному применению. В репозитории описаны архитектурные границы и результаты проверки совместимости."
+        "en": "Rarog owns the engine; Zorya is the browser built around it. The implemented foundations include HTML and CSS processing, retained rendering, a script-runtime boundary, compositor work and Windows host integration. Compatibility, low resource use, isolation and embeddability are engineering goals, not a promise of general website support or production readiness. Architecture boundaries and compatibility evidence are documented in the repository.",
+        "ru": "Rarog отвечает за работу веб-движка, а Zorya — за пользовательский браузер. Уже заложены основы обработки HTML и CSS, сохранения и обновления результатов отрисовки, взаимодействия со средой исполнения сценариев, композитора и интеграции с Windows. Проект стремится к совместимости, небольшому потреблению ресурсов, изоляции и удобству встраивания. Эти цели не означают, что движок уже поддерживает произвольные сайты или готов к промышленному применению. Архитектурные границы и результаты проверок описаны в репозитории."
       }
     },
     {
@@ -1098,22 +1098,22 @@
       "repoUrl": "https://github.com/StanleyLl0yd/zorya",
       "icon": "/assets/icons/zorya.png",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
-        "en": "Experimental Rust web browser for Windows",
-        "ru": "Экспериментальный браузер на Rust для Windows"
+        "en": "Experimental web browser for Windows",
+        "ru": "Экспериментальный браузер для Windows"
       },
       "summary": {
-        "en": "A native browser project built on the independent Rarog web engine.",
-        "ru": "Проект нативного браузера на базе независимого веб-движка Rarog."
+        "en": "A native Windows browser built around the independent Rarog web engine.",
+        "ru": "Нативный браузер для Windows на базе независимого веб-движка Rarog."
       },
       "status": {
         "en": "0.1.0 · Technical preview",
         "ru": "0.1.0 · тестовая версия"
       },
       "description": {
-        "en": "Experimental Windows browser built on Rarog. Published unsigned 0.1.0 demonstrates the native shell and engine presentation. Newer source builds include HTTP(S) navigation, browser controls, local history and bookmarks, and profile management. These changes are not in the published 0.1.0 ZIP. Not ready for everyday browsing.",
-        "ru": "Экспериментальный Windows-браузер на базе Rarog. Опубликованная неподписанная версия 0.1.0 демонстрирует нативное окно и вывод веб-движка. В новых исходных сборках есть HTTP(S)-навигация, элементы управления браузером, локальная история и закладки, управление профилями. Эти изменения не входят в опубликованный ZIP 0.1.0. Для повседневной работы пока не готов."
+        "en": "An experimental Rust browser built on Rarog. Unsigned preview 0.1.0 demonstrates the native browser shell and engine output. Later source builds add HTTP(S) navigation, browser controls, local history, bookmarks and profiles. Those additions are not in the published 0.1.0 ZIP. It is not ready for everyday browsing.",
+        "ru": "Экспериментальный браузер на Rust с движком Rarog. Опубликованная неподписанная версия 0.1.0 демонстрирует нативное окно браузера и отображение страниц движком. Более новые сборки из исходного кода включают переходы по HTTP(S), элементы управления, локальную историю, закладки и профили. В опубликованном ZIP 0.1.0 этих возможностей ещё нет. Для повседневного использования браузер пока не готов."
       },
       "platform": {
         "en": "Rust · Windows 10/11",
@@ -1122,12 +1122,12 @@
       "iconAlt": "Zorya official icon",
       "capabilities": [
         {
-          "en": "The published technical preview demonstrates the native browser shell and engine presentation.",
-          "ru": "Опубликованная техническая версия демонстрирует нативное окно браузера и отображение движка."
+          "en": "The published preview demonstrates the native browser shell and rendering output.",
+          "ru": "Опубликованная ранняя версия показывает нативное окно браузера и результат работы движка."
         },
         {
-          "en": "Newer source includes HTTP(S) navigation, history, bookmarks and profile management; these are not in the published preview.",
-          "ru": "В новых исходных сборках есть HTTP(S)-навигация, история, закладки и профили; в опубликованной тестовой версии этих функций нет."
+          "en": "Later source builds include HTTP(S) navigation, history, bookmarks and profiles, not yet in the published preview.",
+          "ru": "В более новых сборках из исходников есть переходы по HTTP(S), история, закладки и профили; в опубликованной версии их нет."
         }
       ],
       "socialImage": "/assets/icons/zorya.png"
@@ -1142,40 +1142,40 @@
       "mark": "13",
       "lastmod": "2026-12-09",
       "title": {
-        "en": "13-month perpetual calendar standard",
-        "ru": "Стандарт вечного календаря из 13 месяцев"
+        "en": "13-month perennial calendar",
+        "ru": "Вечный календарь из 13 месяцев"
       },
       "summary": {
-        "en": "Explore a calendar specification with thirteen months of twenty-eight days each.",
-        "ru": "Изучите спецификацию календаря из тринадцати месяцев по двадцать восемь дней."
+        "en": "An open calendar specification with thirteen months of twenty-eight days each.",
+        "ru": "Открытый стандарт календаря, в котором год состоит из тринадцати месяцев по двадцать восемь дней."
       },
       "status": {
         "en": "Stable standard 1.1",
         "ru": "Стандарт 1.1"
       },
       "description": {
-        "en": "Open 13-month, 28-day perpetual calendar standard. Stable v1.1.0 adds six reviewed month-name display profiles (nine stable in total) without changing the v1 calendar rules. This is a standard, not a calendar app.",
-        "ru": "Открытый стандарт календаря: 13 месяцев по 28 дней. Стабильная v1.1.0 добавляет шесть проверенных профилей отображения названий месяцев (всего девять), не меняя правил календаря v1. Это не приложение-календарь."
+        "en": "An open perennial calendar standard with thirteen equal 28-day months. Stable version 1.1.0 adds six reviewed month-name display profiles, bringing the total to nine, without changing the v1 rules. It is a standard, not a calendar app.",
+        "ru": "Открытый стандарт вечного календаря: 13 одинаковых месяцев по 28 дней. В стабильной версии 1.1.0 добавлены шесть проверенных вариантов отображения названий месяцев (всего девять), а правила первой версии остались прежними. Это стандарт, а не приложение-календарь."
       },
       "platform": {
         "en": "Open calendar standard",
-        "ru": "Open calendar standard"
+        "ru": "Открытый стандарт календаря"
       },
       "iconAlt": null,
       "capabilities": [
         {
-          "en": "Study a calendar specification with 13 equal 28-day months.",
-          "ru": "Изучайте спецификацию календаря из 13 равных месяцев по 28 дней."
+          "en": "Study a calendar in which each month contains four complete weeks.",
+          "ru": "Изучите устройство календаря, где каждый месяц состоит из четырёх полных недель."
         },
         {
           "en": "Explore stable month-name display profiles without changing the calendar rules.",
-          "ru": "Изучайте стабильные варианты отображения названий месяцев без изменения правил календаря."
+          "ru": "Познакомьтесь с вариантами отображения названий месяцев, не меняющими правила календаря."
         }
       ],
       "socialImage": null,
       "overview": {
-        "en": "The specification defines thirteen regular months of four complete weeks, so each month begins on the same structural weekday. Equinox/New Year Day opens the year outside the month and week cycle; an additional Earth Day is inserted at the end of a leap year. Stable machine identifiers distinguish calendar structure from translated display names. Version 1.1 extends display profiles without changing the underlying calendar rules. The repository is a reference for implementers, not a downloadable calendar application.",
-        "ru": "Спецификация определяет тринадцать обычных месяцев по четыре полные недели, поэтому каждый месяц начинается с одного и того же структурного дня недели. День равноденствия и начала года находится вне цикла месяцев и недель; в конце високосного года добавляется День Земли. Стабильные машинные идентификаторы отделяют структуру календаря от переводов отображаемых названий. Версия 1.1 расширяет профили отображения без изменения календарных правил. Репозиторий служит справочником для разработчиков, а не готовым приложением-календарём."
+        "en": "Thirteen regular months each contain four complete weeks, so every month starts on the same structural weekday. Equinox/New Year Day opens the year outside the month and week cycles. A leap year ends with an extra Earth Day. Stable machine identifiers keep the calendar structure separate from translated names. Version 1.1 extends display profiles without changing the rules. The repository is a reference for implementers, not a downloadable app.",
+        "ru": "В Tredecadia каждый из тринадцати месяцев состоит из четырёх полных недель и начинается с одного и того же дня недели по правилам стандарта. День равноденствия и начала года находится вне месяцев и недель, а в конце високосного года добавляется День Земли. Постоянные машинные идентификаторы позволяют менять отображаемые названия, не затрагивая устройство календаря. Версия 1.1 расширяет варианты отображения, сохраняя исходные правила. Репозиторий предназначен для изучения и реализации стандарта, а не для загрузки готового приложения."
       }
     },
     {
@@ -1188,40 +1188,40 @@
       "mark": "MK",
       "lastmod": "2026-12-09",
       "title": {
-        "en": "Post-quantum cryptographic research",
+        "en": "Post-quantum cryptography research",
         "ru": "Исследование постквантовой криптографии"
       },
       "summary": {
-        "en": "Investigate mathematical foundations through attack-first research; this is not a usable cryptographic product.",
-        "ru": "Исследование математических основ с приоритетом анализа атак; это не готовый криптографический продукт."
+        "en": "Research into mathematical foundations, with attacks used to test candidate ideas. Not a usable cryptographic product.",
+        "ru": "Поиск математических основ для криптографии с проверкой гипотез на устойчивость к атакам. Это исследование, а не готовое средство защиты данных."
       },
       "status": {
         "en": "Research only",
         "ru": "Только исследование"
       },
       "description": {
-        "en": "Attack-first mathematical research into potential cryptographic constructions. No accepted secure KEM exists; never use it to protect data.",
-        "ru": "Математическое исследование криптографических конструкций с приоритетом анализа атак. Подтверждённого безопасного KEM нет; для защиты данных использовать нельзя."
+        "en": "Attack-first research into possible mathematical foundations for cryptography. No secure KEM has been accepted; do not use this work to protect data.",
+        "ru": "Исследование возможных математических основ криптографии с приоритетом анализа атак. Безопасный механизм инкапсуляции ключей пока не подтверждён; использовать результаты для защиты данных нельзя."
       },
       "platform": {
         "en": "Post-quantum cryptography · Python",
-        "ru": "Post-quantum cryptography · Python"
+        "ru": "Постквантовая криптография · Python"
       },
       "iconAlt": null,
       "capabilities": [
         {
-          "en": "Study independent mathematical hypotheses and attack-first evaluation.",
-          "ru": "Изучайте независимые математические гипотезы и оценку с приоритетом анализа атак."
+          "en": "Study mathematical hypotheses and the attacks used to evaluate them.",
+          "ru": "Изучите математические гипотезы и атаки, с помощью которых они проверяются."
         },
         {
-          "en": "Research only: no accepted secure key encapsulation mechanism exists, and the work must not protect real data.",
-          "ru": "Только исследование: подтверждённого безопасного механизма инкапсуляции ключей нет, использовать работу для защиты реальных данных нельзя."
+          "en": "No accepted secure KEM exists. Research only; never use it to protect real data.",
+          "ru": "Безопасный KEM не подтверждён. Только исследование; для защиты реальных данных не использовать."
         }
       ],
       "socialImage": null,
       "overview": {
-        "en": "MORPH-KEM studies mathematical inverse relations as possible foundations for future cryptography. The research treats an attack finding any witness accepted by the original verifier as a successful attack, even if it differs from the planted secret. Candidate mechanisms must have a justified honest generator and undergo prior-art and attack screening. Negative results document boundaries and guide new hypotheses; they do not establish hardness or security. No construction has been admitted as a usable KEM.",
-        "ru": "MORPH-KEM исследует математические обратные отношения как возможную основу будущей криптографии. Успехом атаки считается нахождение любого свидетельства, принимаемого исходным верификатором, даже если оно отличается от заложенного секрета. Кандидатные механизмы требуют обоснованного генератора честных экземпляров, проверки известных результатов и анализа атак. Отрицательные результаты очерчивают границы и направляют новые гипотезы, но не доказывают трудность или безопасность. Ни одна конструкция не допущена в качестве пригодного к использованию KEM."
+        "en": "MORPH-KEM studies mathematical inverse relations as possible cryptographic foundations. Finding any witness accepted by the original verifier counts as a successful attack, even if it is not the planted secret. Candidates need a justified honest generator, prior-art review and attack screening. Negative results guide further hypotheses; they do not prove hardness or security. No construction has been admitted as a usable KEM.",
+        "ru": "MORPH-KEM изучает обратные математические задачи как возможную основу криптографии. Атака считается успешной, если найдено любое свидетельство, принимаемое исходным верификатором, даже когда оно не совпадает с заложенным секретом. Для каждой гипотезы нужен обоснованный генератор честных экземпляров, анализ известных работ и проверка возможных атак. Отрицательные результаты помогают выбрать дальнейшее направление, но не доказывают вычислительную трудность или безопасность. Ни одна конструкция пока не признана пригодным для применения KEM."
       }
     },
     {
@@ -1234,20 +1234,20 @@
       "mark": "PS",
       "lastmod": "2026-12-09",
       "title": {
-        "en": "PowerShell system administration scripts",
-        "ru": "Скрипты PowerShell для системного администрирования"
+        "en": "PowerShell administration scripts",
+        "ru": "Скрипты PowerShell для администраторов"
       },
       "summary": {
-        "en": "Explore practical PowerShell scripts for routine administration and automation.",
-        "ru": "Изучите практические скрипты PowerShell для повседневного администрирования и автоматизации."
+        "en": "Practical PowerShell scripts for routine Windows administration and reporting.",
+        "ru": "Практические скрипты PowerShell для повседневного администрирования Windows и подготовки отчётов."
       },
       "status": {
         "en": "Script collection",
         "ru": "Коллекция скриптов"
       },
       "description": {
-        "en": "Public collection of practical PowerShell scripts for everyday administration and automation.",
-        "ru": "Открытая коллекция практических скриптов PowerShell для повседневного администрирования и автоматизации."
+        "en": "A public collection of PowerShell scripts for administration and automation.",
+        "ru": "Открытая коллекция скриптов PowerShell для системного администрирования и автоматизации."
       },
       "platform": {
         "en": "PowerShell",
@@ -1256,18 +1256,18 @@
       "iconAlt": null,
       "capabilities": [
         {
-          "en": "Browse the public PowerShell scripts for routine administration and automation.",
-          "ru": "Изучайте открытые PowerShell-скрипты для повседневного администрирования и автоматизации."
+          "en": "Browse scripts for everyday administration tasks.",
+          "ru": "Найдите скрипты для повседневных задач администратора."
         },
         {
-          "en": "Review each script and its assumptions before using it in a real environment.",
-          "ru": "Перед применением в реальной среде изучайте каждый скрипт и его условия работы."
+          "en": "Review the requirements and assumptions before running a script in your environment.",
+          "ru": "Перед запуском в рабочей среде изучите требования и особенности каждого скрипта."
         }
       ],
       "socialImage": null,
       "overview": {
-        "en": "The current repository includes DisabledUsersWithExtraGroups.v2.ps1, a reporting script for Windows Active Directory administrators. It queries disabled domain users and reports group memberships other than Domain Users to a CSV file. It requires the ActiveDirectory module and appropriate directory read access. The script does not change AD group memberships, but writes or replaces local report files containing directory data. The reported DisabledDate is derived from userAccountControl replication metadata or whenChanged, not an independently proven disable timestamp. Review output handling and access permissions before running it.",
-        "ru": "В репозитории сейчас представлен DisabledUsersWithExtraGroups.v2.ps1 — скрипт отчётности для администраторов Windows Active Directory. Он запрашивает отключённых доменных пользователей и формирует CSV со сведениями об их членстве в группах, кроме Domain Users. Требуются модуль ActiveDirectory и соответствующие права чтения каталога. Скрипт не изменяет членство в группах AD, но записывает или заменяет локальные файлы отчёта с данными каталога. Поле DisabledDate основано на метаданных репликации userAccountControl или whenChanged, а не на независимо подтверждённом времени отключения. Перед запуском проверьте обращение с отчётом и права доступа."
+        "en": "The repository currently includes DisabledUsersWithExtraGroups.v2.ps1 for Active Directory administrators. It queries disabled domain accounts and reports memberships other than Domain Users to CSV. It requires the ActiveDirectory module and directory read access. It does not change AD memberships, but can create or replace local reports containing directory data. DisabledDate comes from userAccountControl replication metadata or whenChanged, not a verified original disable timestamp. Review permissions and protect the report files.",
+        "ru": "Сейчас в репозитории есть DisabledUsersWithExtraGroups.v2.ps1 — скрипт для администраторов Active Directory. Он находит отключённые доменные учётные записи и формирует CSV со сведениями об их членстве в группах, кроме Domain Users. Для работы нужны модуль ActiveDirectory и права чтения каталога. Состав групп AD скрипт не меняет, но создаёт или заменяет локальные отчёты с данными каталога. Поле DisabledDate рассчитывается по метаданным репликации userAccountControl или whenChanged и не гарантирует точное время отключения. Перед запуском проверьте права доступа и обеспечьте защищённое хранение отчётов."
       }
     }
   ],
