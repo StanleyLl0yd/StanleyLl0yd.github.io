@@ -59,6 +59,7 @@ WRITE_PERMISSION = re.compile(
 )
 ALLOWED_WORKFLOW_WRITES = {
     ".github/workflows/codeql.yml": {"security-events"},
+    ".github/workflows/pages.yml": {"pages", "id-token"},
 }
 
 
