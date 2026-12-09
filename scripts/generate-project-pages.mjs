@@ -71,7 +71,7 @@ function renderProject(p,origin,csp){
     <section class="section"><div class="container">
       <h2>${bi("What the project is for","Назначение проекта")}</h2>
       <ul>${p.capabilities.map(item=>`<li>${bi(item.en,item.ru)}</li>`).join("")}</ul>
-      <div class="section-heading compact"><div><p class="eyebrow">${bi("Project information","О проекте")}</p><h2>${bi("Current status","Текущее состояние")}</h2></div></div>
+      ${p.overview?`<h2>${bi("How it works","Как это работает")}</h2>\n      <p>${bi(p.overview.en,p.overview.ru)}</p>\n      `:""}<div class="section-heading compact"><div><p class="eyebrow">${bi("Project information","О проекте")}</p><h2>${bi("Current status","Текущее состояние")}</h2></div></div>
       <div class="detail-cards">
         <article class="detail-card"><h3>${bi("Development and availability","Разработка и доступность")}</h3><p>${bi(p.description.en,p.description.ru)}</p></article>
         <article class="detail-card"><h3>${bi("Platform and technology","Платформа и технологии")}</h3><p>${bi(p.platform.en,p.platform.ru)}</p></article>

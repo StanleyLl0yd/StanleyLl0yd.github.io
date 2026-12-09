@@ -420,7 +420,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/reruna",
       "icon": "/assets/icons/reruna.png",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Time-loop strategy arcade",
         "ru": "Стратегическая аркада с временными петлями"
@@ -452,7 +452,11 @@
           "ru": "Исследуйте минималистичную стратегическую аркаду с детерминированной обратной связью."
         }
       ],
-      "socialImage": "/assets/icons/reruna.png"
+      "socialImage": "/assets/icons/reruna.png",
+      "overview": {
+        "en": "Every eight moves become a repeating Rerun, and up to six earlier recordings can remain active. The board wraps at the edges, and each movement advances the world. Players coordinate their present and recorded movements to collect Sparks, create Syncs and charge Resonance while managing Entropy. The deterministic Kotlin engine and directional controls are part of the current playable pre-alpha; balancing and playtesting remain development work.",
+        "ru": "Каждые восемь ходов превращаются в повторяющуюся запись Rerun; одновременно могут действовать до шести таких записей. Поле замкнуто по краям, а мир движется вперёд при каждом ходе. Игрок координирует текущие и записанные движения, собирает Sparks, создаёт Syncs и заряжает Resonance, контролируя Entropy. Детерминированный движок Kotlin и кнопки направления уже входят в играбельную пре-альфу; балансировка и плейтесты продолжаются."
+      }
     },
     {
       "id": "meteoone",
@@ -462,7 +466,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/meteoone",
       "icon": "/assets/icons/meteoone.png",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Multi-model weather forecasts for Android",
         "ru": "Прогноз погоды по нескольким моделям для Android"
@@ -494,7 +498,11 @@
           "ru": "Сопоставляйте прогнозы с наблюдениями с помощью проверки на устройстве."
         }
       ],
-      "socialImage": "/assets/icons/meteoone.png"
+      "socialImage": "/assets/icons/meteoone.png",
+      "overview": {
+        "en": "MeteoOne is designed to present one useful local forecast while retaining the ability to compare individual weather models. Weather models and the services that supply their data are treated separately. Decoding, comparison with observations and forecast fusion are performed on the phone. The product design prioritizes usable cached forecasts when a provider fails and avoids presenting unvalidated confidence values as calibrated probabilities.",
+        "ru": "MeteoOne ориентирован на единый понятный локальный прогноз с возможностью сравнения отдельных погодных моделей. Метеорологические модели и сервисы, которые поставляют их данные, рассматриваются отдельно. Декодирование данных, сравнение с наблюдениями и объединение прогнозов выполняются на телефоне. В проекте предусмотрено сохранение доступного кэшированного прогноза при отказе источника; неподтверждённые оценки уверенности не должны выдаваться за калиброванные вероятности."
+      }
     },
     {
       "id": "kenato",
@@ -504,7 +512,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/kenato",
       "icon": "/assets/icons/kenato.png",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Encrypted messaging for Android",
         "ru": "Мессенджер с шифрованием для Android"
@@ -536,7 +544,11 @@
           "ru": "Прямые зашифрованные аудиозвонки пока являются целью разработки, а не функцией опубликованной сборки."
         }
       ],
-      "socialImage": "/assets/icons/kenato.png"
+      "socialImage": "/assets/icons/kenato.png",
+      "overview": {
+        "en": "Kenato is aimed at private one-to-one communication without requiring a phone number or email address. Its design uses invitations for contact establishment and separates private identity keys from the server. Encrypted messaging has reached a published test build; direct encrypted voice is still being developed. The current direct-call milestone does not promise connectivity through every restrictive network, and a production calling service is not yet available.",
+        "ru": "Kenato ориентирован на приватное общение один на один без обязательного номера телефона или электронной почты. Контакты устанавливаются по приглашениям, а архитектура предусматривает отделение закрытых ключей идентификации от сервера. Зашифрованные сообщения уже вошли в опубликованную тестовую сборку; прямая зашифрованная голосовая связь ещё разрабатывается. Текущий этап прямых звонков не гарантирует соединение в любой сети с ограничениями, а готовый голосовой сервис пока недоступен."
+      }
     },
     {
       "id": "autobook",
@@ -546,7 +558,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/autobook",
       "icon": "/assets/icons/autobook.png",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Vehicle maintenance and expense tracker",
         "ru": "Учёт обслуживания и расходов автомобиля"
@@ -578,7 +590,11 @@
           "ru": "Тестовая сборка хранит записи локально; экспорт и резервное копирование пока недоступны."
         }
       ],
-      "socialImage": "/assets/icons/autobook.png"
+      "socialImage": "/assets/icons/autobook.png",
+      "overview": {
+        "en": "Vehicle service records are easier to use when mileage, jobs and costs share a chronological history. AutoBook's Android implementation supports multiple maintenance items per service event, kilometre- and date-based maintenance schedules, and annual expense summaries. The data is stored in a local SQLite database. Before testing, remember that the existing test version has no user-controlled export or backup.",
+        "ru": "Когда пробег, работы и расходы собраны в хронологической истории, проще планировать обслуживание автомобиля. В Android-реализации AutoBook одна запись обслуживания может содержать несколько работ, а график обслуживания учитывает пробег и даты. Есть годовые сводки расходов. Данные хранятся в локальной базе SQLite. При тестировании важно учитывать, что в существующей тестовой версии пока нет пользовательского экспорта и резервного копирования."
+      }
     },
     {
       "id": "disk-usage",
@@ -588,7 +604,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/disk-usage",
       "icon": "/assets/icons/disk-usage.png",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "macOS disk space analyzer",
         "ru": "Анализатор дискового пространства macOS"
@@ -620,7 +636,11 @@
           "ru": "Учитывайте отсутствие подписи и нотаризации при использовании опубликованной тестовой версии macOS."
         }
       ],
-      "socialImage": "/assets/icons/disk-usage.png"
+      "socialImage": "/assets/icons/disk-usage.png",
+      "overview": {
+        "en": "DiskUsage helps investigate which folders or files occupy storage before deciding what to remove. A sortable tree exposes folder sizes, while the sunburst view makes large branches easier to spot. Completed scan results support local search by name or path and a view of the largest files. Revealing an item in Finder and moving it to Trash are available actions; review the target before deleting anything. No account is needed for local scanning.",
+        "ru": "DiskUsage помогает выяснить, какие папки и файлы занимают место, прежде чем решать, что удалять. Сортируемое дерево показывает размеры папок, а радиальная диаграмма помогает заметить крупные ветви. По результатам завершённого сканирования доступны локальный поиск по имени или пути и список крупнейших файлов. Объект можно открыть в Finder или переместить в Корзину; перед удалением проверьте выбранный объект. Для локального сканирования учётная запись не нужна."
+      }
     },
     {
       "id": "tremana",
@@ -714,7 +734,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/what-fits",
       "icon": "/assets/icons/what-fits.svg",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Printer and toner compatibility finder",
         "ru": "Поиск совместимых расходников для принтеров"
@@ -746,7 +766,11 @@
           "ru": "Ищите совместимые расходники с источником, подтверждающим соответствие."
         }
       ],
-      "socialImage": null
+      "socialImage": null,
+      "overview": {
+        "en": "The project addresses a common purchasing problem: identifying a printer model and checking which cartridge or imaging drum actually fits it. The Android prototype searches a bundled Russian-market catalog offline and can extract a model code from a photograph of the device label. Compatibility records include a supporting source; ambiguous matches are not silently treated as certain. The initial catalog is limited to 50 Pantum models, not the entire printer market.",
+        "ru": "Проект решает практическую задачу покупки расходников: определить модель принтера и проверить, какой картридж или фотобарабан действительно ей подходит. Android-прототип ищет по встроенному офлайн-каталогу для российского рынка и может извлекать код модели из фотографии шильдика. Записи совместимости содержат подтверждающий источник; неоднозначный результат не выдаётся за достоверный. Начальный каталог ограничен 50 моделями Pantum и не охватывает весь рынок принтеров."
+      }
     },
     {
       "id": "bestshot",
@@ -756,7 +780,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/bestshot",
       "icon": null,
       "mark": "BS",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Offline best photo selector",
         "ru": "Офлайн-выбор лучших фотографий"
@@ -788,7 +812,11 @@
           "ru": "Оценка кадров с помощью ИИ пока экспериментальна и требует проверки на реальных устройствах."
         }
       ],
-      "socialImage": null
+      "socialImage": null,
+      "overview": {
+        "en": "BestShot is intended for choosing a frame from a burst of similar photographs, rather than editing the image itself. The prototypes accept 2–30 photos, rank them for comparison and export unmodified copies. The Mac implementation targets Apple Silicon on macOS 14 or newer; the separate Android implementation targets Android 10 or newer. Relative ranking scores are not measured accuracy percentages, and real-device and human-choice validation are still required.",
+        "ru": "BestShot предназначен для выбора удачного кадра из серии похожих фотографий, а не для их редактирования. Прототипы принимают от 2 до 30 снимков, ранжируют их для сравнения и экспортируют неизменённые копии. Версия для Mac ориентирована на Apple Silicon с macOS 14 и новее, отдельная версия для Android — на Android 10 и новее. Относительные оценки не являются процентами точности; проверка на реальных устройствах и сопоставление с выбором людей ещё необходимы."
+      }
     },
     {
       "id": "fairprice",
@@ -798,7 +826,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/fairprice",
       "icon": null,
       "mark": "FP",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Unit price comparison from shelf labels",
         "ru": "Сравнение удельных цен по ценникам"
@@ -830,7 +858,11 @@
           "ru": "Используйте фотографии российских ценников с офлайн-распознаванием кириллицы в тестовой сборке."
         }
       ],
-      "socialImage": null
+      "socialImage": null,
+      "overview": {
+        "en": "Comparing the price of two packages can be misleading when they contain different quantities. FairPrice is designed to compare unit prices using Russian price-label photographs rather than requiring users to transcribe every label. The Android OCR prototype uses bundled Cyrillic recognition and does not request Internet access. The project still needs genuine shelf-label evaluation; recognition on a test image or emulator is not proof of reliable recognition in a shop.",
+        "ru": "Сравнение цен упаковок может вводить в заблуждение, если в них разное количество товара. FairPrice предназначен для сравнения стоимости за единицу по фотографиям российских ценников без ручного переписывания каждого ценника. Android-прототип использует встроенное распознавание кириллицы и не запрашивает доступ к интернету. Проекту ещё необходима оценка на настоящих ценниках: успешное распознавание тестового изображения или проверка в эмуляторе не доказывают надёжность работы в магазине."
+      }
     },
     {
       "id": "parknote",
@@ -840,7 +872,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/parknote",
       "icon": null,
       "mark": "PN",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Parking location notes for Android",
         "ru": "Заметки о месте парковки для Android"
@@ -872,7 +904,11 @@
           "ru": "Используйте необязательную геопозицию, сохраняя заметки локально."
         }
       ],
-      "socialImage": null
+      "socialImage": null,
+      "overview": {
+        "en": "A location on a map is not always enough to find a car inside a multi-storey or underground car park. ParkNote keeps one active parking record with floor, sector, space, landmark and up to two optional photographs. A one-time location can be included and handed to a compatible map app. The core record works offline; the app is not a continuous vehicle tracker or a parking history service. Physical camera and GPS checks remain outstanding.",
+        "ru": "Точки на карте не всегда достаточно, чтобы найти машину в многоуровневом или подземном паркинге. ParkNote хранит одну активную запись о парковке: этаж, сектор, место, ориентир и до двух необязательных фотографий. Можно однократно сохранить координаты и передать их совместимому картографическому приложению. Основная запись доступна офлайн; это не непрерывный трекер автомобиля и не сервис истории парковок. Проверки камеры и GPS на физических устройствах ещё необходимы."
+      }
     },
     {
       "id": "it-adds-up",
@@ -882,7 +918,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/it-adds-up",
       "icon": "/assets/icons/it-adds-up.png",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Shift and pay tracker for Android",
         "ru": "Учёт рабочих смен и зарплаты для Android"
@@ -914,7 +950,11 @@
           "ru": "Используйте экспорт CSV и зашифрованные резервные копии в альфа-реализации."
         }
       ],
-      "socialImage": "/assets/icons/it-adds-up.png"
+      "socialImage": "/assets/icons/it-adds-up.png",
+      "overview": {
+        "en": "Designed for people paid by shifts or hours, the app separates confirmed earnings from estimates. A work record can include paid hours, night hours, unpaid breaks, supplements and adjustments. It supports repeating schedules as well as manual changes and compares recorded earnings with actual payments. Calculations depend on the terms entered by the user; a discrepancy is not proof of an employer error. CSV exports are unencrypted, unlike password-protected backups.",
+        "ru": "Приложение предназначено для тех, кому платят за смены или часы, и отделяет подтверждённый заработок от прогноза. Запись о работе может учитывать оплаченные и ночные часы, неоплачиваемые перерывы, доплаты и корректировки. Поддерживаются повторяющиеся графики и изменения вручную, а расчёт заработка сопоставляется с фактическими выплатами. Результат зависит от введённых условий; расхождение само по себе не доказывает ошибку работодателя. Экспорт CSV не шифруется, в отличие от защищённых паролем резервных копий."
+      }
     },
     {
       "id": "lockpeek",
@@ -966,7 +1006,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/trivzor",
       "icon": "/assets/icons/trivzor.svg",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Windows personal security and privacy monitor",
         "ru": "Монитор безопасности и приватности Windows"
@@ -998,7 +1038,11 @@
           "ru": "Проверяйте состояние политики аудита; определение удалённого источника и обнаружение записи экрана пока не подтверждены."
         }
       ],
-      "socialImage": null
+      "socialImage": null,
+      "overview": {
+        "en": "Trivzor is intended to help a Windows user understand evidence of remote access, privacy-sensitive application activity and security events without treating every observation as an attack. Its design distinguishes attempts, outcomes, suspicion and missing evidence. The early diagnostic build does not establish coverage of all these categories, and silence must not be interpreted as a security guarantee. It is not an antivirus or a substitute for enterprise endpoint protection. Local metadata processing is a design goal, not permission to collect private user content.",
+        "ru": "Trivzor предназначен для того, чтобы пользователь Windows мог разобраться в признаках удалённого доступа, чувствительной для приватности активности приложений и событиях безопасности, не принимая каждое наблюдение за атаку. Концепция различает попытку, результат, подозрение и отсутствие доказательств. Ранняя диагностическая реализация не подтверждает покрытие всех этих категорий, а отсутствие событий не означает гарантию безопасности. Это не антивирус и не замена корпоративной защите конечных устройств. Локальная обработка метаданных является целью проекта, а не разрешением собирать личное содержимое."
+      }
     },
     {
       "id": "rarog",
@@ -1008,7 +1052,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/rarog",
       "icon": "/assets/icons/rarog.png",
       "mark": null,
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Independent Rust web engine",
         "ru": "Независимый веб-движок на Rust"
@@ -1040,7 +1084,11 @@
           "ru": "Изучайте результаты проверки веб-совместимости до готовности к повседневному браузингу."
         }
       ],
-      "socialImage": "/assets/icons/rarog.png"
+      "socialImage": "/assets/icons/rarog.png",
+      "overview": {
+        "en": "Rarog separates browser-engine work from the user-facing Zorya browser. Its implemented foundations span HTML and CSS processing, retained rendering, a script-runtime boundary, compositor work and Windows-first host integration. The project prioritizes compatibility, low resource use, isolation and embeddability. Those are engineering goals, not a claim that arbitrary websites work or that the engine is ready for production use. The repository documents architectural boundaries and compatibility evidence.",
+        "ru": "Rarog отделяет разработку веб-движка от пользовательского браузера Zorya. Реализованные основы включают обработку HTML и CSS, инкрементальное отображение, границу среды исполнения сценариев, работу композитора и интеграцию с Windows. Приоритеты проекта — совместимость, низкое потребление ресурсов, изоляция и возможность встраивания. Это инженерные цели, а не утверждение о поддержке любых сайтов или готовности к промышленному применению. В репозитории описаны архитектурные границы и результаты проверки совместимости."
+      }
     },
     {
       "id": "zorya",
@@ -1092,7 +1140,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/tredecadia",
       "icon": null,
       "mark": "13",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "13-month perpetual calendar standard",
         "ru": "Стандарт вечного календаря из 13 месяцев"
@@ -1124,7 +1172,11 @@
           "ru": "Изучайте стабильные варианты отображения названий месяцев без изменения правил календаря."
         }
       ],
-      "socialImage": null
+      "socialImage": null,
+      "overview": {
+        "en": "The specification defines thirteen regular months of four complete weeks, so each month begins on the same structural weekday. Equinox/New Year Day opens the year outside the month and week cycle; an additional Earth Day is inserted at the end of a leap year. Stable machine identifiers distinguish calendar structure from translated display names. Version 1.1 extends display profiles without changing the underlying calendar rules. The repository is a reference for implementers, not a downloadable calendar application.",
+        "ru": "Спецификация определяет тринадцать обычных месяцев по четыре полные недели, поэтому каждый месяц начинается с одного и того же структурного дня недели. День равноденствия и начала года находится вне цикла месяцев и недель; в конце високосного года добавляется День Земли. Стабильные машинные идентификаторы отделяют структуру календаря от переводов отображаемых названий. Версия 1.1 расширяет профили отображения без изменения календарных правил. Репозиторий служит справочником для разработчиков, а не готовым приложением-календарём."
+      }
     },
     {
       "id": "morph-kem",
@@ -1134,7 +1186,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/morph-kem",
       "icon": null,
       "mark": "MK",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "Post-quantum cryptographic research",
         "ru": "Исследование постквантовой криптографии"
@@ -1166,7 +1218,11 @@
           "ru": "Только исследование: подтверждённого безопасного механизма инкапсуляции ключей нет, использовать работу для защиты реальных данных нельзя."
         }
       ],
-      "socialImage": null
+      "socialImage": null,
+      "overview": {
+        "en": "MORPH-KEM studies mathematical inverse relations as possible foundations for future cryptography. The research treats an attack finding any witness accepted by the original verifier as a successful attack, even if it differs from the planted secret. Candidate mechanisms must have a justified honest generator and undergo prior-art and attack screening. Negative results document boundaries and guide new hypotheses; they do not establish hardness or security. No construction has been admitted as a usable KEM.",
+        "ru": "MORPH-KEM исследует математические обратные отношения как возможную основу будущей криптографии. Успехом атаки считается нахождение любого свидетельства, принимаемого исходным верификатором, даже если оно отличается от заложенного секрета. Кандидатные механизмы требуют обоснованного генератора честных экземпляров, проверки известных результатов и анализа атак. Отрицательные результаты очерчивают границы и направляют новые гипотезы, но не доказывают трудность или безопасность. Ни одна конструкция не допущена в качестве пригодного к использованию KEM."
+      }
     },
     {
       "id": "ps-toolbox",
@@ -1176,7 +1232,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/ps-toolbox",
       "icon": null,
       "mark": "PS",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "title": {
         "en": "PowerShell system administration scripts",
         "ru": "Скрипты PowerShell для системного администрирования"
@@ -1208,7 +1264,11 @@
           "ru": "Перед применением в реальной среде изучайте каждый скрипт и его условия работы."
         }
       ],
-      "socialImage": null
+      "socialImage": null,
+      "overview": {
+        "en": "The current repository includes DisabledUsersWithExtraGroups.v2.ps1, a reporting script for Windows Active Directory administrators. It queries disabled domain users and reports group memberships other than Domain Users to a CSV file. It requires the ActiveDirectory module and appropriate directory read access. The script does not change AD group memberships, but writes or replaces local report files containing directory data. The reported DisabledDate is derived from userAccountControl replication metadata or whenChanged, not an independently proven disable timestamp. Review output handling and access permissions before running it.",
+        "ru": "В репозитории сейчас представлен DisabledUsersWithExtraGroups.v2.ps1 — скрипт отчётности для администраторов Windows Active Directory. Он запрашивает отключённых доменных пользователей и формирует CSV со сведениями об их членстве в группах, кроме Domain Users. Требуются модуль ActiveDirectory и соответствующие права чтения каталога. Скрипт не изменяет членство в группах AD, но записывает или заменяет локальные файлы отчёта с данными каталога. Поле DisabledDate основано на метаданных репликации userAccountControl или whenChanged, а не на независимо подтверждённом времени отключения. Перед запуском проверьте обращение с отчётом и права доступа."
+      }
     }
   ],
   "localizedSince": "2026-12-08"
