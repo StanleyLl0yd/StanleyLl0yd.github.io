@@ -141,6 +141,10 @@ class SiteParser(HTMLParser):
 def audit_html(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
     relative = path.relative_to(ROOT).as_posix()
+    if relative == "google2eff786d7f3e74f1.html":
+        # Google's ownership proof is a fixed inert text file, not an HTML document.
+        expected = b"google-site-verification: google2eff786d7f3e74f1.html"
+        return [] if path.read_bytes() == expected else ["invalid Google site verification file"]
     is_suno_saver = relative in SUNO_SAVER_PATHS
     parser = SiteParser(path, allow_form=is_suno_saver)
     parser.feed(text)
