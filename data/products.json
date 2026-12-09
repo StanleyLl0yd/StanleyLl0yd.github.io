@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "siteOrigin": "https://stanleyll0yd.github.io",
   "lastReviewed": "2026-09-18",
-  "homepageLastmod": "2026-12-08",
+  "homepageLastmod": "2026-12-09",
   "indexedRoutes": [
     {
       "path": "/tools/suno/",
@@ -316,19 +316,20 @@
         "ru": "Everon"
       },
       "type": "app",
-      "currentVersion": "2.8.2",
-      "platform": "Windows x64",
+      "currentVersion": "3.1.0",
+      "platform": "Windows x64, macOS Universal 2",
       "minimumOs": null,
       "productPath": "/apps/everon/",
       "packageId": null,
       "rustoreUrl": null,
       "repoUrl": "https://github.com/StanleyLl0yd/everon",
-      "releaseUrl": "https://github.com/StanleyLl0yd/everon/releases/tag/v2.8.2",
+      "releaseUrl": "https://github.com/StanleyLl0yd/everon/releases/tag/v3.1.0",
       "downloads": [
-        "https://github.com/StanleyLl0yd/everon/releases/download/v2.8.2/Everon.exe"
+        "https://github.com/StanleyLl0yd/everon/releases/download/v3.1.0/Everon.exe",
+        "https://github.com/StanleyLl0yd/everon/releases/download/v3.1.0/Everon-macOS-universal.zip"
       ],
-      "icon": "/assets/icons/everon.webp",
-      "socialImage": "/assets/screenshots/everon/01-settings.png",
+      "icon": "/assets/icons/everon.png",
+      "socialImage": "/assets/icons/everon.png",
       "privacyPath": null,
       "status": "released",
       "screenshots": [
@@ -344,7 +345,8 @@
           "src": "/assets/screenshots/everon/03-about.png",
           "label": "About"
         }
-      ]
+      ],
+      "lastmod": "2026-12-09"
     },
     {
       "id": "refresh-all-tabs",
