@@ -63,7 +63,8 @@
           "src": "/assets/screenshots/impulse/06_settings.png",
           "label": "Settings"
         }
-      ]
+      ],
+      "lastmod": "2026-12-09"
     },
     {
       "id": "infinite-five",
@@ -106,7 +107,8 @@
           "src": "/assets/screenshots/infinite-five/04-about.png",
           "label": "About"
         }
-      ]
+      ],
+      "lastmod": "2026-12-09"
     },
     {
       "id": "dots",
@@ -144,11 +146,12 @@
           "src": "/assets/screenshots/dots/local-play.webp",
           "label": "Local play"
         }
-      ]
+      ],
+      "lastmod": "2026-12-09"
     },
     {
       "id": "sea-battle",
-      "lastmod": "2026-11-03",
+      "lastmod": "2026-12-09",
       "name": "SeaBattle",
       "localizedName": {
         "en": "SeaBattle",
