@@ -87,3 +87,39 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  verify-publication:
+    needs: deploy
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Check out published revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Verify live SEO files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in sitemap.xml robots.txt; do
+            matched=0
+            for attempt in 1 2 3 4 5; do
+              if status=$(curl --silent --show-error --fail --proto '=https' --connect-timeout 5 --max-time 10 --header 'Cache-Control: no-cache' --output "$RUNNER_TEMP/seo-live-$file" --write-out '%{http_code}' "https://stanleyll0yd.github.io/$file") &&
+                 [ "$status" = 200 ] && cmp -s "$file" "$RUNNER_TEMP/seo-live-$file"; then
+                echo "$file: HTTP 200, matches deployed revision"
+                matched=1
+                break
+              fi
+              echo "$file: attempt $attempt did not match deployed revision"
+              if [ "$attempt" -lt 5 ]; then sleep 10; fi
+            done
+            if [ "$matched" -ne 1 ]; then
+              echo "$file: public verification failed" >&2
+              exit 1
+            fi
+          done
