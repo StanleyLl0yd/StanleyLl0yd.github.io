@@ -30,7 +30,7 @@ All published portfolio entries now have canonical individual pages. Development
 
 ## Maintenance
 
-Run `node scripts/generate-project-pages.mjs` after catalog changes, then `node scripts/localize-site.mjs` and `python3 scripts/site_audit.py --write-sitemap`. CI checks all generated pages. The localized Suno pages reuse the same scripts, API origin, form and exact CSP exception; no new API or remote permission is introduced.
+Run `node scripts/generate-project-pages.mjs` after catalog changes (this updates the development/research cards and individual pages from the same data), then `node scripts/localize-site.mjs` and `python3 scripts/site_audit.py --write-sitemap`. CI checks all generated pages. The localized Suno pages reuse the same scripts, API origin, form and exact CSP exception; no new API or remote permission is introduced.
 
 ## Why this was staged
 

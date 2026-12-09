@@ -330,6 +330,10 @@ def validate_project_catalog(data: dict, errors: list[str]) -> None:
             parser, _ = parse_page(route_to_file(route))
             if project["repoUrl"] not in {anchor["href"] for anchor in parser.anchors}:
                 fail(errors, f"missing official project link: {route}")
+            social = project.get("socialImage")
+            if social:
+                if not route_to_file(social).is_file() or parser.meta.get(("property", "og:image")) != data["siteOrigin"] + social:
+                    fail(errors, f"invalid project social image: {route}")
 
 
 def validate_internal_links(errors: list[str]) -> None:

@@ -183,6 +183,7 @@ function translateText(html,table){
 function localizedPage(html,route,lang,data,tables){
  const origin=data.siteOrigin,canonical=localePath(route,lang),other=lang==="en"?"ru":"en",suno=route==="/tools/suno/";
  const project=data.projects.find(p=>p.productPath===route);
+ const product=project??data.released.find(p=>p.productPath===route);
  const table=(suno?tables.suno:tables.site)[lang];
  html=stripLanguage(html,lang);
  html=html.replace(/<html lang="[^"]+"/,`<html lang="${lang}" data-fixed-lang="${lang}"`);
@@ -201,6 +202,12 @@ function localizedPage(html,route,lang,data,tables){
  for(const [key,value] of Object.entries(ogFields)){
   const re=new RegExp(`<meta property="${key}" content="[^"]*">`),tag=`<meta property="${key}" content="${escapeHtml(value)}">`;
   if(re.test(html))html=html.replace(re,()=>tag);else html=html.replace("</head>",`  ${tag}\n</head>`);
+ }
+ if (product && product.socialImage) {
+  const alt=lang==="ru"?(project?`Иконка ${product.name}`:`${product.name} — изображение приложения`):(project?(project.iconAlt||product.name):`${product.name} — application preview`);
+  const tag=`<meta property="og:image:alt" content="${escapeHtml(alt)}">`;
+  if (/<meta property="og:image:alt" content="[^"]*">/.test(html)) html=html.replace(/<meta property="og:image:alt" content="[^"]*">/,()=>tag);
+  else html=html.replace("</head>",`  ${tag}\n</head>`);
  }
  html=metadata(html,origin,route,canonical);
  const switchLink=`<a class="${suno?"language-toggle":"control-btn"}" href="${localePath(route,other)}" lang="${other}" hreflang="${other}" aria-label="${lang==="ru"?"Переключить на английский":"Switch to Russian"}">${other.toUpperCase()}</a>`;
