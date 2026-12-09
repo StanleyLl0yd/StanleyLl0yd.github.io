@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "siteOrigin": "https://stanleyll0yd.github.io",
-  "lastReviewed": "2026-09-18",
+  "lastReviewed": "2026-12-09",
   "homepageLastmod": "2026-12-09",
   "indexedRoutes": [
     {
       "path": "/tools/suno/",
-      "lastmod": "2026-09-23",
+      "lastmod": "2026-12-09",
       "priority": "0.7"
     }
   ],
@@ -431,8 +431,8 @@
         "ru": "Стратегическая игра с петлями времени"
       },
       "summary": {
-        "en": "Your past moves keep playing. Work with them to survive and build a better run.",
-        "ru": "Каждый ваш ход становится частью прошлого, которое продолжает жить. Научитесь действовать вместе со своими прошлыми версиями."
+        "en": "Your recorded moves keep playing. Work with them to plan a better run.",
+        "ru": "Ваши записанные ходы повторяются снова и снова. Научитесь учитывать прошлые действия в своей тактике."
       },
       "status": {
         "en": "R1 · Pre-alpha",
@@ -440,7 +440,7 @@
       },
       "description": {
         "en": "A minimalist strategy game in which earlier moves become part of the current run. R1 adds accessible controls, deterministic feedback, initial balancing and playtest measurements.",
-        "ru": "Минималистичная аркада, где прошлые ходы помогают или мешают в настоящем. На этапе R1 улучшены управление и предсказуемость обратной связи, начата настройка баланса и собраны результаты игровых проверок."
+        "ru": "Минималистичная аркада, где прошлые ходы помогают или мешают в настоящем. На этапе R1 доступны удобное управление и воспроизводимая обратная связь; проведена первоначальная настройка баланса и собраны измеримые результаты игровых проверок."
       },
       "platform": {
         "en": "Android · Kotlin · Compose · R1",
@@ -477,7 +477,7 @@
         "ru": "Прогноз погоды по нескольким моделям"
       },
       "summary": {
-        "en": "See a combined forecast and compare it with weather observations, right on your Android phone.",
+        "en": "See a combined forecast and compare it with observations and individual weather models on your Android phone.",
         "ru": "Один прогноз погоды на экране телефона с возможностью сравнить его с наблюдениями и прогнозами разных моделей."
       },
       "status": {
@@ -712,7 +712,7 @@
       },
       "description": {
         "en": "Copiva is a native Mac clipboard manager. The published ad-hoc-signed 0.0.1 build is only a menu-bar starter, with no history or paste features. M1 source adds opt-in text capture, SQLite search, a customizable shortcut and guarded selection and paste. Real-Mac testing is pending; pinning and rich text are planned.",
-        "ru": "Copiva возвращает скопированный текст, который уже успел исчезнуть из буфера обмена. Опубликованная сборка 0.0.1 с подписью ad-hoc пока содержит только основу приложения в строке меню, без истории и вставки. В исходном коде M1 уже есть добровольно включаемая история, поиск в SQLite, настраиваемая горячая клавиша и панель выбора с проверками при вставке. Испытания на Mac ещё впереди; закрепление записей и форматированный текст запланированы."
+        "ru": "Copiva создаётся, чтобы возвращать скопированный текст, который уже успел исчезнуть из буфера обмена. Опубликованная сборка 0.0.1 с подписью ad-hoc пока содержит только основу приложения в строке меню, без истории и вставки. В исходном коде M1 уже есть добровольно включаемая история, поиск в SQLite, настраиваемая горячая клавиша и панель выбора с проверками при вставке. Испытания на Mac ещё впереди; закрепление записей и форматированный текст запланированы."
       },
       "platform": {
         "en": "macOS 26+ · SwiftUI/AppKit · 0.0.1 starter build · M1",
@@ -838,7 +838,7 @@
       },
       "summary": {
         "en": "Photograph Russian shelf labels to compare what products really cost per unit.",
-        "ru": "Сфотографируйте российские ценники и сравните, сколько товар стоит в пересчёте на единицу."
+        "ru": "Сфотографируйте российские ценники и сравните стоимость одинакового количества товара."
       },
       "status": {
         "en": "Beta test",
@@ -884,7 +884,7 @@
       },
       "summary": {
         "en": "Save a floor, space number, landmark, photos or optional GPS location so you can find your car again.",
-        "ru": "Запишите этаж, номер места и ориентир, добавьте фотографии или координаты — и не ищите машину по всему паркингу."
+        "ru": "Запишите этаж, номер места и ориентир, при желании добавьте фотографии или координаты, чтобы проще найти машину."
       },
       "status": {
         "en": "Pre-release",
@@ -1147,19 +1147,19 @@
       "mark": "13",
       "lastmod": "2026-12-09",
       "title": {
-        "en": "13-month perennial calendar",
+        "en": "13-month perpetual calendar standard",
         "ru": "Вечный календарь из 13 месяцев"
       },
       "summary": {
         "en": "An open calendar specification with thirteen months of twenty-eight days each.",
-        "ru": "Открытый стандарт календаря, в котором год состоит из тринадцати месяцев по двадцать восемь дней."
+        "ru": "Открытый стандарт календаря с тринадцатью равными месяцами по двадцать восемь дней."
       },
       "status": {
         "en": "Stable standard 1.1",
         "ru": "Стандарт 1.1"
       },
       "description": {
-        "en": "An open perennial calendar standard with thirteen equal 28-day months. Stable version 1.1.0 adds six reviewed month-name display profiles, bringing the total to nine, without changing the v1 rules. It is a standard, not a calendar app.",
+        "en": "An open perpetual calendar standard with thirteen equal 28-day months. Stable version 1.1.0 adds six reviewed month-name display profiles, bringing the total to nine, without changing the v1 rules. It is a standard, not a calendar app.",
         "ru": "Открытый стандарт вечного календаря: 13 одинаковых месяцев по 28 дней. В стабильной версии 1.1.0 добавлены шесть проверенных вариантов отображения названий месяцев (всего девять), а правила первой версии остались прежними. Это стандарт, а не приложение-календарь."
       },
       "platform": {
@@ -1226,7 +1226,7 @@
       "socialImage": null,
       "overview": {
         "en": "MORPH-KEM studies mathematical inverse relations as possible cryptographic foundations. Finding any witness accepted by the original verifier counts as a successful attack, even if it is not the planted secret. Candidates need a justified honest generator, prior-art review and attack screening. Negative results guide further hypotheses; they do not prove hardness or security. No construction has been admitted as a usable KEM.",
-        "ru": "MORPH-KEM изучает обратные математические задачи как возможную основу криптографии. Атака считается успешной, если найдено любое свидетельство, принимаемое исходным верификатором, даже когда оно не совпадает с заложенным секретом. Для каждой гипотезы нужен обоснованный генератор честных экземпляров, анализ известных работ и проверка возможных атак. Отрицательные результаты помогают выбрать дальнейшее направление, но не доказывают вычислительную трудность или безопасность. Ни одна конструкция пока не признана пригодным для применения KEM."
+        "ru": "MORPH-KEM изучает обратные математические задачи как возможную основу криптографии. Атака считается успешной, если найдено любое свидетельство, принимаемое исходным верификатором, даже когда оно не совпадает с заложенным секретом. Для каждой гипотезы нужен обоснованный генератор честных экземпляров, анализ известных работ и проверка возможных атак. Отрицательные результаты помогают выбрать дальнейшее направление, но не доказывают вычислительную трудность или безопасность. Ни одна конструкция пока не признана пригодным к применению механизмом инкапсуляции ключей."
       }
     },
     {
