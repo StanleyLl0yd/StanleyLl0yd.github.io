@@ -6,61 +6,62 @@ import { fileURLToPath } from 'node:url';
 const ruMetadata = {
   "/": [
     "Stanley Lloyd — Приложения, игры и исследования",
-    "29 приложений, игр и исследовательских проектов независимого разработчика Stanley Lloyd для Android, Windows, macOS и веба."
+    "29 проектов независимого разработчика Stanley Lloyd: приложения, игры и исследования для Android, Windows, macOS и браузеров."
   ],
   "/apps/impulse/": [
-    "IMPULSE — Офлайн-игра о цепных реакциях для Android",
-    "60 уровней кампании, бесконечный и ежедневный режимы, механика частиц и 25 локальных достижений. Играйте без интернета."
+    "IMPULSE — Игра о цепных реакциях для Android",
+    "Одно касание запускает цепную реакцию. 60 уровней, бесконечный режим, ежедневные испытания и 25 достижений. Играйте без интернета."
   ],
   "/apps/infinite-five/": [
     "Infinite Five — Пять в ряд на бесконечном поле",
-    "Игра «Пять в ряд» на практически бесконечном поле: четыре уровня ИИ, локальная игра вдвоём, история и повторы."
+    "Игра «Пять в ряд» на практически бесконечном поле. Четыре уровня сложности, игра вдвоём на одном устройстве, история и повторы."
   ],
   "/apps/dots/": [
-    "Точки (Dots) — Стратегическая игра на захват территории",
-    "Классическая игра в точки с захватом территории, четырьмя уровнями ИИ, локальной игрой вдвоём, PWA и нативными сборками."
+    "Точки (Dots) — Игра на захват территории",
+    "Классическая игра в точки с полными правилами захвата, четырьмя уровнями сложности и режимом для двоих. Веб-версия, PWA и нативные сборки."
   ],
   "/apps/sea-battle/": [
     "SeaBattle — Бесплатный морской бой в браузере",
-    "Классический морской бой: 19 рангов ИИ, ежедневные испытания, серии боёв, карьера и офлайн-режим PWA."
+    "Играйте в классический морской бой: 19 рангов сложности, карьера, ежедневные испытания и серии боёв. Доступна игра без интернета через PWA."
   ],
   "/apps/password-generator/": [
-    "Password Generator — Офлайн-генератор паролей для Android, Windows и macOS",
-    "Нативный генератор паролей с системными криптографическими генераторами, настройками, оценкой стойкости и защищённой обработкой буфера обмена."
+    "Password Generator — Генератор паролей без интернета",
+    "Создавайте пароли на Android, Windows и macOS. Системные криптографические генераторы, гибкие правила, оценка стойкости и защита буфера обмена."
   ],
   "/apps/my-cycle/": [
-    "My Cycle — Приватный офлайн-календарь цикла",
-    "Дневник менструального цикла для Android: приблизительные прогнозы, история, локальные PDF-отчёты, резервные копии и напоминания."
+    "My Cycle — Личный дневник менструального цикла",
+    "Дневник цикла для Android без интернета: приблизительные прогнозы, история, PDF-отчёты, резервные копии и напоминания."
   ],
   "/apps/biorhythms/": [
-    "Biorhythms — Биоритмы для Android, графики и виджет",
-    "Графики классических физических, эмоциональных и интеллектуальных биоритмов, прогноз на семь дней, виджет и локальные уведомления."
+    "Biorhythms — Графики биоритмов для Android",
+    "Классические физический, эмоциональный и интеллектуальный биоритмы: графики, прогноз на семь дней, виджет и уведомления на устройстве."
   ],
   "/apps/everon/": [
-    "Everon — Предотвращение сна Windows и macOS",
-    "Нативная утилита для Windows x64 и macOS Universal 2: таймеры, предотвращение автоматического сна, политики батареи и опциональные нажатия клавиш."
+    "Everon — Управление автоматическим сном компьютера",
+    "Утилита для Windows x64 и macOS Universal 2: таймеры, предотвращение автоматического сна, настройки питания от батареи и имитация нажатий по желанию."
   ],
   "/apps/refresh-all-tabs/": [
     "Refresh All Tabs — Обновление вкладок Chromium",
-    "Расширение для браузеров Chromium: четыре режима ручного и запланированного обновления вкладок, исключения сайтов и 19 языков."
+    "Четыре режима обновления вкладок вручную или по расписанию, исключения для сайтов и 19 языков. Расширение для браузеров Chromium."
   ],
   "/apps/copyfix/": [
-    "CopyFix — Очистка текста из буфера обмена Windows",
-    "Офлайн-исправление переносов строк, пробелов и разрывов слов в скопированном тексте с предпросмотром и безопасной отменой."
+    "CopyFix — Исправление скопированного текста в Windows",
+    "Убирайте лишние переносы и пробелы, соединяйте разорванные слова без интернета. Предпросмотр изменений и отмена с проверкой буфера обмена."
   ],
   "/apps/password-generator/privacy/": [
     "Password Generator — Политика конфиденциальности",
-    "Политика конфиденциальности Password Generator для Android, Windows и macOS."
+    "Как Password Generator для Android, Windows и macOS работает с паролями, буфером обмена, настройками и разрешениями."
   ],
   "/apps/my-cycle/privacy/": [
     "My Cycle — Политика конфиденциальности",
-    "Политика конфиденциальности локального дневника цикла My Cycle для Android, включая экспорт и опциональную биометрическую блокировку."
+    "Как дневник цикла My Cycle для Android хранит данные, создаёт отчёты и резервные копии, и как работает биометрическая блокировка."
   ],
   "/apps/biorhythms/privacy/": [
     "Biorhythms — Политика конфиденциальности",
-    "Локальное хранение даты рождения, расчёты и уведомления Biorhythms для Android без доступа к интернету, рекламы и аналитики."
+    "Как Biorhythms для Android хранит дату рождения, выполняет расчёты и создаёт уведомления без интернета, рекламы и аналитики."
   ]
 };
+
 const ruAlt = {
   "IMPULSE main menu in Russian": "Главное меню IMPULSE на русском языке",
   "IMPULSE campaign gameplay with an active chain reaction": "Активная цепная реакция в кампании IMPULSE",
@@ -69,13 +70,13 @@ const ruAlt = {
   "IMPULSE Daily Impulse challenge gameplay": "Ежедневное испытание IMPULSE",
   "IMPULSE achievements screen": "Достижения IMPULSE",
   "IMPULSE game settings panel": "Настройки IMPULSE",
-  "Infinite Five v0.6.3 game against Expert AI on the infinite board": "Infinite Five v0.6.3: игра против экспертного ИИ на бесконечном поле",
+  "Infinite Five v0.6.3 game against Expert AI on the infinite board": "Infinite Five v0.6.3: партия на бесконечном поле против компьютера на экспертном уровне",
   "Infinite Five Settings dialog over the game board": "Настройки Infinite Five поверх игрового поля",
-  "Infinite Five local two-player game with X and O moves": "Локальная игра Infinite Five вдвоём, ходы X и O",
+  "Infinite Five local two-player game with X and O moves": "Партия Infinite Five вдвоём на одном устройстве, ходы X и O",
   "Infinite Five About dialog showing version 0.6.3": "О программе Infinite Five версии 0.6.3",
   "Dots gameplay with captured territory": "Игровое поле «Точек» с захваченной территорией",
   "Dots game against the computer": "Игра в точки против компьютера",
-  "Dots local play setup": "Настройка локальной игры в точки",
+  "Dots local play setup": "Настройка игры в точки вдвоём",
   "Password Generator main generator screen": "Главный экран Password Generator",
   "Password Generator About screen": "О программе Password Generator",
   "Password Generator custom password screen": "Настройка пароля Password Generator",
@@ -83,7 +84,7 @@ const ruAlt = {
   "My Cycle calendar with history and predicted range": "Календарь My Cycle с историей и прогнозируемым диапазоном",
   "My Cycle recent cycle statistics": "Статистика последних циклов My Cycle",
   "My Cycle recurring symptom patterns": "Повторяющиеся симптомы в My Cycle",
-  "My Cycle privacy controls and local PDF report": "Настройки приватности и локальный PDF-отчёт My Cycle",
+  "My Cycle privacy controls and local PDF report": "Настройки конфиденциальности и PDF-отчёт My Cycle",
   "Biorhythms Today screen with current cycle values and interactive chart": "Экран «Сегодня» Biorhythms со значениями циклов и интерактивным графиком",
   "Biorhythms seven-day forecast with cycle trends": "Прогноз Biorhythms на семь дней",
   "Biorhythms local notification settings": "Настройки локальных уведомлений Biorhythms",
@@ -94,7 +95,7 @@ const ruAlt = {
   "Everon About dialog showing version 2.8.2, author, license and links": "О программе Everon: версия 2.8.2, автор, лицензия и ссылки",
   "Neutral refresh symbol for Refresh All Tabs": "Нейтральный символ обновления для Refresh All Tabs",
   "Official SeaBattle ship icon": "Официальная иконка корабля SeaBattle",
-  "Original approved CopyFix application icon": "Официальная утверждённая иконка CopyFix"
+  "Original approved CopyFix application icon": "Официальная иконка CopyFix"
 };
 
 function baseRoutes(data){
@@ -228,7 +229,7 @@ function localizedPage(html,route,lang,data,tables){
   if(lang==="ru")html=html.replace("<strong>Original</strong>","<strong>Оригинал</strong>").replace("</code> and <code>","</code> и <code>");
  }
  if(lang==="ru"){
-  const aria={"Stanley Lloyd home":"Главная Stanley Lloyd","Primary navigation":"Основная навигация","Toggle color theme":"Переключить тему","Stanley Lloyd product ecosystem":"Экосистема продуктов Stanley Lloyd","Portfolio summary":"Кратко о портфолио","Password Generator interface preview":"Предпросмотр интерфейса Password Generator"};
+  const aria={"Stanley Lloyd home":"На главную страницу Stanley Lloyd","Primary navigation":"Основная навигация","Toggle color theme":"Переключить тему","Stanley Lloyd product ecosystem":"Приложения и игры Stanley Lloyd","Portfolio summary":"Кратко о портфолио","Password Generator interface preview":"Пример интерфейса Password Generator"};
   html=html.replace(/\baria-label="([^"]+)"/g,(_,a)=>`aria-label="${escapeHtml(aria[a]??(a.endsWith(" screenshots")?"Скриншоты "+a.slice(0,-12):decodeHtml(a)))}"`);
   html=html.replace(/\balt="([^"]*)"/g,(_,a)=>{const v=decodeHtml(a),translated=ruAlt[v]??v.replace(/^(.+?) (?:official |app )?icon$/,"Иконка $1").replace(/^(.+?) project mark$/,"Знак проекта $1");return `alt="${escapeHtml(translated)}"`});
  }

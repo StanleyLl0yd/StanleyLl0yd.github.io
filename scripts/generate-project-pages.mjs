@@ -66,17 +66,17 @@ function renderProject(p,origin,csp){
         <p class="game-tagline">${bi(p.title.en,p.title.ru)}</p>
       </div></div>
       <p class="screenshot-note" itemprop="description">${bi(p.summary.en,p.summary.ru)}</p>
-      <div class="game-actions"><a class="btn primary" itemprop="sameAs" href="${esc(p.repoUrl)}" target="_blank" rel="noopener noreferrer">${bi("Official GitHub project ↗","Официальный проект GitHub ↗")}</a></div>
+      <div class="game-actions"><a class="btn primary" itemprop="sameAs" href="${esc(p.repoUrl)}" target="_blank" rel="noopener noreferrer">${bi("Project on GitHub ↗","Проект на GitHub ↗")}</a></div>
     </div></section>
     <section class="section"><div class="container">
-      <h2>${bi("What the project is for","Назначение проекта")}</h2>
+      <h2>${bi("At a glance","Главное о проекте")}</h2>
       <ul>${p.capabilities.map(item=>`<li>${bi(item.en,item.ru)}</li>`).join("")}</ul>
-      ${p.overview?`<h2>${bi("How it works","Как это работает")}</h2>\n      <p>${bi(p.overview.en,p.overview.ru)}</p>\n      `:""}<div class="section-heading compact"><div><p class="eyebrow">${bi("Project information","О проекте")}</p><h2>${bi("Current status","Текущее состояние")}</h2></div></div>
+      ${p.overview?`<h2>${bi("A closer look","Подробнее")}</h2>\n      <p>${bi(p.overview.en,p.overview.ru)}</p>\n      `:""}<div class="section-heading compact"><div><p class="eyebrow">${bi("Project details","О проекте")}</p><h2>${bi("Where things stand","На каком этапе проект")}</h2></div></div>
       <div class="detail-cards">
-        <article class="detail-card"><h3>${bi("Development and availability","Разработка и доступность")}</h3><p>${bi(p.description.en,p.description.ru)}</p></article>
+        <article class="detail-card"><h3>${bi("Progress and availability","Что уже готово")}</h3><p>${bi(p.description.en,p.description.ru)}</p></article>
         <article class="detail-card"><h3>${bi("Platform and technology","Платформа и технологии")}</h3><p>${bi(p.platform.en,p.platform.ru)}</p></article>
       </div>
-      <p class="screenshot-note">${bi("See the official repository for current source code, documentation and any published release. Availability and release status are described above.","Актуальный исходный код, документация и опубликованные сборки при их наличии доступны в официальном репозитории. Статус и доступность описаны выше.")}</p>
+      <p class="screenshot-note">${bi("Visit the project repository for source code, documentation and any available releases.","Исходный код, документацию и доступные сборки можно найти в репозитории проекта.")}</p>
       ${related?`<p><a class="back-link" href="${related}">${bi(p.id==="rarog"?"Related project: Zorya browser":"Related project: Rarog engine",p.id==="rarog"?"Связанный проект: браузер Zorya":"Связанный проект: движок Rarog")}</a></p>`:""}
     </div></section>
   </main>

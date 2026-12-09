@@ -6,10 +6,10 @@
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LockPeek — Windows file handle inspector | Stanley Lloyd</title>
-  <meta name="description" content="Investigate processes that hold file handles and use read-only diagnostic guidance.">
+  <meta name="description" content="Find processes with open handles to a file and investigate why it may be difficult to delete or rename.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LockPeek — Windows file handle inspector | Stanley Lloyd">
-  <meta property="og:description" content="Investigate processes that hold file handles and use read-only diagnostic guidance.">
+  <meta property="og:description" content="Find processes with open handles to a file and investigate why it may be difficult to delete or rename.">
   <meta property="og:url" content="https://stanleyll0yd.github.io/en/apps/lockpeek/">
   
   <link rel="canonical" href="https://stanleyll0yd.github.io/en/apps/lockpeek/">
@@ -40,20 +40,20 @@
       <div class="product-heading"><img class="product-icon" itemprop="image" src="/assets/icons/lockpeek.ico" alt="LockPeek app icon" width="108" height="108"><div>
         <div class="product-meta"><span class="lang-en">0.3.5 · Client testing</span><span class="lang-ru">0.3.5 · проверка на ПК</span></div>
         <h1 itemprop="name">LockPeek</h1>
-        <p class="game-tagline"><span class="lang-en">Windows file handle inspector</span><span class="lang-ru">Поиск открытых дескрипторов файлов Windows</span></p>
+        <p class="game-tagline"><span class="lang-en">Windows file handle inspector</span><span class="lang-ru">Поиск процессов, открывших файл</span></p>
       </div></div>
-      <p class="screenshot-note" itemprop="description"><span class="lang-en">Investigate processes that hold file handles and use read-only diagnostic guidance.</span><span class="lang-ru">Исследуйте процессы с открытыми дескрипторами файлов и используйте безопасные диагностические рекомендации.</span></p>
-      <div class="game-actions"><a class="btn primary" itemprop="sameAs" href="https://github.com/StanleyLl0yd/LockPeek" target="_blank" rel="noopener noreferrer"><span class="lang-en">Official GitHub project ↗</span><span class="lang-ru">Официальный проект GitHub ↗</span></a></div>
+      <p class="screenshot-note" itemprop="description"><span class="lang-en">Find processes with open handles to a file and investigate why it may be difficult to delete or rename.</span><span class="lang-ru">Узнайте, какие процессы держат файл открытым, и разберитесь, что может мешать его удалению или переименованию.</span></p>
+      <div class="game-actions"><a class="btn primary" itemprop="sameAs" href="https://github.com/StanleyLl0yd/LockPeek" target="_blank" rel="noopener noreferrer"><span class="lang-en">Project on GitHub ↗</span><span class="lang-ru">Проект на GitHub ↗</span></a></div>
     </div></section>
     <section class="section"><div class="container">
-      <h2><span class="lang-en">What the project is for</span><span class="lang-ru">Назначение проекта</span></h2>
-      <ul><li><span class="lang-en">Inspect processes with open handles to a selected file using File ID matching.</span><span class="lang-ru">Исследуйте процессы с открытыми дескрипторами выбранного файла с сопоставлением по File ID.</span></li><li><span class="lang-en">Use non-mutating diagnostics and read-only guidance rather than forced process termination.</span><span class="lang-ru">Используйте диагностику без изменения файла и справочные рекомендации вместо принудительного завершения процессов.</span></li></ul>
-      <div class="section-heading compact"><div><p class="eyebrow"><span class="lang-en">Project information</span><span class="lang-ru">О проекте</span></p><h2><span class="lang-en">Current status</span><span class="lang-ru">Текущее состояние</span></h2></div></div>
+      <h2><span class="lang-en">At a glance</span><span class="lang-ru">Главное о проекте</span></h2>
+      <ul><li><span class="lang-en">Find processes that have the selected file open, using File ID matching.</span><span class="lang-ru">Найдите процессы, открывшие выбранный файл, с сопоставлением по File ID.</span></li><li><span class="lang-en">Investigate without modifying the file or forcibly terminating processes.</span><span class="lang-ru">Разберитесь в ситуации, не изменяя файл и не завершая процессы принудительно.</span></li></ul>
+      <div class="section-heading compact"><div><p class="eyebrow"><span class="lang-en">Project details</span><span class="lang-ru">О проекте</span></p><h2><span class="lang-en">Where things stand</span><span class="lang-ru">На каком этапе проект</span></h2></div></div>
       <div class="detail-cards">
-        <article class="detail-card"><h3><span class="lang-en">Development and availability</span><span class="lang-ru">Разработка и доступность</span></h3><p><span class="lang-en">Portable Windows file-handle inspector with tray operation, File ID matching, a non-mutating DELETE-access diagnostic and read-only process guidance. Published unsigned v0.3.5 adds localized safe manual advice. Open handles do not prove a deletion lock; incomplete scans can miss matches. Final M5 and independent client acceptance remain open. No forced process termination or foreign handle closure.</span><span class="lang-ru">Портативная утилита Windows для поиска открытых дескрипторов файла: область уведомлений, сопоставление по File ID, проверка доступа DELETE без изменения файла и справочная информация о процессах. Неподписанная версия 0.3.5 добавляет локализованные рекомендации по безопасным ручным действиям. Открытый дескриптор не доказывает блокировку удаления, неполная проверка может пропустить процессы. Итоговая приёмка M5 и независимые проверки ещё не завершены. Принудительного завершения процессов и закрытия чужих дескрипторов нет.</span></p></article>
+        <article class="detail-card"><h3><span class="lang-en">Progress and availability</span><span class="lang-ru">Что уже готово</span></h3><p><span class="lang-en">A portable Windows file-handle inspector with tray operation, File ID matching, a DELETE-access test that leaves the file unchanged, and read-only process guidance. Unsigned release 0.3.5 adds localized advice for safe manual action. Open handles do not prove a deletion lock, and incomplete scans can miss matches. Final M5 and independent client testing are outstanding. The app does not forcibly terminate processes or close handles owned by other processes.</span><span class="lang-ru">Портативная утилита Windows для поиска процессов с открытыми дескрипторами файла. Работает из области уведомлений, сопоставляет файлы по File ID, проверяет доступ DELETE без изменения файла и показывает справочную информацию о процессах. Неподписанная версия 0.3.5 добавляет рекомендации на двух языках для безопасных ручных действий. Открытый дескриптор ещё не означает блокировку удаления, а неполное сканирование может пропустить процессы. Итоговые проверки M5 и независимые испытания на клиентской Windows не завершены. Принудительного завершения процессов и закрытия чужих дескрипторов нет.</span></p></article>
         <article class="detail-card"><h3><span class="lang-en">Platform and technology</span><span class="lang-ru">Платформа и технологии</span></h3><p><span class="lang-en">Windows 10/11 x64 · C++23/Win32 · 0.3.5 · M5</span><span class="lang-ru">Windows 10/11 x64 · C++23/Win32 · 0.3.5 · M5</span></p></article>
       </div>
-      <p class="screenshot-note"><span class="lang-en">See the official repository for current source code, documentation and any published release. Availability and release status are described above.</span><span class="lang-ru">Актуальный исходный код, документация и опубликованные сборки при их наличии доступны в официальном репозитории. Статус и доступность описаны выше.</span></p>
+      <p class="screenshot-note"><span class="lang-en">Visit the project repository for source code, documentation and any available releases.</span><span class="lang-ru">Исходный код, документацию и доступные сборки можно найти в репозитории проекта.</span></p>
       
     </div></section>
   </main>
