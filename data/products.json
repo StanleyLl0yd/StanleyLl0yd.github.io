@@ -31,7 +31,7 @@
         "https://github.com/StanleyLl0yd/impulse/releases/download/v1.1.0/Impulse-1.1.0.apk"
       ],
       "icon": "/assets/icons/impulse.png",
-      "socialImage": null,
+      "socialImage": "/assets/screenshots/impulse/01_gameplay.png",
       "privacyPath": null,
       "status": "released",
       "screenshots": [
@@ -86,7 +86,7 @@
         "https://github.com/StanleyLl0yd/infinite-five/releases/download/v0.6.3/Infinite-Five-v0.6.3-macOS-universal.dmg"
       ],
       "icon": "/assets/icons/infinite-five.webp",
-      "socialImage": null,
+      "socialImage": "/assets/screenshots/infinite-five/01-ai-gameplay.png",
       "privacyPath": null,
       "status": "released",
       "screenshots": [
@@ -198,7 +198,7 @@
         "https://github.com/StanleyLl0yd/password-generator/releases/download/v1.6.2/password-generator-1.6.2-macos-universal.dmg"
       ],
       "icon": "/assets/icons/password-generator.webp",
-      "socialImage": null,
+      "socialImage": "/assets/screenshots/password-generator/generator.png",
       "privacyPath": "/apps/password-generator/privacy/",
       "status": "released",
       "screenshots": [
@@ -236,7 +236,7 @@
         "https://github.com/StanleyLl0yd/my-cycle/releases/download/v1.4.0/My-Cycle-v1.4.0.apk"
       ],
       "icon": "/assets/icons/my-cycle.svg",
-      "socialImage": null,
+      "socialImage": "/assets/screenshots/my-cycle/today.png",
       "privacyPath": "/apps/my-cycle/privacy/",
       "status": "released",
       "screenshots": [
@@ -282,7 +282,7 @@
         "https://github.com/StanleyLl0yd/biorhythms/releases/download/v1.7.0/biorhythms-v1.7.0.apk"
       ],
       "icon": "/assets/icons/biorhythms.png",
-      "socialImage": null,
+      "socialImage": "/assets/screenshots/biorhythms/01_today.png",
       "privacyPath": "/apps/biorhythms/privacy/",
       "status": "released",
       "screenshots": [
@@ -328,7 +328,7 @@
         "https://github.com/StanleyLl0yd/everon/releases/download/v2.8.2/Everon.exe"
       ],
       "icon": "/assets/icons/everon.webp",
-      "socialImage": null,
+      "socialImage": "/assets/screenshots/everon/01-settings.png",
       "privacyPath": null,
       "status": "released",
       "screenshots": [
@@ -438,7 +438,19 @@
       "platform": {
         "en": "Android · Kotlin · Compose · R1",
         "ru": "Android · Kotlin · Compose · R1"
-      }
+      },
+      "iconAlt": "RERUNA app icon",
+      "capabilities": [
+        {
+          "en": "Plan a run around previously recorded actions.",
+          "ru": "Планируйте прохождение с учётом ранее записанных действий."
+        },
+        {
+          "en": "Explore a minimalist strategy arcade with deterministic feedback.",
+          "ru": "Исследуйте минималистичную стратегическую аркаду с детерминированной обратной связью."
+        }
+      ],
+      "socialImage": "/assets/icons/reruna.png"
     },
     {
       "id": "meteoone",
@@ -468,7 +480,19 @@
       "platform": {
         "en": "Android · Kotlin · Compose · M4",
         "ru": "Android · Kotlin · Compose · M4"
-      }
+      },
+      "iconAlt": "MeteoOne app icon",
+      "capabilities": [
+        {
+          "en": "Combine several weather forecast models on Android.",
+          "ru": "Объединяйте прогнозы нескольких погодных моделей на Android."
+        },
+        {
+          "en": "Compare forecasts with observations using on-device verification.",
+          "ru": "Сопоставляйте прогнозы с наблюдениями с помощью проверки на устройстве."
+        }
+      ],
+      "socialImage": "/assets/icons/meteoone.png"
     },
     {
       "id": "kenato",
@@ -498,7 +522,19 @@
       "platform": {
         "en": "Android · Kotlin · Go · 0.0.4 · M5",
         "ru": "Android · Kotlin · Go · 0.0.4 · M5"
-      }
+      },
+      "iconAlt": "Kenato app icon",
+      "capabilities": [
+        {
+          "en": "Follow the encrypted messaging implementation already tested on two Android devices.",
+          "ru": "Изучайте реализацию обмена зашифрованными сообщениями, прошедшую проверку на двух Android-устройствах."
+        },
+        {
+          "en": "Direct encrypted audio calls remain a development goal, not a feature of the published build.",
+          "ru": "Прямые зашифрованные аудиозвонки пока являются целью разработки, а не функцией опубликованной сборки."
+        }
+      ],
+      "socialImage": "/assets/icons/kenato.png"
     },
     {
       "id": "autobook",
@@ -528,7 +564,19 @@
       "platform": {
         "en": "Android · Flutter · 0.1.1 · signed GitHub APK",
         "ru": "Android · Flutter · 0.1.1 · подписанный APK на GitHub"
-      }
+      },
+      "iconAlt": "AutoBook project mark",
+      "capabilities": [
+        {
+          "en": "Keep mileage, maintenance events and expenses in one vehicle history.",
+          "ru": "Храните пробег, обслуживание и расходы в единой истории автомобиля."
+        },
+        {
+          "en": "The test build stores records locally; export and backup are not yet available.",
+          "ru": "Тестовая сборка хранит записи локально; экспорт и резервное копирование пока недоступны."
+        }
+      ],
+      "socialImage": "/assets/icons/autobook.png"
     },
     {
       "id": "disk-usage",
@@ -558,7 +606,19 @@
       "platform": {
         "en": "macOS · SwiftUI · R7 · 0.2.1 on GitHub",
         "ru": "macOS · SwiftUI · R7 · 0.2.1 на GitHub"
-      }
+      },
+      "iconAlt": "DiskUsage project mark",
+      "capabilities": [
+        {
+          "en": "Inspect disk usage in tree and sunburst views.",
+          "ru": "Анализируйте дисковое пространство в виде дерева и радиальной диаграммы."
+        },
+        {
+          "en": "Try the published macOS test release with its signing and notarization limitations in mind.",
+          "ru": "Учитывайте отсутствие подписи и нотаризации при использовании опубликованной тестовой версии macOS."
+        }
+      ],
+      "socialImage": "/assets/icons/disk-usage.png"
     },
     {
       "id": "tremana",
@@ -588,7 +648,19 @@
       "platform": {
         "en": "macOS 27+ · Apple Silicon · SwiftUI/AppKit · 0.5.5 · signed GitHub release",
         "ru": "macOS 27+ · Apple Silicon · SwiftUI/AppKit · 0.5.5 · подписанный релиз GitHub"
-      }
+      },
+      "iconAlt": "TreMana official app icon",
+      "capabilities": [
+        {
+          "en": "Manage torrents and files on a remote Transmission server through a native macOS interface.",
+          "ru": "Управляйте торрентами и файлами на удалённом сервере Transmission через нативный интерфейс macOS."
+        },
+        {
+          "en": "Use separate saved column widths for torrent and file views.",
+          "ru": "Используйте раздельное сохранение ширины столбцов в списках торрентов и файлов."
+        }
+      ],
+      "socialImage": "/assets/icons/tremana.webp"
     },
     {
       "id": "copiva",
@@ -618,7 +690,19 @@
       "platform": {
         "en": "macOS 26+ · SwiftUI/AppKit · 0.0.1 scaffold release · M1",
         "ru": "macOS 26+ · SwiftUI/AppKit · 0.0.1, релиз каркаса · M1"
-      }
+      },
+      "iconAlt": null,
+      "capabilities": [
+        {
+          "en": "Current M1 source includes opt-in text capture, SQLite search and a configurable shortcut.",
+          "ru": "Текущий исходный код M1 содержит включаемый захват текста, поиск SQLite и настраиваемую горячую клавишу."
+        },
+        {
+          "en": "The published scaffold does not yet include clipboard history or paste functionality.",
+          "ru": "Опубликованный каркас пока не содержит истории буфера обмена и функций вставки."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "what-fits",
@@ -648,7 +732,19 @@
       "platform": {
         "en": "Android · Offline OCR · v0.0.10",
         "ru": "Android · офлайн-OCR · v0.0.10"
-      }
+      },
+      "iconAlt": "What Fits? project mark",
+      "capabilities": [
+        {
+          "en": "Identify a printer or multifunction device using the Android prototype.",
+          "ru": "Определяйте модель принтера или МФУ с помощью прототипа для Android."
+        },
+        {
+          "en": "Look for compatible consumables with a source supporting the match.",
+          "ru": "Ищите совместимые расходники с источником, подтверждающим соответствие."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "bestshot",
@@ -678,7 +774,19 @@
       "platform": {
         "en": "macOS · Android",
         "ru": "macOS · Android"
-      }
+      },
+      "iconAlt": null,
+      "capabilities": [
+        {
+          "en": "Compare frames from a short photo series using an offline native approach.",
+          "ru": "Сравнивайте кадры короткой серии фотографий локально в нативном приложении."
+        },
+        {
+          "en": "AI-assisted frame ranking remains experimental and requires real-device validation.",
+          "ru": "Оценка кадров с помощью ИИ пока экспериментальна и требует проверки на реальных устройствах."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "fairprice",
@@ -708,7 +816,19 @@
       "platform": {
         "en": "Android · Kotlin · OCR",
         "ru": "Android · Kotlin · OCR"
-      }
+      },
+      "iconAlt": null,
+      "capabilities": [
+        {
+          "en": "Compare unit prices rather than only package prices.",
+          "ru": "Сравнивайте стоимость за единицу товара, а не только цену упаковки."
+        },
+        {
+          "en": "Use photographed Russian shelf labels with offline Cyrillic OCR in the test build.",
+          "ru": "Используйте фотографии российских ценников с офлайн-распознаванием кириллицы в тестовой сборке."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "parknote",
@@ -738,7 +858,19 @@
       "platform": {
         "en": "Android · Kotlin · Compose",
         "ru": "Android · Kotlin · Compose"
-      }
+      },
+      "iconAlt": null,
+      "capabilities": [
+        {
+          "en": "Record where a car is parked, including garage markers and optional photographs.",
+          "ru": "Запоминайте место парковки, включая отметки паркинга и необязательные фотографии."
+        },
+        {
+          "en": "Use optional GPS while keeping parking notes local.",
+          "ru": "Используйте необязательную геопозицию, сохраняя заметки локально."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "it-adds-up",
@@ -768,7 +900,19 @@
       "platform": {
         "en": "Android 8+ · Kotlin/Compose · 0.3.0-alpha.1 · test APK on GitHub",
         "ru": "Android 8+ · Kotlin/Compose · 0.3.0-alpha.1 · тестовый APK на GitHub"
-      }
+      },
+      "iconAlt": "Сошлось? app icon",
+      "capabilities": [
+        {
+          "en": "Track shifts, schedules and expected earnings; compare with payslips.",
+          "ru": "Ведите учёт смен, графика и ожидаемого заработка, сверяйте расчётные листки."
+        },
+        {
+          "en": "Use CSV export and encrypted backup in the alpha implementation.",
+          "ru": "Используйте экспорт CSV и зашифрованные резервные копии в альфа-реализации."
+        }
+      ],
+      "socialImage": "/assets/icons/it-adds-up.png"
     },
     {
       "id": "lockpeek",
@@ -798,7 +942,19 @@
       "platform": {
         "en": "Windows 10/11 x64 · C++23/Win32 · 0.3.5 · M5",
         "ru": "Windows 10/11 x64 · C++23/Win32 · 0.3.5 · M5"
-      }
+      },
+      "iconAlt": "LockPeek app icon",
+      "capabilities": [
+        {
+          "en": "Inspect processes with open handles to a selected file using File ID matching.",
+          "ru": "Исследуйте процессы с открытыми дескрипторами выбранного файла с сопоставлением по File ID."
+        },
+        {
+          "en": "Use non-mutating diagnostics and read-only guidance rather than forced process termination.",
+          "ru": "Используйте диагностику без изменения файла и справочные рекомендации вместо принудительного завершения процессов."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "trivzor",
@@ -828,7 +984,19 @@
       "platform": {
         "en": "Windows 10/11 x64 · Rust · M0",
         "ru": "Windows 10/11 x64 · Rust · M0"
-      }
+      },
+      "iconAlt": "Trivzor app icon",
+      "capabilities": [
+        {
+          "en": "Review selected Windows Security observations in the early native diagnostic UI.",
+          "ru": "Просматривайте отдельные события безопасности Windows в раннем нативном диагностическом интерфейсе."
+        },
+        {
+          "en": "Inspect audit-policy status; remote-origin attribution and screen-recording detection are not yet established.",
+          "ru": "Проверяйте состояние политики аудита; определение удалённого источника и обнаружение записи экрана пока не подтверждены."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "rarog",
@@ -858,7 +1026,19 @@
       "platform": {
         "en": "Rust · Windows-first",
         "ru": "Rust · Windows-first"
-      }
+      },
+      "iconAlt": "Rarog official icon",
+      "capabilities": [
+        {
+          "en": "Follow implementation of an independent Rust-first browser engine.",
+          "ru": "Следите за разработкой независимого браузерного движка на Rust."
+        },
+        {
+          "en": "Explore web-compatibility research before general-purpose browsing is supported.",
+          "ru": "Изучайте результаты проверки веб-совместимости до готовности к повседневному браузингу."
+        }
+      ],
+      "socialImage": "/assets/icons/rarog.png"
     },
     {
       "id": "zorya",
@@ -888,7 +1068,19 @@
       "platform": {
         "en": "Rust · Windows 10/11",
         "ru": "Rust · Windows 10/11"
-      }
+      },
+      "iconAlt": "Zorya official icon",
+      "capabilities": [
+        {
+          "en": "The published technical preview demonstrates the native browser shell and engine presentation.",
+          "ru": "Опубликованная техническая версия демонстрирует нативное окно браузера и отображение движка."
+        },
+        {
+          "en": "Newer source includes HTTP(S) navigation, history, bookmarks and profile management; these are not in the published preview.",
+          "ru": "В новых исходных сборках есть HTTP(S)-навигация, история, закладки и профили; в опубликованной тестовой версии этих функций нет."
+        }
+      ],
+      "socialImage": "/assets/icons/zorya.png"
     },
     {
       "id": "tredecadia",
@@ -918,7 +1110,19 @@
       "platform": {
         "en": "Open calendar standard",
         "ru": "Open calendar standard"
-      }
+      },
+      "iconAlt": null,
+      "capabilities": [
+        {
+          "en": "Study a calendar specification with 13 equal 28-day months.",
+          "ru": "Изучайте спецификацию календаря из 13 равных месяцев по 28 дней."
+        },
+        {
+          "en": "Explore stable month-name display profiles without changing the calendar rules.",
+          "ru": "Изучайте стабильные варианты отображения названий месяцев без изменения правил календаря."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "morph-kem",
@@ -948,7 +1152,19 @@
       "platform": {
         "en": "Post-quantum cryptography · Python",
         "ru": "Post-quantum cryptography · Python"
-      }
+      },
+      "iconAlt": null,
+      "capabilities": [
+        {
+          "en": "Study independent mathematical hypotheses and attack-first evaluation.",
+          "ru": "Изучайте независимые математические гипотезы и оценку с приоритетом анализа атак."
+        },
+        {
+          "en": "Research only: no accepted secure key encapsulation mechanism exists, and the work must not protect real data.",
+          "ru": "Только исследование: подтверждённого безопасного механизма инкапсуляции ключей нет, использовать работу для защиты реальных данных нельзя."
+        }
+      ],
+      "socialImage": null
     },
     {
       "id": "ps-toolbox",
@@ -978,7 +1194,19 @@
       "platform": {
         "en": "PowerShell",
         "ru": "PowerShell"
-      }
+      },
+      "iconAlt": null,
+      "capabilities": [
+        {
+          "en": "Browse the public PowerShell scripts for routine administration and automation.",
+          "ru": "Изучайте открытые PowerShell-скрипты для повседневного администрирования и автоматизации."
+        },
+        {
+          "en": "Review each script and its assumptions before using it in a real environment.",
+          "ru": "Перед применением в реальной среде изучайте каждый скрипт и его условия работы."
+        }
+      ],
+      "socialImage": null
     }
   ],
   "localizedSince": "2026-12-08"
