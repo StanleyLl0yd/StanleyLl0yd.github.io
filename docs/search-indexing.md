@@ -33,3 +33,7 @@ The website deliberately does not embed analytics, webmaster SDKs or tracking sc
 ## What not to add
 
 Do not add Google Analytics, Yandex Metrica, tracking pixels, cookie banners, remote JavaScript or tag-manager code merely for indexing. Search Console and Yandex Webmaster do not require on-site analytics to submit a sitemap.
+
+## IndexNow (Bing, Yandex and other participating engines)
+
+The public host-verification key is served at `/4b307a29689649b091f2d943e04491ba.txt`. Keep it at the root; it is a public ownership proof, not a credential. Submit only new, changed or removed public URLs through the connected OpenSEO project after a verified deployment. Google does not use IndexNow; maintain the Google Search Console sitemap separately. An accepted submission is not evidence that a URL has been indexed.
