@@ -8,12 +8,12 @@
   <meta name="theme-color" content="#080b12">
   <meta name="suno-saver-api" content="https://stanleyll0yd-suno-saver-api-2026092.vercel.app">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-elem 'self'; style-src-attr 'none'; img-src 'self' https://suno.ai https://*.suno.ai https://suno.com https://*.suno.com; font-src 'self'; connect-src 'self' https://stanleyll0yd-suno-saver-api-2026092.vercel.app; child-src 'none'; frame-src 'none'; media-src 'none'; manifest-src 'none'; worker-src 'none'; upgrade-insecure-requests; trusted-types 'none'; require-trusted-types-for 'script'">
-  <title>Suno Downloader — скачать песню из Suno в MP3 или WAV</title>
-  <meta name="description" content="Скачивайте публичные треки Suno по ссылке в исходном формате, MP3 или WAV. Вход в Suno не нужен; конвертация MP3/WAV выполняется локально в браузере.">
+  <title>Suno Downloader — скачать музыку из Suno в MP3 или WAV</title>
+  <meta name="description" content="Скачивайте общедоступные треки Suno по ссылке: в исходном формате, MP3 или WAV. Вход в Suno не нужен. Преобразование формата происходит в браузере.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Suno Downloader — скачать песню из Suno в MP3 или WAV">
-  <meta property="og:description" content="Скачивайте публичные треки Suno по ссылке в исходном формате, MP3 или WAV. Вход в Suno не нужен; конвертация MP3/WAV выполняется локально в браузере.">
+  <meta property="og:title" content="Suno Downloader — скачать музыку из Suno в MP3 или WAV">
+  <meta property="og:description" content="Скачивайте общедоступные треки Suno по ссылке: в исходном формате, MP3 или WAV. Вход в Suno не нужен. Преобразование формата происходит в браузере.">
   <meta property="og:url" content="https://stanleyll0yd.github.io/ru/tools/suno/">
   <link rel="canonical" href="https://stanleyll0yd.github.io/ru/tools/suno/">
   <link rel="alternate" hreflang="en" href="https://stanleyll0yd.github.io/en/tools/suno/">
@@ -21,39 +21,39 @@
   <link rel="alternate" hreflang="x-default" href="https://stanleyll0yd.github.io/en/tools/suno/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/tools/suno/styles.css?v=20260923-1">
-  <script src="/tools/suno/i18n.js?v=20260923-2" defer></script>
+  <script src="/tools/suno/i18n.js?v=20261209-1" defer></script>
   <script src="/tools/suno/vendor/lame.min.js" defer></script>
   <script src="/tools/suno/app.js?v=20260923-3" defer></script>
   <meta property="og:locale" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
 </head>
 <body>
-  <a class="skip-link" href="#main" data-i18n="skip">К содержимому</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
 
   <main class="shell" id="main">
     <header class="hero">
       <div class="tool-nav">
-        <a class="back" href="/ru/" data-i18n="back">← Все продукты</a>
+        <a class="back" href="/ru/" data-i18n="back">← Все проекты</a>
         <a class="language-toggle" href="/en/tools/suno/" lang="en" hreflang="en" aria-label="Переключить на английский">EN</a>
       </div>
       <p class="eyebrow" data-i18n="toolEyebrow">SUNO SAVER</p>
       <h1 data-i18n="heroTitle">Suno Downloader</h1>
-      <p class="lead" data-i18n="lead">Вставьте публичную ссылку Suno, чтобы скачать или сохранить трек в исходном формате, MP3 или WAV. Вход в Suno не нужен, а конвертация MP3/WAV выполняется локально в браузере.</p>
+      <p class="lead" data-i18n="lead">Вставьте общедоступную ссылку Suno и сохраните трек в исходном формате, MP3 или WAV. Входить в учётную запись Suno не нужно. Преобразование в MP3 или WAV происходит прямо в браузере.</p>
     </header>
 
     <section class="panel" aria-labelledby="download-heading">
-      <h2 id="download-heading" data-i18n="linkHeading">Вставьте ссылку Suno</h2>
+      <h2 id="download-heading" data-i18n="linkHeading">Ссылка на трек Suno</h2>
       <form id="lookup-form" novalidate>
-        <label class="sr-only" for="suno-url" data-i18n="urlLabel">Suno URL</label>
+        <label class="sr-only" for="suno-url" data-i18n="urlLabel">Ссылка Suno</label>
         <div class="input-row">
           <input id="suno-url" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://suno.com/s/... или https://suno.com/song/..." data-i18n-placeholder="urlPlaceholder" required>
           <button class="primary" type="submit" id="lookup-button" data-i18n="open">Открыть</button>
         </div>
       </form>
       <p class="hint">
-        <span data-i18n="hintIntro">Поддерживаются публичные ссылки:</span>
+        <span data-i18n="hintIntro">Поддерживаемые общедоступные ссылки:</span>
         <code>suno.com/s/…</code>, <code>/song/…</code> и <code>/hook/…</code>.
-        <span data-i18n="hintPrivacy">Приватные треки не запрашиваются.</span>
+        <span data-i18n="hintPrivacy">Закрытые треки не запрашиваются.</span>
       </p>
       <div id="status" class="status" role="status" aria-live="polite" hidden></div>
     </section>
@@ -62,7 +62,7 @@
       <div class="track-main">
         <img id="cover" class="cover" alt="" width="180" height="180" hidden>
         <div class="track-copy">
-          <p class="eyebrow" data-i18n="publicTrack">ПУБЛИЧНЫЙ ТРЕК</p>
+          <p class="eyebrow" data-i18n="publicTrack">ОБЩЕДОСТУПНЫЙ ТРЕК</p>
           <h2 id="track-title" data-i18n="defaultTrack">Трек</h2>
           <p id="track-meta" class="muted"></p>
           <p id="track-tags" class="tags"></p>
@@ -72,15 +72,15 @@
       <div class="format-grid" role="radiogroup" aria-label="Формат аудио" data-i18n-aria-label="formatAria">
         <label class="format-option">
           <input type="radio" name="format" value="original" checked>
-          <span><strong>Оригинал</strong><small data-i18n="originalDescription">Без перекодирования, самый быстрый вариант</small></span>
+          <span><strong>Оригинал</strong><small data-i18n="originalDescription">Без перекодирования, быстрее всего</small></span>
         </label>
         <label class="format-option">
           <input type="radio" name="format" value="mp3">
-          <span><strong>MP3</strong><small data-i18n="mp3Description">192 kbps, создаётся локально в браузере</small></span>
+          <span><strong>MP3</strong><small data-i18n="mp3Description">192 кбит/с, преобразование в браузере</small></span>
         </label>
         <label class="format-option">
           <input type="radio" name="format" value="wav">
-          <span><strong>WAV</strong><small data-i18n="wavDescription">16-bit PCM, создаётся локально</small></span>
+          <span><strong>WAV</strong><small data-i18n="wavDescription">16-битный PCM, преобразование в браузере</small></span>
         </label>
       </div>
 
@@ -94,30 +94,30 @@
 
     <section class="guide" aria-labelledby="guide-heading">
       <div class="section-heading">
-        <p class="eyebrow" data-i18n="guideEyebrow">КРАТКАЯ ИНСТРУКЦИЯ</p>
-        <h2 id="guide-heading" data-i18n="guideTitle">Как скачать песню из Suno</h2>
-        <p data-i18n="guideIntro">Используйте публичную ссылку Suno. Suno Saver сначала проверит трек, а затем предложит сохранить доступное аудио в подходящем формате.</p>
+        <p class="eyebrow" data-i18n="guideEyebrow">КАК ПОЛЬЗОВАТЬСЯ</p>
+        <h2 id="guide-heading" data-i18n="guideTitle">Как скачать музыку из Suno</h2>
+        <p data-i18n="guideIntro">Скопируйте общедоступную ссылку Suno. Suno Saver проверит трек, после чего можно выбрать формат и сохранить доступную запись.</p>
       </div>
       <ol class="steps">
         <li>
           <span class="step-number" aria-hidden="true">1</span>
           <div>
-            <h3 data-i18n="stepPasteTitle">Вставьте публичную ссылку</h3>
-            <p data-i18n="stepPasteText">Скопируйте публичную ссылку Suno вида share, song или hook и вставьте её выше.</p>
+            <h3 data-i18n="stepPasteTitle">Вставьте ссылку на трек</h3>
+            <p data-i18n="stepPasteText">Скопируйте общедоступную ссылку Suno для публикации, песни или фрагмента (/s/, /song/ или /hook/) и вставьте её в поле выше.</p>
           </div>
         </li>
         <li>
           <span class="step-number" aria-hidden="true">2</span>
           <div>
-            <h3 data-i18n="stepChooseTitle">Проверьте трек и формат</h3>
-            <p data-i18n="stepChooseText">Убедитесь, что найден нужный трек, и выберите Original, MP3 или WAV.</p>
+            <h3 data-i18n="stepChooseTitle">Проверьте трек и выберите формат</h3>
+            <p data-i18n="stepChooseText">Убедитесь, что найден нужный трек. Выберите «Оригинал», MP3 или WAV.</p>
           </div>
         </li>
         <li>
           <span class="step-number" aria-hidden="true">3</span>
           <div>
-            <h3 data-i18n="stepSaveTitle">Скачайте аудио</h3>
-            <p data-i18n="stepSaveText">Сохраните доступное аудио Suno на устройство. Конвертация MP3 и WAV выполняется в вашем браузере.</p>
+            <h3 data-i18n="stepSaveTitle">Сохраните файл</h3>
+            <p data-i18n="stepSaveText">Скачайте доступную аудиозапись на устройство. При необходимости преобразование в MP3 или WAV выполняется в вашем браузере.</p>
           </div>
         </li>
       </ol>
@@ -125,36 +125,36 @@
 
     <section class="notes">
       <article>
-        <h2 data-i18n="noteWhatTitle">Приватность по умолчанию</h2>
-        <p data-i18n="noteWhatText">На serverless backend отправляется только публичная ссылка Suno. Пароли, cookies и токены аккаунта не запрашиваются, а аудиофайл на backend не сохраняется.</p>
+        <h2 data-i18n="noteWhatTitle">Конфиденциальность</h2>
+        <p data-i18n="noteWhatText">На серверную часть отправляется только общедоступная ссылка Suno. Пароли, файлы cookie и токены учётной записи не запрашиваются. Аудиофайлы на сервере не сохраняются.</p>
       </article>
       <article>
-        <h2 data-i18n="noteLimitsTitle">Публичные ссылки и реальные форматы</h2>
-        <p data-i18n="noteLimitsText">Suno Saver поддерживает публичные ссылки share, song и hook. Доступный исходный поток можно сохранить как есть либо локально преобразовать воспроизводимое аудио в MP3 или WAV.</p>
+        <h2 data-i18n="noteLimitsTitle">Поддерживаемые ссылки и форматы</h2>
+        <p data-i18n="noteLimitsText">Suno Saver принимает общедоступные ссылки для публикации, песни и фрагмента. Доступную запись можно сохранить в исходном формате или преобразовать воспроизводимое аудио в MP3 или WAV прямо в браузере.</p>
       </article>
       <article>
-        <h2 data-i18n="noteRightsTitle">Права и доступность</h2>
-        <p data-i18n="noteRightsText">Скачивайте собственные композиции или материалы, на использование которых у вас есть разрешение. Приватные, удалённые или недоступные треки получить нельзя; инструмент не меняет лицензию и коммерческие права.</p>
+        <h2 data-i18n="noteRightsTitle">Права и доступность записей</h2>
+        <p data-i18n="noteRightsText">Скачивайте собственные композиции или записи, на использование которых у вас есть разрешение. Закрытые, удалённые и недоступные треки получить нельзя. Инструмент не изменяет условия лицензии и права на коммерческое использование.</p>
       </article>
     </section>
 
     <section class="faq-section" aria-labelledby="faq-heading">
       <div class="section-heading">
         <p class="eyebrow">FAQ</p>
-        <h2 id="faq-heading" data-i18n="faqTitle">Вопросы о скачивании из Suno</h2>
+        <h2 id="faq-heading" data-i18n="faqTitle">Частые вопросы</h2>
       </div>
       <div class="faq-list">
         <details>
-          <summary data-i18n="faqMp3Question">Можно ли скачать песню Suno в MP3?</summary>
-          <p data-i18n="faqMp3Answer">Да. Для поддерживаемого публичного трека выберите MP3, и Suno Saver сохранит MP3-версию. Если требуется конвертация, она выполняется локально в браузере.</p>
+          <summary data-i18n="faqMp3Question">Можно ли скачать музыку из Suno в MP3?</summary>
+          <p data-i18n="faqMp3Answer">Да. Выберите MP3 для поддерживаемого общедоступного трека. Если нужно преобразовать запись, это произойдёт прямо в браузере.</p>
         </details>
         <details>
-          <summary data-i18n="faqLoginQuestion">Нужен ли аккаунт или вход в Suno?</summary>
-          <p data-i18n="faqLoginAnswer">Нет. Suno Saver работает с публичными ссылками и не запрашивает пароль Suno, cookies, session token или API token.</p>
+          <summary data-i18n="faqLoginQuestion">Нужно ли входить в Suno?</summary>
+          <p data-i18n="faqLoginAnswer">Нет. Suno Saver работает с общедоступными ссылками и не запрашивает пароль Suno, файлы cookie, токены сессии или API.</p>
         </details>
         <details>
-          <summary data-i18n="faqLinksQuestion">Какие ссылки Suno можно скачать?</summary>
-          <p data-i18n="faqLinksAnswer">Поддерживаются публичные ссылки suno.com вида share, /song/ и /hook/. Приватные, удалённые или иным образом недоступные треки могут не скачиваться.</p>
+          <summary data-i18n="faqLinksQuestion">Какие ссылки Suno поддерживаются?</summary>
+          <p data-i18n="faqLinksAnswer">Поддерживаются общедоступные ссылки suno.com вида /s/, /song/ и /hook/. Закрытые, удалённые или недоступные треки могут не скачиваться.</p>
         </details>
       </div>
     </section>
