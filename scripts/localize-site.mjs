@@ -38,7 +38,7 @@ const ruMetadata = {
   ],
   "/apps/everon/": [
     "Everon — Предотвращение сна Windows и macOS",
-    "Нативная утилита для Windows x64 и macOS Universal 2: таймеры, предотвращение автоматического сна, политики батареи и опциональные нажатия клавиш."
+    "Everon не даст компьютеру уснуть раньше времени. Нативная утилита для Windows x64, ARM64 и macOS: быстрые таймеры, горячие клавиши и учёт батареи."
   ],
   "/apps/refresh-all-tabs/": [
     "Refresh All Tabs — Обновление вкладок Chromium",

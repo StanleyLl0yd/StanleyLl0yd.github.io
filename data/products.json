@@ -316,36 +316,24 @@
         "ru": "Everon"
       },
       "type": "app",
-      "currentVersion": "3.1.0",
-      "platform": "Windows x64, macOS Universal 2",
+      "currentVersion": "3.2.0",
+      "platform": "Windows x64, Windows ARM64, macOS Universal 2",
       "minimumOs": null,
       "productPath": "/apps/everon/",
       "packageId": null,
       "rustoreUrl": null,
       "repoUrl": "https://github.com/StanleyLl0yd/everon",
-      "releaseUrl": "https://github.com/StanleyLl0yd/everon/releases/tag/v3.1.0",
+      "releaseUrl": "https://github.com/StanleyLl0yd/everon/releases/tag/v3.2.0",
       "downloads": [
-        "https://github.com/StanleyLl0yd/everon/releases/download/v3.1.0/Everon.exe",
-        "https://github.com/StanleyLl0yd/everon/releases/download/v3.1.0/Everon-macOS-universal.zip"
+        "https://github.com/StanleyLl0yd/everon/releases/download/v3.2.0/Everon.exe",
+        "https://github.com/StanleyLl0yd/everon/releases/download/v3.2.0/Everon-arm64.exe",
+        "https://github.com/StanleyLl0yd/everon/releases/download/v3.2.0/Everon-macOS-universal.zip"
       ],
       "icon": "/assets/icons/everon.png",
       "socialImage": "/assets/icons/everon.png",
       "privacyPath": null,
       "status": "released",
-      "screenshots": [
-        {
-          "src": "/assets/screenshots/everon/01-settings.png",
-          "label": "Settings"
-        },
-        {
-          "src": "/assets/screenshots/everon/02-tray-menu.png",
-          "label": "Tray menu"
-        },
-        {
-          "src": "/assets/screenshots/everon/03-about.png",
-          "label": "About"
-        }
-      ],
+      "screenshots": [],
       "lastmod": "2026-12-09"
     },
     {
