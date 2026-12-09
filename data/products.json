@@ -440,7 +440,7 @@
       },
       "description": {
         "en": "A minimalist strategy game in which earlier moves become part of the current run. R1 adds accessible controls, deterministic feedback, initial balancing and playtest measurements.",
-        "ru": "Минималистичная аркада, где прошлые ходы помогают или мешают в настоящем. На этапе R1 доступны удобное управление и воспроизводимая обратная связь; проведена первоначальная настройка баланса и собраны измеримые результаты игровых проверок."
+        "ru": "Минималистичная аркада, где прошлые ходы помогают или мешают в настоящем. На этапе R1 предусмотрено доступное управление и воспроизводимая обратная связь; проведена первоначальная настройка баланса и собраны измеримые результаты игровых проверок."
       },
       "platform": {
         "en": "Android · Kotlin · Compose · R1",
@@ -531,8 +531,8 @@
         "ru": "M5 · голосовая связь"
       },
       "description": {
-        "en": "Signed build 0.0.4 is the latest published version and passed messaging tests on two Android devices. M5 focuses on an agreed, end-to-end encrypted direct audio call without a TURN relay. Some networks may prevent a connection; call integration and device testing are not complete.",
-        "ru": "Последняя опубликованная подписанная сборка 0.0.4 прошла проверку обмена сообщениями на двух Android-устройствах. На этапе M5 разрабатывается голосовой звонок по согласию участников со сквозным шифрованием и прямым P2P-соединением, без TURN-сервера. В некоторых сетях связь может не установиться. Интеграция звонков и проверки на устройствах ещё не закончены."
+        "en": "Signed build 0.0.4 is the latest published version and passed messaging tests on two Android devices. M5 focuses on one direct, mutually consented audio call with end-to-end encryption without a TURN relay. Some networks may prevent a connection; call integration and device testing are not complete.",
+        "ru": "Последняя опубликованная подписанная сборка 0.0.4 прошла проверку обмена сообщениями на двух Android-устройствах. На этапе M5 разрабатывается голосовой звонок с согласия обоих участников со сквозным шифрованием и прямым P2P-соединением, без TURN-сервера. В некоторых сетях связь может не установиться. Интеграция звонков и проверки на устройствах ещё не закончены."
       },
       "platform": {
         "en": "Android · Kotlin · Go · 0.0.4 · M5",
@@ -624,7 +624,7 @@
       },
       "description": {
         "en": "A native Mac disk analyzer with tree and sunburst views that keeps data local. R1–R7 are complete. Unsigned test release 0.2.1 is available on GitHub as universal ZIP and DMG packages for macOS 14+, with further interface refinements. Physical Mac testing and notarization are still pending.",
-        "ru": "Нативный анализатор диска для macOS с деревом папок и круговой диаграммой. Данные не отправляются в облако. Этапы R1–R7 завершены; на GitHub доступна тестовая версия 0.2.1 с доработками интерфейса в универсальных архивах ZIP и DMG для macOS 14 и новее. Сборка не подписана и не прошла нотарификацию Apple, проверка на реальном Mac ещё предстоит."
+        "ru": "Нативный анализатор диска для macOS с деревом папок и круговой диаграммой. Данные не отправляются в облако. Этапы R1–R7 завершены; на GitHub доступна универсальная тестовая сборка 0.2.1 для macOS 14 и новее в форматах ZIP и DMG, с доработками интерфейса. Сборка не подписана и не прошла нотарификацию Apple, проверка на реальном Mac ещё предстоит."
       },
       "platform": {
         "en": "macOS · SwiftUI · R7 · 0.2.1 on GitHub",
@@ -711,8 +711,8 @@
         "ru": "M1 · проверка на Mac"
       },
       "description": {
-        "en": "Copiva is a native Mac clipboard manager. The published ad-hoc-signed 0.0.1 build is only a menu-bar starter, with no history or paste features. M1 source adds opt-in text capture, SQLite search, a customizable shortcut and guarded selection and paste. Real-Mac testing is pending; pinning and rich text are planned.",
-        "ru": "Copiva создаётся, чтобы возвращать скопированный текст, который уже успел исчезнуть из буфера обмена. Опубликованная сборка 0.0.1 с подписью ad-hoc пока содержит только основу приложения в строке меню, без истории и вставки. В исходном коде M1 уже есть добровольно включаемая история, поиск в SQLite, настраиваемая горячая клавиша и панель выбора с проверками при вставке. Испытания на Mac ещё впереди; закрепление записей и форматированный текст запланированы."
+        "en": "Copiva is a native Mac clipboard manager. The published ad-hoc-signed 0.0.1 build is only an initial menu-bar app, with no history or paste features. M1 source adds opt-in text capture, SQLite search, a customizable shortcut and guarded selection and paste. Real-Mac testing is pending; pinning and rich text are planned.",
+        "ru": "Copiva создаётся, чтобы возвращать скопированный текст, который уже успел исчезнуть из буфера обмена. Опубликованная сборка 0.0.1 с подписью ad-hoc пока содержит только основу приложения в строке меню, без истории и вставки. В исходном коде M1 уже есть история, которую можно включить по желанию, поиск в SQLite, настраиваемая горячая клавиша и панель выбора с проверками при вставке. Испытания на Mac ещё впереди; закрепление записей и форматированный текст запланированы."
       },
       "platform": {
         "en": "macOS 26+ · SwiftUI/AppKit · 0.0.1 starter build · M1",
@@ -983,7 +983,7 @@
         "ru": "0.3.5 · проверка на ПК"
       },
       "description": {
-        "en": "A portable Windows file-handle inspector with tray operation, File ID matching, a DELETE-access test that leaves the file unchanged, and read-only process guidance. Unsigned release 0.3.5 adds localized advice for safe manual action. Open handles do not prove a deletion lock, and incomplete scans can miss matches. Final M5 and independent client testing are outstanding. No forced process termination or foreign-handle closure.",
+        "en": "A portable Windows file-handle inspector with tray operation, File ID matching, a DELETE-access test that leaves the file unchanged, and read-only process guidance. Unsigned release 0.3.5 adds localized advice for safe manual action. Open handles do not prove a deletion lock, and incomplete scans can miss matches. Final M5 and independent client testing are outstanding. The app does not forcibly terminate processes or close handles owned by other processes.",
         "ru": "Портативная утилита Windows для поиска процессов с открытыми дескрипторами файла. Работает из области уведомлений, сопоставляет файлы по File ID, проверяет доступ DELETE без изменения файла и показывает справочную информацию о процессах. Неподписанная версия 0.3.5 добавляет рекомендации на двух языках для безопасных ручных действий. Открытый дескриптор ещё не означает блокировку удаления, а неполное сканирование может пропустить процессы. Итоговые проверки M5 и независимые испытания на клиентской Windows не завершены. Принудительного завершения процессов и закрытия чужих дескрипторов нет."
       },
       "platform": {
@@ -1091,7 +1091,7 @@
       ],
       "socialImage": "/assets/icons/rarog.png",
       "overview": {
-        "en": "Rarog owns the engine; Zorya is the browser built around it. The implemented foundations include HTML and CSS processing, retained rendering, a script-runtime boundary, compositor work and Windows host integration. Compatibility, low resource use, isolation and embeddability are engineering goals, not a promise of general website support or production readiness. Architecture boundaries and compatibility evidence are documented in the repository.",
+        "en": "Rarog is the web engine project; Zorya is the browser that uses it. The implemented foundations include HTML and CSS processing, retained rendering, a script-runtime boundary, compositor work and Windows host integration. Compatibility, low resource use, isolation and embeddability are engineering goals, not a promise of general website support or production readiness. Architecture boundaries and compatibility evidence are documented in the repository.",
         "ru": "Rarog отвечает за работу веб-движка, а Zorya — за пользовательский браузер. Уже заложены основы обработки HTML и CSS, сохранения и обновления результатов отрисовки, взаимодействия со средой исполнения сценариев, композитора и интеграции с Windows. Проект стремится к совместимости, небольшому потреблению ресурсов, изоляции и удобству встраивания. Эти цели не означают, что движок уже поддерживает произвольные сайты или готов к промышленному применению. Архитектурные границы и результаты проверок описаны в репозитории."
       }
     },
