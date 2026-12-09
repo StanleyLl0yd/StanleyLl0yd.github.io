@@ -334,7 +334,12 @@
       "privacyPath": null,
       "status": "released",
       "screenshots": [],
-      "lastmod": "2026-12-09"
+      "lastmod": "2026-12-09",
+      "plannedScreenshots": [
+        "Real Everon 3.2.0 Windows settings showing timers, power controls, language and shortcuts",
+        "Real Everon 3.2.0 Windows tray menu with current timer status and quick actions",
+        "Real Everon 3.2.0 macOS menu bar or settings with the native interface"
+      ]
     },
     {
       "id": "refresh-all-tabs",
