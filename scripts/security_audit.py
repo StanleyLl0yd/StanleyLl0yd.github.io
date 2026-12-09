@@ -30,7 +30,7 @@ REQUIRED_CSP = {
     "require-trusted-types-for 'script'",
 }
 
-SUNO_SAVER_PATH = "tools/suno/index.html"
+SUNO_SAVER_PATHS = {"tools/suno/index.html", "en/tools/suno/index.html", "ru/tools/suno/index.html"}
 SUNO_SAVER_CSP = (
     REQUIRED_CSP
     - {"img-src 'self'", "connect-src 'none'"}
@@ -141,7 +141,7 @@ class SiteParser(HTMLParser):
 def audit_html(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
     relative = path.relative_to(ROOT).as_posix()
-    is_suno_saver = relative == SUNO_SAVER_PATH
+    is_suno_saver = relative in SUNO_SAVER_PATHS
     parser = SiteParser(path, allow_form=is_suno_saver)
     parser.feed(text)
     errors = list(parser.errors)

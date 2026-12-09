@@ -1,3 +1,4 @@
+import { legacyMetadata } from './localize-site.mjs';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -75,7 +76,7 @@ if (process.argv.length !== (check ? 3 : 2)) throw new Error('Usage: node script
 for (const project of data.projects) {
   if (!/^[a-z0-9-]+$/.test(project.id) || !['development', 'research'].includes(project.type) || project.productPath !== `/${project.type === 'development' ? 'apps' : 'research'}/${project.id}/`) throw new Error('Invalid project path: ' + project.id);
   const target = resolve(root, project.productPath.slice(1), 'index.html');
-  const content = renderProject(project, data.siteOrigin, csp);
+  const content = legacyMetadata(renderProject(project, data.siteOrigin, csp), data.siteOrigin, project.productPath);
   if (check) {
     if (readFileSync(target, 'utf8') !== content) throw new Error('Stale project page: ' + project.productPath);
   } else {

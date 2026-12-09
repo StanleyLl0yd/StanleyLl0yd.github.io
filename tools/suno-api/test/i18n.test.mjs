@@ -5,7 +5,7 @@ import vm from 'node:vm';
 
 const source = await readFile(new URL('../../suno/i18n.js', import.meta.url), 'utf8');
 
-function runI18n({ browserLanguage = 'en-US', storedLanguage = null } = {}) {
+function runI18n({ browserLanguage = 'en-US', storedLanguage = null, fixedLanguage = null } = {}) {
   const storage = new Map();
   if (storedLanguage) storage.set('site-language', storedLanguage);
 
@@ -24,7 +24,7 @@ function runI18n({ browserLanguage = 'en-US', storedLanguage = null } = {}) {
   };
 
   const document = {
-    documentElement: { lang: 'en' },
+    documentElement: { lang: 'en', dataset: { fixedLang: fixedLanguage } },
     title: '',
     querySelector(selector) {
       if (selector === 'meta[name="description"]') return description;
@@ -94,4 +94,13 @@ test('manual language toggle persists the shared site-language preference', () =
   assert.equal(page.api.getLanguage(), 'en');
   assert.equal(page.storage.get('site-language'), 'en');
   assert.equal(page.toggle.textContent, 'RU');
+});
+
+
+test('localized URL overrides stored and browser preferences', () => {
+  const page = runI18n({ browserLanguage: 'en-US', storedLanguage: 'en', fixedLanguage: 'ru' });
+  assert.equal(page.api.getLanguage(), 'ru');
+  assert.equal(page.document.documentElement.lang, 'ru');
+  page.api.setLanguage('en');
+  assert.equal(page.api.getLanguage(), 'ru');
 });

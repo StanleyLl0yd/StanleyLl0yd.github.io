@@ -2,7 +2,7 @@
 
 ## Decision
 
-The current bilingual URLs remain canonical until a complete localized static-page generation path is ready. Do not publish partial `/en/` or `/ru/` trees: the existing pages contain both languages and a JavaScript language switch, while search metadata is currently English-first.
+The migration publishes complete `/en/` and `/ru/` trees with static language-specific content and metadata. The existing bilingual URLs remain functional; their canonical points to the English page except `/`, which remains the x-default portfolio entry. Language links on localized pages lead to the corresponding static page.
 
 Target structure:
 
@@ -28,7 +28,11 @@ A localization PR must generate both language trees together and, for every inde
 
 All published portfolio entries now have canonical individual pages. Development and research pages are generated from `data/products.json` (`projects`) with `node scripts/generate-project-pages.mjs`; regenerate the sitemap with `python3 scripts/site_audit.py --write-sitemap`. CI verifies generated output and homepage discovery links. Keep existing product pages, release links and privacy routes intact during the later atomic language migration.
 
-## Why this is staged
+## Maintenance
+
+Run `node scripts/generate-project-pages.mjs` after catalog changes, then `node scripts/localize-site.mjs` and `python3 scripts/site_audit.py --write-sitemap`. CI checks all generated pages. The localized Suno pages reuse the same scripts, API origin, form and exact CSP exception; no new API or remote permission is introduced.
+
+## Why this was staged
 
 Adding localized directories by hand while the existing bilingual pages remain canonical would create duplicate-content ambiguity and a maintenance burden. A small local generator using `data/products.json` is preferred over introducing a framework or runtime dependency.
 
