@@ -336,6 +336,21 @@ def validate_project_catalog(data: dict, errors: list[str]) -> None:
                     fail(errors, f"invalid project social image: {route}")
 
 
+def validate_error_page(errors: list[str]) -> None:
+    path = ROOT / "404.html"
+    parser, html = parse_page(path)
+    if parser.meta.get(("name", "robots")) != "noindex":
+        fail(errors, "404.html: missing noindex")
+    if '<link rel="stylesheet" href="/styles.css">' not in html:
+        fail(errors, "404.html: missing shared stylesheet")
+    css = (ROOT / "styles.css").read_text(encoding="utf-8")
+    for language, other in (("en", "ru"), ("ru", "en")):
+        if f'class="lang-{language}"' not in html:
+            fail(errors, f"404.html: missing {language} content")
+        if f'html[lang="{language}"] .lang-{other}{{display:none!important}}' not in css:
+            fail(errors, f"styles.css: missing {language} language visibility rule")
+
+
 def validate_internal_links(errors: list[str]) -> None:
     for path in sorted(ROOT.rglob("*.html")):
         parser, _ = parse_page(path)
@@ -366,6 +381,7 @@ def main() -> int:
     validate_metadata(data, errors)
     validate_products(data, errors)
     validate_project_catalog(data, errors)
+    validate_error_page(errors)
     validate_internal_links(errors)
     if errors:
         print("Site audit failed:", file=sys.stderr)
