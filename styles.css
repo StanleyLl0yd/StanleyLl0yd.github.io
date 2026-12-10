@@ -1,4 +1,5 @@
 .frame-blocked body{display:none!important}
+html[lang="en"] .lang-ru{display:none!important}html[lang="ru"] .lang-en{display:none!important}
 :root {
   color-scheme: light dark;
   --bg: #f7f8fc; --surface: rgba(255,255,255,.82); --surface-solid: #ffffff; --surface-2: #eef1f8;

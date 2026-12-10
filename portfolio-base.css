@@ -1,5 +1,4 @@
 /* Portfolio refinement layer */
-html[lang="en"] .lang-ru{display:none!important}html[lang="ru"] .lang-en{display:none!important}
 body{background:radial-gradient(circle at 8% 4%,var(--accent-soft),transparent 31rem),radial-gradient(circle at 92% 22%,rgba(94,165,255,.08),transparent 28rem),var(--bg)}
 .site-header{box-shadow:0 1px 0 rgba(255,255,255,.03)}
 .brand-mark{position:relative;overflow:hidden}.brand-mark::after{content:"";position:absolute;inset:1px;border:1px solid rgba(255,255,255,.24);border-radius:10px}
