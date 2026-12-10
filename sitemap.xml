@@ -156,6 +156,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/uptivue/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/uptivue/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://stanleyll0yd.github.io/en/apps/reruna/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>

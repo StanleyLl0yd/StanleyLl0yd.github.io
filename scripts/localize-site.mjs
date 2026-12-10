@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const ruMetadata = {
   "/": [
     "Stanley Lloyd — Приложения, игры и исследования",
-    "29 проектов независимого разработчика Stanley Lloyd: приложения, игры и исследования для Android, Windows, macOS и браузеров."
+    "30 проектов независимого разработчика Stanley Lloyd: приложения, игры и исследования для Android, Windows, macOS и браузеров."
   ],
   "/apps/impulse/": [
     "IMPULSE — Игра о цепных реакциях для Android",

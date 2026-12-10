@@ -411,6 +411,52 @@
   ],
   "projects": [
     {
+      "id": "uptivue",
+      "name": "Uptivue",
+      "type": "development",
+      "productPath": "/apps/uptivue/",
+      "repoUrl": "https://github.com/StanleyLl0yd/uptivue",
+      "icon": "/assets/icons/uptivue.svg",
+      "mark": null,
+      "lastmod": "2026-12-10",
+      "title": {
+        "en": "Android reliability monitor",
+        "ru": "Монитор надёжности Android"
+      },
+      "summary": {
+        "en": "A planned Android app for investigating delayed notifications, background failures and connectivity problems using local evidence.",
+        "ru": "Проект приложения для Android: диагностика задержек уведомлений, сбоев фоновой работы и проблем с подключением по локальным данным."
+      },
+      "status": {
+        "en": "M0 · Product design",
+        "ru": "M0 · проектирование"
+      },
+      "description": {
+        "en": "Reliability you can see. Uptivue is a planned personal reliability tool for Android 13 and later. Its architecture and roadmap are agreed; implementation has not started. No installable builds or verified diagnostic capabilities exist yet.",
+        "ru": "Надёжность без догадок. Uptivue задуман как инструмент для оценки надёжности смартфонов на Android 13 и новее. Архитектура и дорожная карта согласованы, реализация ещё не началась. Установочных сборок и подтверждённых диагностических возможностей пока нет."
+      },
+      "platform": {
+        "en": "Android 13+ · Kotlin · Jetpack Compose · M0",
+        "ru": "Android 13+ · Kotlin · Jetpack Compose · M0"
+      },
+      "iconAlt": "Uptivue app icon",
+      "capabilities": [
+        {
+          "en": "Planned: track expected events and identify deviations from your device’s usual behavior.",
+          "ru": "В планах — проверять, происходят ли ожидаемые события вовремя, и замечать отклонения от привычной работы устройства."
+        },
+        {
+          "en": "Planned: investigate incidents in a local timeline and compare results before and after troubleshooting.",
+          "ru": "В планах — разбираться в сбоях по локальной истории и сравнивать результаты до и после изменения настроек или устранения проблемы."
+        }
+      ],
+      "socialImage": "/assets/icons/uptivue.svg",
+      "overview": {
+        "en": "When notifications arrive late or an app stops working in the background, Uptivue aims to help you understand what changed rather than guess at a cause. The planned analytical engine will distinguish observations from possible explanations and explicitly show when Android permissions or platform limits leave gaps in the evidence. Local processing, minimal permissions and a small resource footprint are design requirements. No mandatory account, cloud service, advertising or tracking is planned. The intended model is a useful free edition with an optional one-time Pro upgrade, not a subscription. These are product plans, not currently available features. Uptivue is not an antivirus or phone optimizer.",
+        "ru": "Почему уведомления приходят с опозданием или приложение перестаёт обновляться в фоне? Uptivue создаётся для того, чтобы искать ответ по доступным данным, а не гадать. Локальное аналитическое ядро должно отделять наблюдения от предположений и объяснять, когда разрешения или ограничения Android не позволяют сделать вывод. При проектировании предусмотрены минимальные разрешения, бережное использование ресурсов и обработка данных на устройстве. Обязательной учётной записи, облачного сервера, рекламы и слежки не планируется. Базовая версия будет бесплатной, а дополнительные инструменты Pro предполагается продавать за разовую плату без подписки. Пока это планы, а не готовые функции. Uptivue — не антивирус и не ускоритель смартфона."
+      }
+    },
+    {
       "id": "reruna",
       "name": "RERUNA",
       "type": "development",
