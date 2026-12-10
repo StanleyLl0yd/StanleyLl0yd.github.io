@@ -40,7 +40,7 @@
     <section class="section"><div class="container">
       <a class="back-link" href="/en/#development"><span class="lang-en">← All projects</span></a>
       <div class="product-heading"><img class="product-icon" itemprop="image" src="/assets/icons/lockpeek.ico" alt="LockPeek app icon" width="108" height="108"><div>
-        <div class="product-meta"><span class="lang-en">0.3.5 · Client testing</span></div>
+        <div class="product-meta"><span class="lang-en">0.5.6 · Client testing</span></div>
         <h1 itemprop="name">LockPeek</h1>
         <p class="game-tagline"><span class="lang-en">Windows file handle inspector</span></p>
       </div></div>
@@ -49,11 +49,11 @@
     </div></section>
     <section class="section"><div class="container">
       <h2><span class="lang-en">At a glance</span></h2>
-      <ul><li><span class="lang-en">Find processes that have the selected file open, using File ID matching.</span></li><li><span class="lang-en">Investigate without modifying the file or forcibly terminating processes.</span></li></ul>
+      <ul><li><span class="lang-en">Find processes that have the selected file open, using File ID matching.</span></li><li><span class="lang-en">Run read-only checks on files and folders; optional forced application termination requires explicit confirmation.</span></li></ul>
       <div class="section-heading compact"><div><p class="eyebrow"><span class="lang-en">Project details</span></p><h2><span class="lang-en">Where things stand</span></h2></div></div>
       <div class="detail-cards">
-        <article class="detail-card"><h3><span class="lang-en">Progress and availability</span></h3><p><span class="lang-en">A portable Windows file-handle inspector with tray operation, File ID matching, a DELETE-access test that leaves the file unchanged, and read-only process guidance. Unsigned release 0.3.5 adds localized advice for safe manual action. Open handles do not prove a deletion lock, and incomplete scans can miss matches. Final M5 and independent client testing are outstanding. The app does not forcibly terminate processes or close handles owned by other processes.</span></p></article>
-        <article class="detail-card"><h3><span class="lang-en">Platform and technology</span></h3><p><span class="lang-en">Windows 10/11 x64 · C++23/Win32 · 0.3.5 · M5</span></p></article>
+        <article class="detail-card"><h3><span class="lang-en">Progress and availability</span></h3><p><span class="lang-en">Portable, unsigned Windows utility. Release 0.5.6 adds read-only folder diagnostics from Explorer to the existing multi-file reports, File ID matching and non-mutating DELETE-access check. Open handles do not prove a deletion lock. Optional forced application termination (D3) is off by default and requires explicit per-target confirmation and fresh verification of an eligible ordinary same-user/session application. It can cause data loss and cannot guarantee release. No foreign-handle closure or D4. Final M5 and client acceptance remain open.</span></p></article>
+        <article class="detail-card"><h3><span class="lang-en">Platform and technology</span></h3><p><span class="lang-en">Windows 10/11 x64 · C++23/Win32 · 0.5.6 · M5</span></p></article>
       </div>
       <p class="screenshot-note"><span class="lang-en">Visit the project repository for source code, documentation and any available releases.</span></p>
       
