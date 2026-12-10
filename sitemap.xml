@@ -2,17 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://stanleyll0yd.github.io/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://stanleyll0yd.github.io/en/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://stanleyll0yd.github.io/ru/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -154,6 +154,16 @@
     <loc>https://stanleyll0yd.github.io/ru/tools/suno/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/en/apps/uptivue/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stanleyll0yd.github.io/ru/apps/uptivue/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stanleyll0yd.github.io/en/apps/reruna/</loc>
