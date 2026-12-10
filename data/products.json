@@ -336,7 +336,7 @@
       ],
       "icon": "/assets/icons/everon.png",
       "socialImage": "/assets/icons/everon.png",
-      "privacyPath": null,
+      "privacyPath": "/apps/everon/privacy/",
       "status": "released",
       "screenshots": [],
       "lastmod": "2026-12-09",
