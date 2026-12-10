@@ -142,8 +142,23 @@ function metadata(html,origin,route,canonical){
  return html;
 }
 
+function compactPageTitle(title){
+ const suffix=" | Stanley Lloyd";
+ return title.length>60&&title.endsWith(suffix)?title.slice(0,-suffix.length):title;
+}
+
 function legacyMetadata(html,origin,route){
  html=metadata(html,origin,route,route==="/" ? "/" : localePath(route,"en"));
+ if(route!=="/"){
+  const match=html.match(/<title>([\s\S]*?)<\/title>/);
+  if(match){
+   const oldTitle=decodeHtml(match[1]),title=compactPageTitle(oldTitle);
+   if(title!==oldTitle){
+    html=html.replace(match[0],()=>`<title>${escapeHtml(title)}</title>`);
+    html=html.replace(/(<meta property="og:title" content=")([^"]+)(")/,(_,a,value,b)=>a+(decodeHtml(value)===oldTitle?escapeHtml(title):value)+b);
+   }
+  }
+ }
  if(route==="/"){
   const pair='<a class="control-btn" href="/en/" lang="en" hreflang="en">EN</a><a class="control-btn" href="/ru/" lang="ru" hreflang="ru">RU</a>';
   if(!html.includes(pair))html=html.replace(/<button\b[^>]*id="lang-toggle"[^>]*>[\s\S]*?<\/button>/,pair);
@@ -197,6 +212,7 @@ function localizedPage(html,route,lang,data,tables){
  }else{
   title=decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/)[1]);description=decodeHtml(html.match(/<meta name="description" content="([^"]+)"/)[1]);
  }
+ if(route!=="/")title=compactPageTitle(title);
  html=html.replace(/<title>[\s\S]*?<\/title>/,()=>`<title>${escapeHtml(title)}</title>`);
  html=html.replace(/<meta name="description" content="[^"]+">/,()=>`<meta name="description" content="${escapeHtml(description)}">`);
  const ogFields={"og:title":title,"og:description":description,"og:url":origin+canonical,"og:type":"website","og:locale":lang==="ru"?"ru_RU":"en_US","og:locale:alternate":lang==="ru"?"en_US":"ru_RU"};
