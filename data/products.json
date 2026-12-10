@@ -648,7 +648,7 @@
       "repoUrl": "https://github.com/StanleyLl0yd/tremana",
       "icon": "/assets/icons/tremana.webp",
       "mark": null,
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-10",
       "title": {
         "en": "Transmission remote client for Mac",
         "ru": "Удалённый клиент Transmission для Mac"
@@ -680,7 +680,11 @@
           "ru": "Настраивайте ширину столбцов отдельно для списков торрентов и файлов."
         }
       ],
-      "socialImage": "/assets/icons/tremana.webp"
+      "socialImage": "/assets/icons/tremana.webp",
+      "overview": {
+        "en": "If Transmission runs on a NAS, router or another computer, TreMana lets you manage it from your Mac rather than switching to a browser. It is a remote control client, not a replacement for the Transmission server. Keep the server’s RPC endpoint restricted to trusted networks; prefer HTTPS or a trusted VPN when connecting remotely.",
+        "ru": "Если Transmission работает на сетевом накопителе, роутере или другом компьютере, TreMana позволяет управлять им с Mac, не открывая браузер. Приложение служит клиентом удалённого управления, а не заменой серверу Transmission. Ограничивайте доступ к его интерфейсу RPC доверенными сетями; для удалённого подключения предпочтительны HTTPS или доверенный VPN."
+      }
     },
     {
       "id": "copiva",
@@ -1096,14 +1100,14 @@
       "repoUrl": "https://github.com/StanleyLl0yd/zorya",
       "icon": "/assets/icons/zorya.png",
       "mark": null,
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-10",
       "title": {
         "en": "Experimental web browser for Windows",
         "ru": "Экспериментальный браузер для Windows"
       },
       "summary": {
-        "en": "A native Windows browser built around the independent Rarog web engine.",
-        "ru": "Нативный браузер для Windows на базе независимого веб-движка Rarog."
+        "en": "An experimental native Windows browser built around the independent Rarog web engine.",
+        "ru": "Нативный экспериментальный браузер для Windows на базе независимого веб-движка Rarog."
       },
       "status": {
         "en": "0.1.0 · Technical preview",
