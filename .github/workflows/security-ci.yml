@@ -33,3 +33,6 @@ jobs:
 
       - name: Verify static language pages
         run: node scripts/localize-site.mjs --check
+
+      - name: Verify language-aware navigation
+        run: node --test scripts/language-navigation.test.mjs

@@ -180,7 +180,7 @@
 
   const storedLang = localStorage.getItem("site-language");
   const fixedLang = root.dataset.fixedLang;
-  let lang = fixedLang || storedLang || (navigator.language && navigator.language.toLowerCase().startsWith("ru") ? "ru" : "en");
+  let lang = fixedLang || (storedLang === "en" || storedLang === "ru" ? storedLang : null) || (navigator.language && navigator.language.toLowerCase().startsWith("ru") ? "ru" : "en");
 
   const themeNames = {
     en: { auto: "automatic", light: "light", dark: "dark" },
@@ -203,6 +203,10 @@
 
   const applyLanguage = () => {
     root.lang = lang;
+    for (const anchor of document.querySelectorAll('a[data-localized-link]')) {
+      const match = /^\/(?:en|ru)(\/(?:[a-z0-9-]+\/)*)([?#][^\r\n]*)?$/.exec(anchor.getAttribute('href') || '');
+      if (match) anchor.setAttribute('href', '/' + (lang === 'ru' ? 'ru' : 'en') + match[1] + (match[2] || ''));
+    }
     document.querySelectorAll("[data-i18n]").forEach((element) => {
       const key = element.dataset.i18n;
       if (translations[lang][key]) element.textContent = translations[lang][key];
