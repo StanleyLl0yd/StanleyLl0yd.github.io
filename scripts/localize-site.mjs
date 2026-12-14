@@ -151,7 +151,20 @@ function compactPageTitle(title){
  return title.length>60&&title.endsWith(suffix)?title.slice(0,-suffix.length):title;
 }
 
-function legacyMetadata(html,origin,route){
+function localizedLinks(html,origin,routes,lang,legacy=false){
+ return html.replace(/<a\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi,tag=>{
+  const match=tag.match(/\bhref="([^"]+)"/);if(!match)return tag;
+  const marked=tag.includes(' data-localized-link=""');
+  const value=match[1],raw=value.startsWith(origin)?value.slice(origin.length):value;
+  const [path]=raw.split(/[?#]/),base=marked?path.replace(/^\/(?:en|ru)(?=\/)/,""):path;
+  if(!routes.has(base)){if(marked)throw Error("Invalid localized link: "+value);return tag}
+  const href=`/${lang}${base}`+raw.slice(path.length);
+  const updated=tag.replace(match[0],()=>`href="${href}"`).replace(' data-localized-link=""',"");
+  return legacy?updated.replace(`href="${href}"`,()=>`href="${href}" data-localized-link=""`):updated;
+ });
+}
+
+function legacyMetadata(html,origin,route,data){
  html=metadata(html,origin,route,route==="/" ? "/" : localePath(route,"en"));
  if(route!=="/"){
   const match=html.match(/<title>([\s\S]*?)<\/title>/);
@@ -163,6 +176,7 @@ function legacyMetadata(html,origin,route){
    }
   }
  }
+ html=localizedLinks(html,origin,new Set(baseRoutes(data)),"en",true);
  if(route==="/"){
   const pair='<a class="control-btn" href="/en/" lang="en" hreflang="en">EN</a><a class="control-btn" href="/ru/" lang="ru" hreflang="ru">RU</a>';
   if(!html.includes(pair))html=html.replace(/<button\b[^>]*id="lang-toggle"[^>]*>[\s\S]*?<\/button>/,pair);
@@ -238,12 +252,7 @@ function localizedPage(html,route,lang,data,tables){
   if(!/<button\b[^>]*id="lang-toggle"/.test(html))throw Error("Missing language control "+route);
   html=html.replace(/<button\b[^>]*id="lang-toggle"[^>]*>[\s\S]*?<\/button>/,switchLink);
  }
- const routeSet=new Set(baseRoutes(data));
- html=html.replace(/(<a\b[^>]*\bhref=")([^"]+)(")/gi,(_,prefix,value,suffix)=>{
-  const raw=value.startsWith(origin)?value.slice(origin.length):value;
-  const [path]=raw.split(/[?#]/);if(!routeSet.has(path))return prefix+value+suffix;
-  return prefix+localePath(path,lang)+raw.slice(path.length)+suffix;
- });
+ html=localizedLinks(html,origin,new Set(baseRoutes(data)),lang);
  if(suno){
   html=html.replace(/((?:href|src)=")\.\//g,"$1/tools/suno/");
   if(lang==="ru")html=html.replace("<strong>Original</strong>","<strong>Оригинал</strong>").replace("</code> and <code>","</code> и <code>");
@@ -277,7 +286,7 @@ function run() {
     }
   }
   for (const route of baseRoutes(data)) {
-    const legacy = legacyMetadata(read(filePath(route)), data.siteOrigin, route);
+    const legacy = legacyMetadata(read(filePath(route)), data.siteOrigin, route, data);
     emit(filePath(route), legacy);
     for (const lang of ['en', 'ru']) emit(filePath(localePath(route, lang)), localizedPage(legacy, route, lang, data, tables));
   }

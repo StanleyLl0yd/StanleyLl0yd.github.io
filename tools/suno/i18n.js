@@ -223,6 +223,10 @@
 
   function applyDocumentLanguage() {
     document.documentElement.lang = language;
+    for (const anchor of document.querySelectorAll('a[data-localized-link]')) {
+      const match = /^\/(?:en|ru)(\/(?:[a-z0-9-]+\/)*)([?#][^\r\n]*)?$/.exec(anchor.getAttribute('href') || '');
+      if (match) anchor.setAttribute('href', '/' + (language === 'ru' ? 'ru' : 'en') + match[1] + (match[2] || ''));
+    }
     document.title = t('pageTitle');
 
     const description = document.querySelector('meta[name="description"]');

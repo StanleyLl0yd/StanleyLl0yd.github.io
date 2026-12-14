@@ -8,11 +8,11 @@ function renderHomeCards(home,projects){
  const bi=(en,ru)=>`<span class="lang-en">${esc(en)}</span><span class="lang-ru">${esc(ru)}</span>`;
  const seen=new Set();
  const result=home.replace(/<a class="development-card"[\s\S]*?<\/a>/g,card=>{
-  const href=card.match(/\bhref="([^"]+)"/)?.[1],p=projects.find(item=>item.productPath===href);
+  const href=card.match(/\bhref="([^"]+)"/)?.[1],p=projects.find(item=>item.productPath===href||`/en${item.productPath}`===href);
   if(!p||seen.has(p.id))throw Error("Unknown or duplicate portfolio card: "+href);
   seen.add(p.id);
   const icon=p.icon?`<img src="${esc(p.icon)}" alt="${esc(p.iconAlt||p.name)}" width="76" height="76" loading="lazy" decoding="async">`:`<span class="development-mark" aria-hidden="true">${esc(p.mark||p.name.slice(0,2))}</span>`;
-  return `<a class="development-card" href="${esc(p.productPath)}">\n            ${icon}\n            <div class="development-copy"><div class="development-topline"><h3>${esc(p.name)}</h3><span class="development-stage">${bi(p.status.en,p.status.ru)}</span></div><p>${bi(p.description.en,p.description.ru)}</p><div class="development-meta">${bi(p.platform.en,p.platform.ru)}</div></div><span class="development-arrow" aria-hidden="true">→</span>\n          </a>`;
+  return `<a class="development-card" href="/en${esc(p.productPath)}" data-localized-link="">\n            ${icon}\n            <div class="development-copy"><div class="development-topline"><h3>${esc(p.name)}</h3><span class="development-stage">${bi(p.status.en,p.status.ru)}</span></div><p>${bi(p.description.en,p.description.ru)}</p><div class="development-meta">${bi(p.platform.en,p.platform.ru)}</div></div><span class="development-arrow" aria-hidden="true">→</span>\n          </a>`;
  });
  if(seen.size!==projects.length)throw Error("Portfolio card coverage mismatch");
  return result;
@@ -102,7 +102,7 @@ if (check) {
 for (const project of data.projects) {
   if (!/^[a-z0-9-]+$/.test(project.id) || !['development', 'research'].includes(project.type) || project.productPath !== `/${project.type === 'development' ? 'apps' : 'research'}/${project.id}/`) throw new Error('Invalid project path: ' + project.id);
   const target = resolve(root, project.productPath.slice(1), 'index.html');
-  const content = legacyMetadata(renderProject(project, data.siteOrigin, csp), data.siteOrigin, project.productPath);
+  const content = legacyMetadata(renderProject(project, data.siteOrigin, csp), data.siteOrigin, project.productPath, data);
   if (check) {
     if (readFileSync(target, 'utf8') !== content) throw new Error('Stale project page: ' + project.productPath);
   } else {

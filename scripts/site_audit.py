@@ -288,7 +288,7 @@ def validate_products(data: dict, errors: list[str]) -> None:
             privacy_page = route_to_file(privacy)
             if not privacy_page.exists():
                 fail(errors, f"{product_id}: declared privacy page does not exist: {privacy}")
-            if privacy not in hrefs:
+            if f"/en{privacy}" not in hrefs:
                 fail(errors, f"{page.relative_to(ROOT)}: privacy page is not linked")
 
         screenshots = product.get("screenshots")
@@ -335,7 +335,7 @@ def validate_project_catalog(data: dict, errors: list[str]) -> None:
             fail(errors, f"duplicate project identity or route: {project_id}")
         ids.add(project_id)
         paths.add(route)
-        if route not in home_links:
+        if f"/en{route}" not in home_links:
             fail(errors, f"project page is not linked from the homepage: {route}")
         if project["icon"] and not route_to_file(project["icon"]).is_file():
             fail(errors, f"missing project icon: {project_id}")
@@ -362,6 +362,46 @@ def validate_error_page(errors: list[str]) -> None:
             fail(errors, f"404.html: missing {language} content")
         if f'html[lang="{language}"] .lang-{other}{{display:none!important}}' not in css:
             fail(errors, f"styles.css: missing {language} language visibility rule")
+
+
+def validate_language_links(data: dict, errors: list[str]) -> None:
+    origin = data["siteOrigin"].rstrip("/")
+    routes = {route for route, _, _ in base_routes(data)}
+    products = {item["productPath"] for item in data["released"] + data["projects"]}
+
+    def internal_path(href: str) -> str:
+        raw = href[len(origin):] if href.startswith(origin + "/") else href
+        return urlparse(raw).path if raw.startswith("/") and not raw.startswith("//") else ""
+
+    for route in sorted(routes | {"/404.html"}):
+        parser, _ = parse_page(route_to_file(route))
+        for anchor in parser.anchors:
+            href = anchor["href"]
+            path = internal_path(href)
+            marked = "data-localized-link" in anchor
+            if path in routes:
+                fail(errors, f"{route}: legacy internal destination {href}")
+            if marked and (not href.startswith("/en/") or path[3:] not in routes):
+                fail(errors, f"{route}: invalid language-aware destination {href}")
+            if path.startswith("/en/") and path[3:] in routes and not marked and anchor.get("hreflang") != "en":
+                fail(errors, f"{route}: language-aware destination lacks marker {href}")
+    for lang in ("en", "ru"):
+        other = "ru" if lang == "en" else "en"
+        for route in sorted(routes):
+            parser, _ = parse_page(route_to_file(f"/{lang}{route}"))
+            for anchor in parser.anchors:
+                href = anchor["href"]
+                path = internal_path(href)
+                if "data-localized-link" in anchor or path in routes:
+                    fail(errors, f"/{lang}{route}: unlocalized destination {href}")
+                if path.startswith(f"/{other}/") and path[3:] in routes and anchor.get("hreflang") != other:
+                    fail(errors, f"/{lang}{route}: unexpected other-language destination {href}")
+    for prefix in ("", "/en", "/ru"):
+        parser, _ = parse_page(route_to_file(prefix + "/"))
+        expected = {f"{prefix or '/en'}{route}" for route in products}
+        hrefs = {anchor["href"] for anchor in parser.anchors}
+        if not expected <= hrefs:
+            fail(errors, f"{prefix or '/'}: missing canonical product card links: {sorted(expected - hrefs)}")
 
 
 def validate_internal_links(errors: list[str]) -> None:
@@ -397,6 +437,7 @@ def main() -> int:
     validate_products(data, errors)
     validate_project_catalog(data, errors)
     validate_error_page(errors)
+    validate_language_links(data, errors)
     validate_internal_links(errors)
     if errors:
         print("Site audit failed:", file=sys.stderr)
