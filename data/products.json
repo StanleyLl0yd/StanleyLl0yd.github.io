@@ -321,18 +321,18 @@
         "ru": "Everon"
       },
       "type": "app",
-      "currentVersion": "3.3.1",
+      "currentVersion": "3.3.2",
       "platform": "Windows x64, Windows ARM64, macOS Universal 2",
       "minimumOs": null,
       "productPath": "/apps/everon/",
       "packageId": null,
       "rustoreUrl": null,
       "repoUrl": "https://github.com/StanleyLl0yd/everon",
-      "releaseUrl": "https://github.com/StanleyLl0yd/everon/releases/tag/v3.3.1",
+      "releaseUrl": "https://github.com/StanleyLl0yd/everon/releases/tag/v3.3.2",
       "downloads": [
-        "https://github.com/StanleyLl0yd/everon/releases/download/v3.3.1/Everon.exe",
-        "https://github.com/StanleyLl0yd/everon/releases/download/v3.3.1/Everon-arm64.exe",
-        "https://github.com/StanleyLl0yd/everon/releases/download/v3.3.1/Everon-macOS-universal.zip"
+        "https://github.com/StanleyLl0yd/everon/releases/download/v3.3.2/Everon.exe",
+        "https://github.com/StanleyLl0yd/everon/releases/download/v3.3.2/Everon-arm64.exe",
+        "https://github.com/StanleyLl0yd/everon/releases/download/v3.3.2/Everon-macOS-universal.zip"
       ],
       "icon": "/assets/icons/everon.png",
       "socialImage": "/assets/icons/everon.png",
@@ -341,9 +341,9 @@
       "screenshots": [],
       "lastmod": "2026-12-14",
       "plannedScreenshots": [
-        "Real Everon 3.3.1 Windows settings showing timers, power controls, language and shortcuts",
-        "Real Everon 3.3.1 Windows tray menu with current timer status and quick actions",
-        "Real Everon 3.3.1 macOS menu bar or settings with the native interface"
+        "Real Everon 3.3.2 Windows settings showing timers, power controls, language and shortcuts",
+        "Real Everon 3.3.2 Windows tray menu with current timer status and quick actions",
+        "Real Everon 3.3.2 macOS menu bar or settings with the native interface"
       ]
     },
     {
