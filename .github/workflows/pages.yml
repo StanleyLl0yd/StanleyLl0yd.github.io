@@ -64,6 +64,7 @@ jobs:
           test -f "$site/robots.txt"
           test -f "$site/sitemap.xml"
           test -f "$site/sitemap.txt"
+          test -f "$site/favicon.ico"
           test -f "$site/en/index.html"
           test -f "$site/ru/index.html"
 
@@ -107,7 +108,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for file in sitemap.xml sitemap.txt robots.txt; do
+          for file in sitemap.xml sitemap.txt robots.txt favicon.ico; do
             matched=0
             for attempt in 1 2 3 4 5; do
               if response=$(curl --silent --show-error --fail --proto '=https' --connect-timeout 5 --max-time 10 --header 'Cache-Control: no-cache' --output "$RUNNER_TEMP/seo-live-$file" --write-out '%{http_code} %{content_type}' "https://stanleyll0yd.github.io/$file") &&
