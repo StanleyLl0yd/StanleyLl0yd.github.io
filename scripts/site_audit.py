@@ -3,7 +3,7 @@
 
 No network access and no third-party dependencies are required. Product facts live in
 ``data/products.json``; this script checks committed HTML and sitemap metadata against
-that source of truth. Use ``--write-sitemap`` to regenerate sitemap.xml deterministically.
+that source of truth. Use ``--write-sitemap`` to regenerate both sitemap formats deterministically.
 """
 
 from __future__ import annotations
@@ -18,6 +18,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "products.json"
 SITEMAP_FILE = ROOT / "sitemap.xml"
+TEXT_SITEMAP_FILE = ROOT / "sitemap.txt"
 ROBOTS_FILE = ROOT / "robots.txt"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 
@@ -156,6 +157,17 @@ def validate_local_target(source: Path, value: str) -> str | None:
     return None
 
 
+def expected_text_sitemap(data: dict) -> str:
+    origin = data["siteOrigin"].rstrip("/")
+    return "".join(origin + route + "\n" for route, _, _ in public_routes(data))
+
+
+def validate_text_sitemap(data: dict, errors: list[str]) -> None:
+    actual = TEXT_SITEMAP_FILE.read_bytes() if TEXT_SITEMAP_FILE.is_file() else b""
+    if actual != expected_text_sitemap(data).encode("utf-8"):
+        fail(errors, "sitemap.txt is stale; run: python3 scripts/site_audit.py --write-sitemap")
+
+
 def validate_sitemap(data: dict, errors: list[str]) -> None:
     expected = expected_sitemap(data)
     actual = SITEMAP_FILE.read_text(encoding="utf-8") if SITEMAP_FILE.exists() else ""
@@ -183,10 +195,11 @@ def validate_robots(data: dict, errors: list[str]) -> None:
     if not ROBOTS_FILE.exists():
         fail(errors, "robots.txt is missing")
         return
-    expected = f"Sitemap: {data['siteOrigin'].rstrip('/')}/sitemap.xml"
     text = ROBOTS_FILE.read_text(encoding="utf-8")
-    if expected not in text:
-        fail(errors, f"robots.txt does not advertise the canonical sitemap: {expected}")
+    for filename in ("sitemap.xml", "sitemap.txt"):
+        expected = f"Sitemap: {data['siteOrigin'].rstrip('/')}/{filename}"
+        if expected not in text.splitlines():
+            fail(errors, f"robots.txt does not advertise the canonical sitemap: {expected}")
 
 
 def validate_metadata(data: dict, errors: list[str]) -> None:
@@ -368,8 +381,9 @@ def validate_internal_links(errors: list[str]) -> None:
 def main() -> int:
     data = load_data()
     if len(sys.argv) == 2 and sys.argv[1] == "--write-sitemap":
-        SITEMAP_FILE.write_text(expected_sitemap(data), encoding="utf-8")
-        print(f"Wrote {SITEMAP_FILE.relative_to(ROOT)}")
+        SITEMAP_FILE.write_bytes(expected_sitemap(data).encode("utf-8"))
+        TEXT_SITEMAP_FILE.write_bytes(expected_text_sitemap(data).encode("utf-8"))
+        print("Wrote sitemap.xml and sitemap.txt")
         return 0
     if len(sys.argv) != 1:
         print("usage: scripts/site_audit.py [--write-sitemap]", file=sys.stderr)
@@ -377,6 +391,7 @@ def main() -> int:
 
     errors: list[str] = []
     validate_sitemap(data, errors)
+    validate_text_sitemap(data, errors)
     validate_robots(data, errors)
     validate_metadata(data, errors)
     validate_products(data, errors)
